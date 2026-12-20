@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data_arxiv/*.npy
+smoke_out/
+full_out/

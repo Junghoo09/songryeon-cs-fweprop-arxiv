@@ -1,0 +1,6 @@
+[COORDINATOR] Launching 3 parallel GPU workers [0, 1, 2] for 301 total jobs...
+[COORDINATOR] Worker GPU 0 exited with code 0 (log: _locked/full_out/worker_gpu0.log)
+[COORDINATOR] Worker GPU 1 exited with code 0 (log: _locked/full_out/worker_gpu1.log)
+[COORDINATOR] Worker GPU 2 exited with code 0 (log: _locked/full_out/worker_gpu2.log)
+
+=== [ARXIV LOCKED SUITE COMPLETE] 301/301 jobs -> _locked/full_out/results_arxiv_5seed_locked.json ===

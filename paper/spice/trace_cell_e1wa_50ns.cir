@@ -1,0 +1,93 @@
+* SongRyeon Round 9 — Single Analog Eligibility-Trace Accumulator Cell (e1_Wa / M_k)
+* Reference Netlist for ngspice Verification (Verified on ngspice v46)
+* Clock Protocol: 50 ns period | [0..15 ns] Decay | [20..30 ns] Write+Pedestal | [35..45 ns] Read Strobe
+* Voltage Scaling Convention: 1.0 digital trace unit = 100.0 mV around Vref = 0.60 V (rails +-500 mV)
+* Trained Step-900 e1_Wa_fast64 Median Target: C = 100 fF, a_p50 = 0.06489 -> R_decay = 54.845 kOhm
+* (For e1_Wa_ctx14 median a_p50 = 0.52591, set rdec_val = 233.418k; for Page-10 check, rdec_val = 1000k;
+*  for ultra-slow M_k median a_p50 = 0.9951, set rdec_val = 30.2Meg [NOTE: SPICE uses 'Meg' for 1e6, not 'M'!])
+
+.title SongRyeon_e1Wa_SwitchedCap_Trace_Cell_50ns
+
+* --- Design Parameters ---
+.param vdd_val    = 1.20
+.param vref_val   = 0.60
+.param vsat_rel   = 500m          ; Symmetric rail clamp +-500 mV around Vref ([0.10 V, 1.10 V])
+.param chold_val  = 100f
+.param csamp_val  = 5f
+.param rdec_val   = 54.845k
+.param ileak_val  = 1.0p          ; 1 pA signed subthreshold/junction leakage referenced to Vref
+                                  ; (0.5 uV / 50 ns cycle; corresponds to 0.1 mV @ 10 us, 0.5 mV @ 50 us hold)
+.param leak_sign  = 1.0           ; Per-cell net leakage polarity (+1 or -1)
+.param vstep_off  = 0.1m          ; Loop-integrated per-step DAC/charge-injection pedestal offset (test 0.1m, 0.5m, 2.0m)
+.param vread_off  = 0.0m          ; Optional non-recursive readout buffer offset (1x shift only, non-accumulating)
+.param vinit_rel  = 50m           ; Initial Vhold - Vref (+50 mV test point from Review Page 10)
+.param iwrite_val = 100n          ; +100 nA over 10 ns FWHM [20..30 ns] -> +1.0 fC -> +10.0 mV step on 100 fF
+
+* --- Supplies, Reference & Saturation Rails ---
+VDD      vdd      0  DC {vdd_val}
+VREF     vref     0  DC {vref_val}
+VRAIL_HI vrail_hi 0  DC {vref_val + vsat_rel}
+VRAIL_LO vrail_lo 0  DC {vref_val - vsat_rel}
+
+* --- Non-overlapping 50 ns Control Clocks (0.3 ns rise/fall; FWHM = 15.0 ns, 10.0 ns, 10.0 ns) ---
+* Window A: Variable-Resistance Decay [0..15 ns]
+VPHI_DEC phi_dec 0 PULSE(0 {vdd_val} 0.05n 0.3n 0.3n 14.7n 50n)
+* Window B: Bipolar Current-DAC Write + Step Pedestal [20..30 ns]
+VPHI_WR  phi_wr  0 PULSE(0 {vdd_val} 20.0n 0.3n 0.3n 9.7n  50n)
+* Window C: Sampled Readout Strobe [35..45 ns]
+VPHI_RD  phi_rd  0 PULSE(0 {vdd_val} 35.0n 0.3n 0.3n 9.7n  50n)
+
+* --- Idealized CMOS Switch & Rail-Clamp Models (Replace switches with PDK TGs in Step 02) ---
+.model SW_DEC  sw(vt=0.60 vh=0.05  ron=450 roff=1T)
+.model SW_RD   sw(vt=0.60 vh=0.05  ron=200 roff=1T)
+.model SW_CLMP sw(vt=0.00 vh=0.2m  ron=20  roff=100T)
+
+* --- Trace Cell Core ---
+* 1. Storage Capacitor C_hold referenced to Vref
+CHOLD vhold vref {chold_val} ic={vinit_rel}
+
+* 2. Symmetric +-500 mV Saturation Rail Limiters around Vref
+SCLMP_HI vhold vrail_hi vhold    vrail_hi SW_CLMP
+SCLMP_LO vhold vrail_lo vrail_lo vhold    SW_CLMP
+
+* 3. Signed Hold-Leakage Current Path (referenced symmetrically around Vref)
+BLEAK vref vhold I = { leak_sign * ileak_val }
+
+* 4. Variable-Resistance Decay Path to Vref (Window A: 0..15 ns)
+SDEC  vhold n_dec phi_dec 0 SW_DEC
+RDEC  n_dec vref  {rdec_val}
+
+* 5. Gated Bipolar Current-DAC Write + Per-Cycle Pedestal Offset (Window B: 20..30 ns)
+* Per-cycle pedestal current (chold_val * vstep_off / 10n) deposits +vstep_off onto CHOLD every cycle,
+* reproducing coherent vstep_off / (1 - a) steady-state accumulation across cycles.
+BWR   vref vhold I = { (iwrite_val + chold_val * vstep_off / 10n) * (v(phi_wr) / vdd_val) }
+
+* 6. Strobed Sample-and-Hold High-Impedance Readout Buffer (Window C: 35..45 ns)
+EISO  n_iso     vref vhold vref 1.0
+SRD   n_iso     n_samp phi_rd 0 SW_RD
+CSAMP n_samp    vref {csamp_val} ic={vinit_rel}
+VROFF n_buf_in  n_samp DC {vread_off}
+EBUF  vread_abs 0 n_buf_in 0 1.0
+
+* Diagnostic millivolt probes: direct capacitor state vs. strobed readout output
+BHOLD vhold_mv  0 V = { (v(vhold) - v(vref)) * 1000.0 }
+BOBS  vobs_mv   0 V = { (v(vread_abs) - v(vref)) * 1000.0 }
+
+* --- Simulation Control (4 x 50 ns cycles = 200 ns) ---
+.ic v(vhold)={vref_val + vinit_rel} v(n_samp)={vref_val + vinit_rel}
+.tran 0.05n 200n uic
+
+.control
+  run
+  echo "=== SongRyeon 50ns Switched-Capacitor Trace Cell Verification ==="
+  meas tran vhold_0ns    FIND v(vhold_mv) AT=0.02n
+  meas tran vhold_15ns   FIND v(vhold_mv) AT=15.6n
+  meas tran vhold_30ns   FIND v(vhold_mv) AT=30.6n
+  meas tran vobs_c1_44n  FIND v(vobs_mv)  AT=44.0n
+  meas tran vobs_c2_94n  FIND v(vobs_mv)  AT=94.0n
+  meas tran vobs_c3_144n FIND v(vobs_mv)  AT=144.0n
+  meas tran vobs_c4_194n FIND v(vobs_mv)  AT=194.0n
+  quit
+.endc
+
+.end

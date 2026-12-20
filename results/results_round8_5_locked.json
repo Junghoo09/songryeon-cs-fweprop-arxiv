@@ -1,0 +1,630 @@
+{
+  "meta": {
+    "started_utc": "2026-12-13T08:14:58.650545+00:00",
+    "mode": "full",
+    "device": "NVIDIA GeForce RTX 5080",
+    "benchmark_sha256": "ba79787080266a7be34a70d4d0fd12a3bc26d2fff216ecd9b5eefc971f2effd5",
+    "solver_sha256": "d81e049c894573a68740f4718fb05ebae7071f8c893dcffd54113f977708579c",
+    "data_sha256": {
+      "lm_train.npy": "b395c030535e54a9a833337ed965cace002207d8ed2a514c52e73e4ac36d09e5",
+      "lm_val.npy": "2709e822f65bc94763099be04605af3bcde7e322940a3fb5b3dd2e72d6f47c72"
+    },
+    "finished_utc": "2026-12-13T10:05:06.492757+00:00"
+  },
+  "gate0_full_param_f64_audit": {
+    "num_trainable_tensors": 19,
+    "min_cosine_all_params": 0.69355248,
+    "mean_cosine_all_params": 0.95303414,
+    "num_params_cos_ge_099": 14,
+    "num_params_cos_ge_09999": 14,
+    "memory_ledger": {
+      "fast_weight_scalars_per_sample": 1024,
+      "recurrent_hidden_scalars_per_sample": 94,
+      "aux_trace_scalars_per_sample": 38268,
+      "trace_to_fastweight_area_ratio": 37.3711,
+      "state_tensor_breakdown": {
+        "S": 1024,
+        "h1": 78,
+        "h2": 16,
+        "Z": 4096,
+        "M_k": 4096,
+        "e1_Wa": 4992,
+        "e1_Wu": 4992,
+        "e1_ba": 78,
+        "e1_bu": 78,
+        "e2_Wa": 1248,
+        "e2_Wu": 1248,
+        "e2_ba": 16,
+        "e2_bu": 16,
+        "E_eta": 15360,
+        "E_gam": 2048
+      }
+    },
+    "per_parameter": {
+      "fw_Weta": {
+        "cosine": 0.9999999808830196,
+        "rel_l2_err": 0.0002895429104102237,
+        "norm_ratio": 0.9997864366571886,
+        "bp_norm": 0.08352212180133786
+      },
+      "fw_Wgam": {
+        "cosine": 0.9999999369298224,
+        "rel_l2_err": 0.0004600235459173148,
+        "norm_ratio": 0.9997075650567011,
+        "bp_norm": 0.02125898130957766
+      },
+      "fw_Wk": {
+        "cosine": 0.6935524810528922,
+        "rel_l2_err": 0.723364206750165,
+        "norm_ratio": 0.7589039889308143,
+        "bp_norm": 0.2576091630091228
+      },
+      "fw_Wq": {
+        "cosine": 0.9999999924339371,
+        "rel_l2_err": 0.00019249334095104755,
+        "norm_ratio": 0.9998519331211919,
+        "bp_norm": 0.30405430242023834
+      },
+      "fw_Wv": {
+        "cosine": 0.999999990198878,
+        "rel_l2_err": 0.00019512505116287216,
+        "norm_ratio": 0.9998640801492993,
+        "bp_norm": 0.3824697022494032
+      },
+      "spatial.W.0": {
+        "cosine": 0.999999990163129,
+        "rel_l2_err": 0.0001826636596393426,
+        "norm_ratio": 0.999882976185829,
+        "bp_norm": 2.244401217462018
+      },
+      "spatial.W.1": {
+        "cosine": 0.9999999823023272,
+        "rel_l2_err": 0.0002148522958497361,
+        "norm_ratio": 0.9998962221734298,
+        "bp_norm": 2.1847217419097498
+      },
+      "spatial.W_out": {
+        "cosine": 0.9999999241219633,
+        "rel_l2_err": 0.00039678275649495087,
+        "norm_ratio": 0.9999245551068506,
+        "bp_norm": 2.1911924842416926
+      },
+      "spatial.b.0": {
+        "cosine": 0.9999999909167252,
+        "rel_l2_err": 0.00016415070845514324,
+        "norm_ratio": 0.9999062951021838,
+        "bp_norm": 0.38290764311664294
+      },
+      "spatial.b.1": {
+        "cosine": 0.9999999947787829,
+        "rel_l2_err": 0.00013964227239441235,
+        "norm_ratio": 0.9999048237204419,
+        "bp_norm": 0.4636095780919801
+      },
+      "spatial.b_out": {
+        "cosine": 0.9999999993637757,
+        "rel_l2_err": 8.42843500242111e-05,
+        "norm_ratio": 0.9999236357435509,
+        "bp_norm": 0.5649570783539136
+      },
+      "t1_Wa": {
+        "cosine": 0.886261524575642,
+        "rel_l2_err": 0.46339706542063996,
+        "norm_ratio": 0.9002733118850068,
+        "bp_norm": 0.2076673847777781
+      },
+      "t1_Wu": {
+        "cosine": 0.849061755572145,
+        "rel_l2_err": 0.5282976030097475,
+        "norm_ratio": 0.8470069755115158,
+        "bp_norm": 1.8084347937122331
+      },
+      "t1_ba": {
+        "cosine": 0.8545754364661828,
+        "rel_l2_err": 0.5205655606625981,
+        "norm_ratio": 0.8186911842191069,
+        "bp_norm": 0.022359005298765933
+      },
+      "t1_bu": {
+        "cosine": 0.8241977391365656,
+        "rel_l2_err": 0.5663540254347937,
+        "norm_ratio": 0.8165299282350567,
+        "bp_norm": 0.2325825766440199
+      },
+      "t2_Wa": {
+        "cosine": 0.9999999902223878,
+        "rel_l2_err": 0.00019598568039050303,
+        "norm_ratio": 0.9998626761224327,
+        "bp_norm": 0.09916369374525155
+      },
+      "t2_Wu": {
+        "cosine": 0.9999999918114654,
+        "rel_l2_err": 0.00016979658187001465,
+        "norm_ratio": 0.9998883951711932,
+        "bp_norm": 0.2006815232692386
+      },
+      "t2_ba": {
+        "cosine": 0.9999999932827707,
+        "rel_l2_err": 0.000183021428122347,
+        "norm_ratio": 0.9998583515355292,
+        "bp_norm": 0.018693013178747806
+      },
+      "t2_bu": {
+        "cosine": 0.999999989511562,
+        "rel_l2_err": 0.0001674762994771801,
+        "norm_ratio": 0.9999158976876449,
+        "bp_norm": 0.06426235877514413
+      }
+    }
+  },
+  "gate1_fair_overloaded_stream": {
+    "vocab": 512,
+    "fast_weight_budget_scalars": 1024,
+    "eval_lengths": {
+      "dis_0": 26,
+      "dis_16": 74,
+      "dis_64": 218,
+      "dis_128": 410
+    },
+    "arms": {
+      "Orig_1Tok_DeltaNet_PC_RLS": {
+        "s7": {
+          "params": 18000,
+          "wall_s": 66.6,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.9453,
+              "overwrite_acc": 0.5
+            },
+            "dis_16_L74": {
+              "acc": 0.8229,
+              "overwrite_acc": 0.3889
+            },
+            "dis_64_L218": {
+              "acc": 0.6042,
+              "overwrite_acc": 0.3265
+            },
+            "dis_128_L410": {
+              "acc": 0.3698,
+              "overwrite_acc": 0.3585
+            }
+          },
+          "gate_selectivity": null
+        },
+        "s8": {
+          "params": 18000,
+          "wall_s": 66.1,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.9453,
+              "overwrite_acc": 0.5333
+            },
+            "dis_16_L74": {
+              "acc": 0.8203,
+              "overwrite_acc": 0.4928
+            },
+            "dis_64_L218": {
+              "acc": 0.5755,
+              "overwrite_acc": 0.3968
+            },
+            "dis_128_L410": {
+              "acc": 0.3411,
+              "overwrite_acc": 0.322
+            }
+          },
+          "gate_selectivity": null
+        }
+      },
+      "Fair_h1_DeltaNet_PC_RLS": {
+        "s7": {
+          "params": 217352,
+          "wall_s": 149.4,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.9375,
+              "overwrite_acc": 0.5238
+            },
+            "dis_16_L74": {
+              "acc": 0.6172,
+              "overwrite_acc": 0.3889
+            },
+            "dis_64_L218": {
+              "acc": 0.2188,
+              "overwrite_acc": 0.1429
+            },
+            "dis_128_L410": {
+              "acc": 0.138,
+              "overwrite_acc": 0.1698
+            }
+          },
+          "gate_selectivity": null
+        },
+        "s8": {
+          "params": 217352,
+          "wall_s": 154.8,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.9375,
+              "overwrite_acc": 0.5333
+            },
+            "dis_16_L74": {
+              "acc": 0.6432,
+              "overwrite_acc": 0.3043
+            },
+            "dis_64_L218": {
+              "acc": 0.2474,
+              "overwrite_acc": 0.2381
+            },
+            "dis_128_L410": {
+              "acc": 0.1328,
+              "overwrite_acc": 0.1525
+            }
+          },
+          "gate_selectivity": null
+        }
+      },
+      "Fair_h1_DeltaNet_PC_FF_RLS_0985": {
+        "s7": {
+          "params": 217352,
+          "wall_s": 155.8,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.9349,
+              "overwrite_acc": 0.5
+            },
+            "dis_16_L74": {
+              "acc": 0.6432,
+              "overwrite_acc": 0.5556
+            },
+            "dis_64_L218": {
+              "acc": 0.1823,
+              "overwrite_acc": 0.1429
+            },
+            "dis_128_L410": {
+              "acc": 0.1016,
+              "overwrite_acc": 0.0755
+            }
+          },
+          "gate_selectivity": null
+        },
+        "s8": {
+          "params": 217352,
+          "wall_s": 160.9,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.9453,
+              "overwrite_acc": 0.5778
+            },
+            "dis_16_L74": {
+              "acc": 0.6042,
+              "overwrite_acc": 0.3188
+            },
+            "dis_64_L218": {
+              "acc": 0.1562,
+              "overwrite_acc": 0.1429
+            },
+            "dis_128_L410": {
+              "acc": 0.0781,
+              "overwrite_acc": 0.1017
+            }
+          },
+          "gate_selectivity": null
+        }
+      },
+      "Solver_NoGateTrace": {
+        "s7": {
+          "params": 82832,
+          "wall_s": 285.3,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.9844,
+              "overwrite_acc": 0.8571
+            },
+            "dis_16_L74": {
+              "acc": 0.9609,
+              "overwrite_acc": 0.8148
+            },
+            "dis_64_L218": {
+              "acc": 0.9271,
+              "overwrite_acc": 0.8163
+            },
+            "dis_128_L410": {
+              "acc": 0.7708,
+              "overwrite_acc": 0.8113
+            }
+          },
+          "gate_selectivity": {
+            "eta_on_STORE_val": 0.3218,
+            "eta_on_NOISE_val": 0.0847,
+            "gam_on_NOISE_val": 0.9793
+          }
+        },
+        "s8": {
+          "params": 82832,
+          "wall_s": 293.6,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.888,
+              "overwrite_acc": 0.3556
+            },
+            "dis_16_L74": {
+              "acc": 0.7682,
+              "overwrite_acc": 0.4203
+            },
+            "dis_64_L218": {
+              "acc": 0.5286,
+              "overwrite_acc": 0.4127
+            },
+            "dis_128_L410": {
+              "acc": 0.2891,
+              "overwrite_acc": 0.2881
+            }
+          },
+          "gate_selectivity": {
+            "eta_on_STORE_val": 0.0359,
+            "eta_on_NOISE_val": 0.0237,
+            "gam_on_NOISE_val": 0.9887
+          }
+        }
+      },
+      "Solver_OneHotGate": {
+        "s7": {
+          "params": 86868,
+          "wall_s": 376.8,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.9844,
+              "overwrite_acc": 0.8571
+            },
+            "dis_16_L74": {
+              "acc": 0.8516,
+              "overwrite_acc": 0.6111
+            },
+            "dis_64_L218": {
+              "acc": 0.3958,
+              "overwrite_acc": 0.3469
+            },
+            "dis_128_L410": {
+              "acc": 0.1875,
+              "overwrite_acc": 0.2264
+            }
+          },
+          "gate_selectivity": {
+            "eta_on_STORE_val": 0.2798,
+            "eta_on_NOISE_val": 0.2805,
+            "gam_on_NOISE_val": 0.9988
+          }
+        },
+        "s8": {
+          "params": 86868,
+          "wall_s": 390.0,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.974,
+              "overwrite_acc": 0.7778
+            },
+            "dis_16_L74": {
+              "acc": 0.8177,
+              "overwrite_acc": 0.6812
+            },
+            "dis_64_L218": {
+              "acc": 0.3958,
+              "overwrite_acc": 0.3968
+            },
+            "dis_128_L410": {
+              "acc": 0.1458,
+              "overwrite_acc": 0.2034
+            }
+          },
+          "gate_selectivity": {
+            "eta_on_STORE_val": 0.2891,
+            "eta_on_NOISE_val": 0.2904,
+            "gam_on_NOISE_val": 0.9978
+          }
+        }
+      },
+      "Solver_Full_Local": {
+        "s7": {
+          "params": 82832,
+          "wall_s": 337.8,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.9948,
+              "overwrite_acc": 0.9762
+            },
+            "dis_16_L74": {
+              "acc": 0.9974,
+              "overwrite_acc": 0.9815
+            },
+            "dis_64_L218": {
+              "acc": 0.974,
+              "overwrite_acc": 0.9184
+            },
+            "dis_128_L410": {
+              "acc": 0.901,
+              "overwrite_acc": 0.9434
+            }
+          },
+          "gate_selectivity": {
+            "eta_on_STORE_val": 0.5885,
+            "eta_on_NOISE_val": 0.0722,
+            "gam_on_NOISE_val": 0.993
+          }
+        },
+        "s8": {
+          "params": 82832,
+          "wall_s": 348.5,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 0.987,
+              "overwrite_acc": 0.9111
+            },
+            "dis_16_L74": {
+              "acc": 0.9531,
+              "overwrite_acc": 0.7536
+            },
+            "dis_64_L218": {
+              "acc": 0.9297,
+              "overwrite_acc": 0.8095
+            },
+            "dis_128_L410": {
+              "acc": 0.6849,
+              "overwrite_acc": 0.661
+            }
+          },
+          "gate_selectivity": {
+            "eta_on_STORE_val": 0.3713,
+            "eta_on_NOISE_val": 0.0872,
+            "gam_on_NOISE_val": 0.9946
+          }
+        }
+      },
+      "Solver_BPTT_Oracle": {
+        "s7": {
+          "params": 82832,
+          "wall_s": 351.9,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 1.0,
+              "overwrite_acc": 1.0
+            },
+            "dis_16_L74": {
+              "acc": 0.9974,
+              "overwrite_acc": 1.0
+            },
+            "dis_64_L218": {
+              "acc": 0.9922,
+              "overwrite_acc": 1.0
+            },
+            "dis_128_L410": {
+              "acc": 0.9714,
+              "overwrite_acc": 0.9623
+            }
+          },
+          "gate_selectivity": {
+            "eta_on_STORE_val": 0.8749,
+            "eta_on_NOISE_val": 0.013,
+            "gam_on_NOISE_val": 0.9921
+          }
+        },
+        "s8": {
+          "params": 82832,
+          "wall_s": 363.4,
+          "overload_curve": {
+            "dis_0_L26": {
+              "acc": 1.0,
+              "overwrite_acc": 1.0
+            },
+            "dis_16_L74": {
+              "acc": 0.9948,
+              "overwrite_acc": 1.0
+            },
+            "dis_64_L218": {
+              "acc": 0.9896,
+              "overwrite_acc": 0.9841
+            },
+            "dis_128_L410": {
+              "acc": 0.9766,
+              "overwrite_acc": 1.0
+            }
+          },
+          "gate_selectivity": {
+            "eta_on_STORE_val": 0.8301,
+            "eta_on_NOISE_val": 0.0312,
+            "gam_on_NOISE_val": 0.989
+          }
+        }
+      }
+    }
+  },
+  "gate2a_true_batch1_stream": {
+    "no_lateral_online": {
+      "batch_size": 1,
+      "tokens_streamed": 19200,
+      "first_50_loss": 3.268,
+      "last_50_loss": 2.1803,
+      "val_ce": 2.764267,
+      "val_acc": 0.312943,
+      "wall_s": 126.17
+    },
+    "full_online": {
+      "batch_size": 1,
+      "tokens_streamed": 19200,
+      "first_50_loss": 3.2516,
+      "last_50_loss": 2.1196,
+      "val_ce": 2.694463,
+      "val_acc": 0.323715,
+      "wall_s": 127.98
+    },
+    "bptt_online_chunk": {
+      "batch_size": 1,
+      "tokens_streamed": 19200,
+      "first_50_loss": 3.1301,
+      "last_50_loss": 2.2181,
+      "val_ce": 2.902185,
+      "val_acc": 0.315636,
+      "wall_s": 93.91
+    }
+  },
+  "gate2b_unified_lm_scaling": {
+    "1.91M_Unified_NoLateral": {
+      "params": 1907464,
+      "val_ce": 1.643224,
+      "val_acc": 0.511627,
+      "wall_s": 383.89,
+      "max_temp_c": 44
+    },
+    "1.91M_Unified_Full": {
+      "params": 1907464,
+      "val_ce": 1.579812,
+      "val_acc": 0.529472,
+      "wall_s": 387.66,
+      "max_temp_c": 46
+    },
+    "1.91M_BPTT_Control": {
+      "params": 1907464,
+      "val_ce": 1.591883,
+      "val_acc": 0.525986,
+      "wall_s": 309.84,
+      "max_temp_c": 42
+    },
+    "6.65M_Unified_Full": {
+      "params": 6641568,
+      "val_ce": 1.56118,
+      "val_acc": 0.534462,
+      "wall_s": 385.91,
+      "max_temp_c": 54
+    },
+    "6.65M_BPTT_Control": {
+      "params": 6641568,
+      "val_ce": 1.517898,
+      "val_acc": 0.547905,
+      "wall_s": 307.36,
+      "max_temp_c": 46
+    }
+  },
+  "gate3_undiscounted_analog": {
+    "1.91M_Analog_Baseline_1Phase": {
+      "val_ce_clean": 3.47281,
+      "val_acc_clean": 0.143898,
+      "val_ce_live_1pct_noise": 3.474564,
+      "val_acc_live_1pct_noise": 0.143898,
+      "settling_phases_per_step": 1,
+      "extra_phase_buffer_required": false,
+      "empirical_injected_rel_sigma": 0.010002,
+      "wall_s": 467.91,
+      "max_temp_c": 44
+    },
+    "1.91M_Analog_Solver_Frontier": {
+      "val_ce_clean": 1.990799,
+      "val_acc_clean": 0.424728,
+      "val_ce_live_1pct_noise": 1.991893,
+      "val_acc_live_1pct_noise": 0.424362,
+      "settling_phases_per_step": 2,
+      "extra_phase_buffer_required": true,
+      "empirical_injected_rel_sigma": 0.010002,
+      "wall_s": 513.76,
+      "max_temp_c": 48
+    }
+  }
+}

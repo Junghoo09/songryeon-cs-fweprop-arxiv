@@ -1,0 +1,201 @@
+[WORKER shard=2/3 phys_gpu=2 dev=cuda:0] assigned 100 jobs (est_cost=20445s)
+  [START 1/100] E4a_thermal__n000permil__1Phase_PC__s9 (lm_analog_run)
+  [DONE  1/100] E4a_thermal__n000permil__1Phase_PC__s9 in 114.1s
+  [START 2/100] E4a_thermal__n000permil__2Phase_Bregman_Frontier__s9 (lm_analog_run)
+  [DONE  2/100] E4a_thermal__n000permil__2Phase_Bregman_Frontier__s9 in 127.6s
+  [START 3/100] E4a_thermal__n005permil__1Phase_PC__s9 (lm_analog_run)
+  [DONE  3/100] E4a_thermal__n005permil__1Phase_PC__s9 in 131.8s
+  [START 4/100] E4a_thermal__n005permil__2Phase_Bregman_Frontier__s9 (lm_analog_run)
+  [DONE  4/100] E4a_thermal__n005permil__2Phase_Bregman_Frontier__s9 in 144.9s
+  [START 5/100] E4a_thermal__n010permil__1Phase_PC__s9 (lm_analog_run)
+  [DONE  5/100] E4a_thermal__n010permil__1Phase_PC__s9 in 132.0s
+  [START 6/100] E4a_thermal__n010permil__2Phase_Bregman_Frontier__s9 (lm_analog_run)
+  [DONE  6/100] E4a_thermal__n010permil__2Phase_Bregman_Frontier__s9 in 145.1s
+  [START 7/100] E4a_thermal__n020permil__1Phase_PC__s9 (lm_analog_run)
+  [DONE  7/100] E4a_thermal__n020permil__1Phase_PC__s9 in 130.8s
+  [START 8/100] E4a_thermal__n020permil__2Phase_Bregman_Frontier__s9 (lm_analog_run)
+  [DONE  8/100] E4a_thermal__n020permil__2Phase_Bregman_Frontier__s9 in 144.5s
+  [START 9/100] E4a_thermal__n050permil__1Phase_PC__s9 (lm_analog_run)
+  [DONE  9/100] E4a_thermal__n050permil__1Phase_PC__s9 in 131.5s
+  [START 10/100] E4a_thermal__n050permil__2Phase_Bregman_Frontier__s9 (lm_analog_run)
+  [DONE  10/100] E4a_thermal__n050permil__2Phase_Bregman_Frontier__s9 in 144.9s
+  [START 11/100] E4b_asym__asym00__s9 (lm_analog_run)
+  [DONE  11/100] E4b_asym__asym00__s9 in 144.8s
+  [START 12/100] E4b_asym__asym05__s9 (lm_analog_run)
+  [DONE  12/100] E4b_asym__asym05__s9 in 145.5s
+  [START 13/100] E4b_asym__asym10__s9 (lm_analog_run)
+  [DONE  13/100] E4b_asym__asym10__s9 in 145.1s
+  [START 14/100] E4b_asym__asym20__s9 (lm_analog_run)
+  [DONE  14/100] E4b_asym__asym20__s9 in 144.7s
+  [START 15/100] E4b_asym__asym30__s9 (lm_analog_run)
+  [DONE  15/100] E4b_asym__asym30__s9 in 146.1s
+  [START 16/100] E4b_asym__DFA_random__s9 (lm_analog_run)
+  [DONE  16/100] E4b_asym__DFA_random__s9 in 145.4s
+  [START 17/100] E3b_lm__TS_6.65M_SongRyeon_Full_Local__s9 (lm_epoch_run)
+  [DONE  17/100] E3b_lm__TS_6.65M_SongRyeon_Full_Local__s9 in 133.5s
+  [START 18/100] E3b_lm__TS_6.65M_BPTT_Control__s7 (lm_epoch_run)
+  [DONE  18/100] E3b_lm__TS_6.65M_BPTT_Control__s7 in 96.3s
+  [START 19/100] E3b_lm__TS_6.65M_BPTT_Control__s10 (lm_epoch_run)
+  [DONE  19/100] E3b_lm__TS_6.65M_BPTT_Control__s10 in 95.4s
+  [START 20/100] E4c_quant_lm__BF16__s8 (lm_epoch_run)
+  [DONE  20/100] E4c_quant_lm__BF16__s8 in 107.6s
+  [START 21/100] E4c_quant_lm__INT8__s7 (lm_epoch_run)
+  [DONE  21/100] E4c_quant_lm__INT8__s7 in 108.4s
+  [START 22/100] E4c_quant_lm__INT4__s7 (lm_epoch_run)
+  [DONE  22/100] E4c_quant_lm__INT4__s7 in 108.5s
+  [START 23/100] E3b_lm__PTB_1.91M_NoLateral_Local__s7 (lm_epoch_run)
+  [DONE  23/100] E3b_lm__PTB_1.91M_NoLateral_Local__s7 in 116.5s
+  [START 24/100] E3b_lm__PTB_1.91M_NoLateral_Local__s9 (lm_epoch_run)
+  [DONE  24/100] E3b_lm__PTB_1.91M_NoLateral_Local__s9 in 117.4s
+  [START 25/100] E3b_lm__PTB_1.91M_SongRyeon_Full_Local__s7 (lm_epoch_run)
+  [DONE  25/100] E3b_lm__PTB_1.91M_SongRyeon_Full_Local__s7 in 119.2s
+  [START 26/100] E3b_lm__PTB_1.91M_SongRyeon_Full_Local__s10 (lm_epoch_run)
+  [DONE  26/100] E3b_lm__PTB_1.91M_SongRyeon_Full_Local__s10 in 117.7s
+  [START 27/100] E3b_lm__PTB_1.91M_BPTT_Control__s8 (lm_epoch_run)
+  [DONE  27/100] E3b_lm__PTB_1.91M_BPTT_Control__s8 in 104.9s
+  [START 28/100] E3b_lm__PTB_1.91M_BPTT_Control__s11 (lm_epoch_run)
+  [DONE  28/100] E3b_lm__PTB_1.91M_BPTT_Control__s11 in 103.7s
+  [START 29/100] E3b_lm__TS_1.91M_NoLateral_Local__s9 (lm_epoch_run)
+  [DONE  29/100] E3b_lm__TS_1.91M_NoLateral_Local__s9 in 105.3s
+  [START 30/100] E3b_lm__TS_1.91M_SongRyeon_Full_Local__s7 (lm_epoch_run)
+  [DONE  30/100] E3b_lm__TS_1.91M_SongRyeon_Full_Local__s7 in 106.3s
+  [START 31/100] E3b_lm__TS_1.91M_SongRyeon_Full_Local__s10 (lm_epoch_run)
+  [DONE  31/100] E3b_lm__TS_1.91M_SongRyeon_Full_Local__s10 in 106.3s
+  [START 32/100] E3b_lm__TS_1.91M_BPTT_Control__s8 (lm_epoch_run)
+  [DONE  32/100] E3b_lm__TS_1.91M_BPTT_Control__s8 in 94.5s
+  [START 33/100] E3b_lm__TS_1.91M_BPTT_Control__s11 (lm_epoch_run)
+  [DONE  33/100] E3b_lm__TS_1.91M_BPTT_Control__s11 in 93.3s
+  [START 34/100] E2__overloaded_shared64__Fair_h1_Stabilized_FF_RLS_Tuned__s10 (recall_run)
+  [DONE  34/100] E2__overloaded_shared64__Fair_h1_Stabilized_FF_RLS_Tuned__s10 in 158.5s
+  [START 35/100] E2__overloaded_shared64__tPC_RTRL_VectorOnly_Tuned__s8 (recall_run)
+  [DONE  35/100] E2__overloaded_shared64__tPC_RTRL_VectorOnly_Tuned__s8 in 103.3s
+  [START 36/100] E2__overloaded_shared64__tPC_RTRL_VectorOnly_Tuned__s11 (recall_run)
+  [DONE  36/100] E2__overloaded_shared64__tPC_RTRL_VectorOnly_Tuned__s11 in 102.9s
+  [START 37/100] E2__overloaded_shared64__Standard_eprop_RFLO_Tuned__s9 (recall_run)
+  [DONE  37/100] E2__overloaded_shared64__Standard_eprop_RFLO_Tuned__s9 in 106.5s
+  [START 38/100] E2__mqar_v2048__Fair_h1_DeltaNet_PC_RLS__s7 (recall_run)
+  [DONE  38/100] E2__mqar_v2048__Fair_h1_DeltaNet_PC_RLS__s7 in 131.9s
+  [START 39/100] E2__mqar_v2048__Fair_h1_DeltaNet_PC_RLS__s10 (recall_run)
+  [DONE  39/100] E2__mqar_v2048__Fair_h1_DeltaNet_PC_RLS__s10 in 131.9s
+  [START 40/100] E2__mqar_v2048__Fair_h1_Stabilized_FF_RLS_Tuned__s8 (recall_run)
+  [DONE  40/100] E2__mqar_v2048__Fair_h1_Stabilized_FF_RLS_Tuned__s8 in 237.9s
+  [START 41/100] E2__mqar_v2048__Fair_h1_Stabilized_FF_RLS_Tuned__s11 (recall_run)
+  [DONE  41/100] E2__mqar_v2048__Fair_h1_Stabilized_FF_RLS_Tuned__s11 in 242.8s
+  [START 42/100] E2__mqar_v2048__tPC_RTRL_VectorOnly_Tuned__s9 (recall_run)
+  [DONE  42/100] E2__mqar_v2048__tPC_RTRL_VectorOnly_Tuned__s9 in 155.7s
+  [START 43/100] E2__mqar_v2048__Standard_eprop_RFLO_Tuned__s7 (recall_run)
+  [DONE  43/100] E2__mqar_v2048__Standard_eprop_RFLO_Tuned__s7 in 156.4s
+  [START 44/100] E2__mqar_v2048__Standard_eprop_RFLO_Tuned__s10 (recall_run)
+  [DONE  44/100] E2__mqar_v2048__Standard_eprop_RFLO_Tuned__s10 in 154.5s
+  [START 45/100] E2__mqar_v2048__Ablation_NoGateTrace__s8 (recall_run)
+  [DONE  45/100] E2__mqar_v2048__Ablation_NoGateTrace__s8 in 235.8s
+  [START 46/100] E2__mqar_v2048__Ablation_NoGateTrace__s11 (recall_run)
+  [DONE  46/100] E2__mqar_v2048__Ablation_NoGateTrace__s11 in 237.9s
+  [START 47/100] E2__mqar_v2048__Ablation_OneHotGate__s9 (recall_run)
+  [DONE  47/100] E2__mqar_v2048__Ablation_OneHotGate__s9 in 1035.9s
+  [START 48/100] E2__mqar_v2048__SongRyeon_FW_eprop_Local__s7 (recall_run)
+  [DONE  48/100] E2__mqar_v2048__SongRyeon_FW_eprop_Local__s7 in 291.6s
+  [START 49/100] E2__mqar_v2048__SongRyeon_FW_eprop_Local__s10 (recall_run)
+  [DONE  49/100] E2__mqar_v2048__SongRyeon_FW_eprop_Local__s10 in 286.6s
+  [START 50/100] E2__mqar_v2048__Full_BPTT_Oracle__s8 (recall_run)
+  [DONE  50/100] E2__mqar_v2048__Full_BPTT_Oracle__s8 in 337.9s
+  [START 51/100] E2__mqar_v2048__Full_BPTT_Oracle__s11 (recall_run)
+  [DONE  51/100] E2__mqar_v2048__Full_BPTT_Oracle__s11 in 343.2s
+  [START 52/100] E2__selective_copying__Fair_h1_Stabilized_FF_RLS_Tuned__s9 (recall_run)
+  [DONE  52/100] E2__selective_copying__Fair_h1_Stabilized_FF_RLS_Tuned__s9 in 239.5s
+  [START 53/100] E2__selective_copying__tPC_RTRL_VectorOnly_Tuned__s7 (recall_run)
+  [DONE  53/100] E2__selective_copying__tPC_RTRL_VectorOnly_Tuned__s7 in 145.4s
+  [START 54/100] E2__selective_copying__tPC_RTRL_VectorOnly_Tuned__s10 (recall_run)
+  [DONE  54/100] E2__selective_copying__tPC_RTRL_VectorOnly_Tuned__s10 in 140.8s
+  [START 55/100] E2__selective_copying__Standard_eprop_RFLO_Tuned__s8 (recall_run)
+  [DONE  55/100] E2__selective_copying__Standard_eprop_RFLO_Tuned__s8 in 146.6s
+  [START 56/100] E2__selective_copying__Standard_eprop_RFLO_Tuned__s11 (recall_run)
+  [DONE  56/100] E2__selective_copying__Standard_eprop_RFLO_Tuned__s11 in 150.7s
+  [START 57/100] E2__overloaded_shared64__Fair_h1_DeltaNet_PC_RLS__s10 (recall_run)
+  [DONE  57/100] E2__overloaded_shared64__Fair_h1_DeltaNet_PC_RLS__s10 in 91.5s
+  [START 58/100] E2__overloaded_shared64__Ablation_NoGateTrace__s8 (recall_run)
+  [DONE  58/100] E2__overloaded_shared64__Ablation_NoGateTrace__s8 in 170.3s
+  [START 59/100] E2__overloaded_shared64__Ablation_NoGateTrace__s11 (recall_run)
+  [DONE  59/100] E2__overloaded_shared64__Ablation_NoGateTrace__s11 in 166.8s
+  [START 60/100] E2__overloaded_shared64__Ablation_OneHotGate__s9 (recall_run)
+  [DONE  60/100] E2__overloaded_shared64__Ablation_OneHotGate__s9 in 227.7s
+  [START 61/100] E2__overloaded_shared64__SongRyeon_FW_eprop_Local__s7 (recall_run)
+  [DONE  61/100] E2__overloaded_shared64__SongRyeon_FW_eprop_Local__s7 in 198.5s
+  [START 62/100] E2__overloaded_shared64__SongRyeon_FW_eprop_Local__s10 (recall_run)
+  [DONE  62/100] E2__overloaded_shared64__SongRyeon_FW_eprop_Local__s10 in 199.7s
+  [START 63/100] E2__overloaded_shared64__Full_BPTT_Oracle__s8 (recall_run)
+  [DONE  63/100] E2__overloaded_shared64__Full_BPTT_Oracle__s8 in 230.5s
+  [START 64/100] E2__overloaded_shared64__Full_BPTT_Oracle__s11 (recall_run)
+  [DONE  64/100] E2__overloaded_shared64__Full_BPTT_Oracle__s11 in 225.7s
+  [START 65/100] E2__selective_copying__Fair_h1_DeltaNet_PC_RLS__s9 (recall_run)
+  [DONE  65/100] E2__selective_copying__Fair_h1_DeltaNet_PC_RLS__s9 in 128.4s
+  [START 66/100] E2__selective_copying__Ablation_NoGateTrace__s7 (recall_run)
+  [DONE  66/100] E2__selective_copying__Ablation_NoGateTrace__s7 in 231.0s
+  [START 67/100] E2__selective_copying__Ablation_NoGateTrace__s10 (recall_run)
+  [DONE  67/100] E2__selective_copying__Ablation_NoGateTrace__s10 in 223.9s
+  [START 68/100] E2__selective_copying__Ablation_OneHotGate__s8 (recall_run)
+  [DONE  68/100] E2__selective_copying__Ablation_OneHotGate__s8 in 322.8s
+  [START 69/100] E2__selective_copying__Ablation_OneHotGate__s11 (recall_run)
+  [DONE  69/100] E2__selective_copying__Ablation_OneHotGate__s11 in 324.1s
+  [START 70/100] E2__selective_copying__SongRyeon_FW_eprop_Local__s9 (recall_run)
+  [DONE  70/100] E2__selective_copying__SongRyeon_FW_eprop_Local__s9 in 286.0s
+  [START 71/100] E2__selective_copying__Full_BPTT_Oracle__s7 (recall_run)
+  [DONE  71/100] E2__selective_copying__Full_BPTT_Oracle__s7 in 328.9s
+  [START 72/100] E2__selective_copying__Full_BPTT_Oracle__s10 (recall_run)
+  [DONE  72/100] E2__selective_copying__Full_BPTT_Oracle__s10 in 318.9s
+  [START 73/100] E4c_quant_recall__BF16__s8 (recall_run)
+  [DONE  73/100] E4c_quant_recall__BF16__s8 in 203.4s
+  [START 74/100] E4c_quant_recall__BF16__s11 (recall_run)
+  [DONE  74/100] E4c_quant_recall__BF16__s11 in 202.6s
+  [START 75/100] E4c_quant_recall__INT8__s9 (recall_run)
+  [DONE  75/100] E4c_quant_recall__INT8__s9 in 204.6s
+  [START 76/100] E4c_quant_recall__INT4__s7 (recall_run)
+  [DONE  76/100] E4c_quant_recall__INT4__s7 in 200.2s
+  [START 77/100] E4c_quant_recall__INT4__s10 (recall_run)
+  [DONE  77/100] E4c_quant_recall__INT4__s10 in 202.1s
+  [START 78/100] E1b_pareto_R2__s8 (recall_run)
+  [DONE  78/100] E1b_pareto_R2__s8 in 202.9s
+  [START 79/100] E1b_pareto_R2__s11 (recall_run)
+  [DONE  79/100] E1b_pareto_R2__s11 in 200.2s
+  [START 80/100] E1b_pareto_R4__s9 (recall_run)
+  [DONE  80/100] E1b_pareto_R4__s9 in 199.9s
+  [START 81/100] E1b_pareto_R6__s7 (recall_run)
+  [DONE  81/100] E1b_pareto_R6__s7 in 196.4s
+  [START 82/100] E1b_pareto_R6__s10 (recall_run)
+  [DONE  82/100] E1b_pareto_R6__s10 in 198.8s
+  [START 83/100] E1b_pareto_R12__s8 (recall_run)
+  [DONE  83/100] E1b_pareto_R12__s8 in 203.4s
+  [START 84/100] E1b_pareto_R12__s11 (recall_run)
+  [DONE  84/100] E1b_pareto_R12__s11 in 198.9s
+  [START 85/100] E1b_pareto_R24__s9 (recall_run)
+  [DONE  85/100] E1b_pareto_R24__s9 in 200.6s
+  [START 86/100] E1c_keymode_1step__s7 (recall_run)
+  [DONE  86/100] E1c_keymode_1step__s7 in 182.1s
+  [START 87/100] E1c_keymode_1step__s10 (recall_run)
+  [DONE  87/100] E1c_keymode_1step__s10 in 183.0s
+  [START 88/100] E1c_keymode_frozen_ortho__s8 (recall_run)
+  [DONE  88/100] E1c_keymode_frozen_ortho__s8 in 185.6s
+  [START 89/100] E1c_keymode_frozen_ortho__s11 (recall_run)
+  [DONE  89/100] E1c_keymode_frozen_ortho__s11 in 182.4s
+  [START 90/100] E3a_b1__tinyshakespeare__no_lateral_online__s9 (lm_b1_stream)
+  [DONE  90/100] E3a_b1__tinyshakespeare__no_lateral_online__s9 in 91.2s
+  [START 91/100] E3a_b1__tinyshakespeare__full_online__s7 (lm_b1_stream)
+  [DONE  91/100] E3a_b1__tinyshakespeare__full_online__s7 in 92.1s
+  [START 92/100] E3a_b1__tinyshakespeare__full_online__s10 (lm_b1_stream)
+  [DONE  92/100] E3a_b1__tinyshakespeare__full_online__s10 in 93.0s
+  [START 93/100] E3a_b1__tinyshakespeare__bptt_online_chunk__s8 (lm_b1_stream)
+  [DONE  93/100] E3a_b1__tinyshakespeare__bptt_online_chunk__s8 in 76.0s
+  [START 94/100] E3a_b1__tinyshakespeare__bptt_online_chunk__s11 (lm_b1_stream)
+  [DONE  94/100] E3a_b1__tinyshakespeare__bptt_online_chunk__s11 in 76.5s
+  [START 95/100] E3a_b1__ptb__no_lateral_online__s9 (lm_b1_stream)
+  [DONE  95/100] E3a_b1__ptb__no_lateral_online__s9 in 91.8s
+  [START 96/100] E3a_b1__ptb__full_online__s7 (lm_b1_stream)
+  [DONE  96/100] E3a_b1__ptb__full_online__s7 in 94.0s
+  [START 97/100] E3a_b1__ptb__full_online__s10 (lm_b1_stream)
+  [DONE  97/100] E3a_b1__ptb__full_online__s10 in 92.7s
+  [START 98/100] E3a_b1__ptb__bptt_online_chunk__s8 (lm_b1_stream)
+  [DONE  98/100] E3a_b1__ptb__bptt_online_chunk__s8 in 76.5s
+  [START 99/100] E3a_b1__ptb__bptt_online_chunk__s11 (lm_b1_stream)
+  [DONE  99/100] E3a_b1__ptb__bptt_online_chunk__s11 in 77.1s
+  [START 100/100] E1a_f64_grad__frozen_ortho (e1_f64_audit)
+  [DONE  100/100] E1a_f64_grad__frozen_ortho in 0.5s

@@ -1,0 +1,23 @@
+{
+  "ptb_train.npy": {
+    "source_url": "https://raw.githubusercontent.com/wojzaremba/lstm/master/data/ptb.train.txt",
+    "full_bytes": 5101618,
+    "staged_bytes": 1115394,
+    "unique_byte_tokens": 49,
+    "sha256": "4e6c5e75678f3ecec062543dda9facfeaf887be1f387052415e63700081a01fe"
+  },
+  "ptb_val.npy": {
+    "source_url": "https://raw.githubusercontent.com/wojzaremba/lstm/master/data/ptb.valid.txt",
+    "full_bytes": 399782,
+    "staged_bytes": 120000,
+    "unique_byte_tokens": 47,
+    "sha256": "2593b84941a6449cf244ac40224b73d9804db68cba66ef4aed1e4cb2b45fb0f1"
+  },
+  "ptb_test.npy": {
+    "source_url": "https://raw.githubusercontent.com/wojzaremba/lstm/master/data/ptb.test.txt",
+    "full_bytes": 449945,
+    "staged_bytes": 120000,
+    "unique_byte_tokens": 48,
+    "sha256": "4b44724a5520cb8199187375f8f143ce9b4f0b1fdf08c0099352a4890a75a9d3"
+  }
+}
