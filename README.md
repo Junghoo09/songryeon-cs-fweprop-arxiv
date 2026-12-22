@@ -17,6 +17,7 @@ AI의 컨텍스트 한도 때문에 장기 맥락이 필요한 요소에 장애�
 차세대 뉴로모픽, 아날로그 칩의 필요성을 절감하여,  
 차세대 반도체의 성장과 **연속성 지능(Continuity Intelligence)**이라는 차세대 인공지능의 탄생을 위해,  
 원리적으로 어디까지 가능한지 AI를 굴려서 실험을 했다.  
+(여기서 연속성 지능은 LLM급 성능과 규모를 가지지 않는다. 연속성 지능은 사람 대신 에이전트(LLM) 오케스트라를 실행하는 것을 당장의 중기 목표로 한다.)  
 난 이 레포가 뭔지 모른다.  
 겉부분도 제대로 모른다.  
 그러나 나는 내가 무엇을 하고자 하여 이 레포를 올리기 위해 토큰을 태웠는지는 안다.  
@@ -38,6 +39,7 @@ However, I soon judged that conventional GPUs are ill-suited to achieve those th
 and felt the acute need for next-generation neuromorphic and analog chips.  
 For the growth of next-generation semiconductors and the birth of a next-generation AI—**Continuity Intelligence**—  
 I drove AI systems to test just how far the underlying principles can go.  
+(Here, Continuity Intelligence is not meant to match the scale or raw capability of an LLM. Its immediate medium-term goal is to run an orchestra of LLM agents in place of a human.)  
 I do not understand the internals of this repository.  
 I barely even understand its surface.  
 Yet I know exactly *what* I set out to accomplish and *why* I burned tokens to put this repository into the world.  
@@ -107,6 +109,7 @@ All local parameter updates run with reverse-mode automatic differentiation disa
 │   ├── ARXIV_SOLVER_SPEC.md                 # Evaluator–solver interface contract (Round 8.5)
 │   └── SOLVER_SPEC.md                       # Base Round 8 interface contract
 ├── logs/                                    # Worker execution logs
+├── AUTHOR_NOTE_RAW_KO.md                    # Unedited Korean original of Author's Note
 ├── SHA256SUMS.txt                           # Full repository SHA-256 manifest
 └── LICENSE                                  # MIT (code) / CC BY 4.0 (manuscript)
 ```
