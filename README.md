@@ -5,6 +5,52 @@
 
 ---
 
+## Author's Note — Why This Exists (저자의 말)
+
+나는 이 실험을 왜 밀었냐면 AI의 기억상실증 때문이다.  
+AI의 컨텍스트 한도 때문에 장기 맥락이 필요한 요소에 장애가 있기에,  
+나는 가성비가 있으므로 하루 종일 계속 돌아가며,  
+오랫동안 꾸준히 지속 학습을 할 수 있으며,  
+실시간으로 학습하는,  
+그런 인공지능을 만들고자 결심했다.  
+그러나 나는 곧 기존 GPU는 위의 세 가지 목표를 달성하기 어려운 하드웨어라고 판단을 내렸고,  
+차세대 뉴로모픽, 아날로그 칩의 필요성을 절감하여,  
+차세대 반도체의 성장과 **연속성 지능(Continuity Intelligence)**이라는 차세대 인공지능의 탄생을 위해,  
+원리적으로 어디까지 가능한지 AI를 굴려서 실험을 했다.  
+난 이 레포가 뭔지 모른다.  
+겉부분도 제대로 모른다.  
+그러나 나는 내가 무엇을 하고자 하여 이 레포를 올리기 위해 토큰을 태웠는지는 안다.  
+AI들은 자꾸 장기 비전은 허풍이라며 빼라고 극구 말렸지만,  
+이 글이 없다면 도대체 이 난해한 코드와 수식을 어디에 쓸지 알아먹는 데 얼마나 어렵겠나?  
+나는 지금 학력이 중졸이다.  
+가진 건 개똥철학, GPU, 토큰이니  
+이 말을 공개한다.
+
+---
+
+I pushed this experiment forward because of AI's amnesia.  
+Because context window limits cripple anything requiring long-horizon continuity,  
+I set out to build an AI that is:  
+cost-effective enough to stay running all day,  
+capable of steady continual learning over long periods, and  
+capable of learning in real time.  
+However, I soon judged that conventional GPUs are ill-suited to achieve those three goals together,  
+and felt the acute need for next-generation neuromorphic and analog chips.  
+For the growth of next-generation semiconductors and the birth of a next-generation AI—**Continuity Intelligence**—  
+I drove AI systems to test just how far the underlying principles can go.  
+I do not understand the internals of this repository.  
+I barely even understand its surface.  
+Yet I know exactly *what* I set out to accomplish and *why* I burned tokens to put this repository into the world.  
+The AI models kept insisting I strip out any long-term vision as "hype,"  
+but without these words, how hard would it be for anyone to figure out what all this dense code and math is actually *for*?  
+My formal education right now stops at middle school.  
+What I have is my own rough philosophy, GPUs, and tokens—  
+so I make these words public.
+
+> 무삭제 원문 (Unedited Korean original): [`AUTHOR_NOTE_RAW_KO.md`](AUTHOR_NOTE_RAW_KO.md)
+
+---
+
 ## Overview
 
 This repository contains the manuscript, locked evaluation harnesses, local-learning solvers, and aggregated five-seed experimental records investigating online credit assignment in gated fast-weight memories and the sensitivity of spatial predictive coding (PC) and switched-capacitor eligibility traces to simulated mixed-signal errors.
