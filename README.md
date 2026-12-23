@@ -110,6 +110,7 @@ All local parameter updates run with reverse-mode automatic differentiation disa
 │   └── SOLVER_SPEC.md                       # Base Round 8 interface contract
 ├── logs/                                    # Worker execution logs
 ├── AUTHOR_NOTE_RAW_KO.md                    # Unedited Korean original of Author's Note
+├── CITATION.cff                             # GitHub & Zenodo DOI citation metadata
 ├── SHA256SUMS.txt                           # Full repository SHA-256 manifest
 └── LICENSE                                  # MIT (code) / CC BY 4.0 (manuscript)
 ```
