@@ -7,6 +7,7 @@ authors:
     given-names: "Junghoo"
     affiliation: "Independent Researcher"
 version: "1.0.0"
+doi: "10.5281/zenodo.25549124"
 date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv"

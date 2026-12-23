@@ -1,7 +1,11 @@
 # Gated Fast-Weight Eligibility Traces and Predictive Coding under Simulated Mixed-Signal Nonidealities
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
+[![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
+
 **Author:** Junghoo Huh (Independent Researcher)  
-**Manuscript:** [`paper/paper_en.pdf`](paper/paper_en.pdf) (English, 13 pp.) · [`paper/paper_ko.pdf`](paper/paper_ko.pdf) (Korean, 13 pp.) · [`paper/paper_bilingual_en_ko.pdf`](paper/paper_bilingual_en_ko.pdf) (Combined, 26 pp.)
+**Manuscript:** [`paper/paper_en.pdf`](paper/paper_en.pdf) (English, 13 pp.) · [`paper/paper_ko.pdf`](paper/paper_ko.pdf) (Korean, 13 pp.) · [`paper/paper_bilingual_en_ko.pdf`](paper/paper_bilingual_en_ko.pdf) (Combined, 26 pp.)  
+**Permanent DOI (Zenodo / CERN):** [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124) (Concept DOI: [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123))
 
 ---
 
@@ -169,6 +173,9 @@ Junghoo Huh directed problem formulation, hardware constraints, benchmark auditi
   author       = {Junghoo Huh},
   title        = {Gated Fast-Weight Eligibility Traces and Predictive Coding under Simulated Mixed-Signal Nonidealities},
   year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25549124},
+  url          = {https://doi.org/10.5281/zenodo.25549124},
   howpublished = {\url{https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv}}
 }
 ```
