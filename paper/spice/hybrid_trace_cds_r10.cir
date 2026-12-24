@@ -1,0 +1,44 @@
+* SongRyeon 10 behavioral switched-capacitor accumulator, relative Vref
+* phase 0-15 ns decay, 16-19 ns autozero sample, 20-30 ns integrate
+* 1 pA leakage, 100fF, 0.1mV pedestal per cycle, finite switch R
+.param rdec=29.925Meg ped=100u match=0.98
+.options reltol=1e-5 abstol=1e-15 method=gear
+.model sw0 sw(Ron=100 Roff=1e15 Vt=.6 Vh=.01)
+Vdec d 0 pulse(0 1.2 0 .1n .1n 14.9n 50n)
+Vsamp s 0 pulse(0 1.2 16n .1n .1n 2.9n 50n)
+Vwr w 0 pulse(0 1.2 20n .1n .1n 9.9n 50n)
+Voff off 0 {ped}
+Saz off sample s 0 sw0
+Caz sample 0 100f ic=0
+Rin sample 0 1T
+Cn naive 0 100f ic=0
+Cc cds 0 100f ic=0
+Sn naive nr d 0 sw0
+Sc cds cr d 0 sw0
+Rn nr 0 {rdec}
+Rc cr 0 {rdec}
+In 0 naive 1p
+Ic 0 cds 1p
+Bn 0 naive I={v(w)/1.2*1e-5*ped}
+Bc 0 cds I={v(w)/1.2*1e-5*(ped-match*v(sample))}
+* Clock loading proxy. Independent 1.2 V supplies feed switched loads.
+Vn vdn 0 1.2
+Vx vdx 0 1.2
+Bd db 0 V={1.2-v(d)}
+Bw wb 0 V={1.2-v(w)}
+Bs sb 0 V={1.2-v(s)}
+Sd1 vdn gd d 0 sw0
+Sd2 gd 0 db 0 sw0
+Sw1 vdn gw w 0 sw0
+Sw2 gw 0 wb 0 sw0
+Ss1 vdx gs s 0 sw0
+Ss2 gs 0 sb 0 sw0
+Cgd gd 0 5f
+Cgw gw 0 5f
+Cgs gs 0 5f
+.tran .5n 250u 0 .5n uic
+.meas tran plain find v(naive) at=249.995u
+.meas tran corrected find v(cds) at=249.995u
+.meas tran inavg avg i(Vn) from=245u to=250u
+.meas tran ixavg avg i(Vx) from=245u to=250u
+.end

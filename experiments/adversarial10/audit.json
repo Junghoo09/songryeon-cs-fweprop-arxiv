@@ -1,0 +1,327 @@
+{
+  "replay_json_match": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "bitmap_match": 50,
+  "baseline": {
+    "raw_rule": 1920,
+    "original": 1920,
+    "new": 1920
+  },
+  "cases": {
+    "fresh": {
+      "32": {
+        "correct": 1920,
+        "zero": 106,
+        "rotate": 109,
+        "negate": 0
+      },
+      "64": {
+        "correct": 1920,
+        "zero": 106,
+        "rotate": 121,
+        "negate": 0
+      }
+    },
+    "change_value": {
+      "32": {
+        "correct": 1918,
+        "zero": 124,
+        "rotate": 123,
+        "negate": 0
+      },
+      "64": {
+        "correct": 1920,
+        "zero": 124,
+        "rotate": 110,
+        "negate": 0
+      }
+    },
+    "change_query": {
+      "32": {
+        "correct": 1919,
+        "zero": 120,
+        "rotate": 130,
+        "negate": 0
+      },
+      "64": {
+        "correct": 1920,
+        "zero": 120,
+        "rotate": 116,
+        "negate": 0
+      }
+    },
+    "remove_writes": {
+      "32": {
+        "correct": 300,
+        "zero": 106,
+        "rotate": 112,
+        "negate": 281
+      },
+      "64": {
+        "correct": 126,
+        "zero": 106,
+        "rotate": 123,
+        "negate": 123
+      }
+    },
+    "swap_tags": {
+      "32": {
+        "correct": 103,
+        "zero": 106,
+        "rotate": 113,
+        "negate": 94
+      },
+      "64": {
+        "correct": 114,
+        "zero": 106,
+        "rotate": 115,
+        "negate": 122
+      }
+    },
+    "all_store": {
+      "32": {
+        "correct": 108,
+        "zero": 106,
+        "rotate": 114,
+        "negate": 90
+      },
+      "64": {
+        "correct": 218,
+        "zero": 106,
+        "rotate": 114,
+        "negate": 109
+      }
+    },
+    "remap": {
+      "32": {
+        "correct": 1920,
+        "zero": 106,
+        "rotate": 107,
+        "negate": 0
+      },
+      "64": {
+        "correct": 1920,
+        "zero": 106,
+        "rotate": 105,
+        "negate": 0
+      }
+    },
+    "attack_32": {
+      "32": {
+        "correct": 1920,
+        "zero": 106,
+        "rotate": 108,
+        "negate": 0
+      },
+      "64": {
+        "correct": 1920,
+        "zero": 106,
+        "rotate": 120,
+        "negate": 0
+      }
+    },
+    "attack_64": {
+      "32": {
+        "correct": 1919,
+        "zero": 106,
+        "rotate": 104,
+        "negate": 0
+      },
+      "64": {
+        "correct": 1920,
+        "zero": 106,
+        "rotate": 119,
+        "negate": 0
+      }
+    },
+    "attack_128": {
+      "32": {
+        "correct": 1893,
+        "zero": 106,
+        "rotate": 102,
+        "negate": 0
+      },
+      "64": {
+        "correct": 0,
+        "zero": 106,
+        "rotate": 123,
+        "negate": 0
+      }
+    },
+    "attack_270": {
+      "32": {
+        "correct": 846,
+        "zero": 106,
+        "rotate": 107,
+        "negate": 0
+      },
+      "64": {
+        "correct": 0,
+        "zero": 106,
+        "rotate": 125,
+        "negate": 0
+      }
+    },
+    "random_collisions": {
+      "32": {
+        "correct": 1917,
+        "zero": 106,
+        "rotate": 103,
+        "negate": 0
+      },
+      "64": {
+        "correct": 1915,
+        "zero": 106,
+        "rotate": 122,
+        "negate": 0
+      }
+    },
+    "dense63": {
+      "32": {
+        "correct": 1195,
+        "zero": 147,
+        "rotate": 132,
+        "negate": 11
+      },
+      "64": {
+        "correct": 1920,
+        "zero": 147,
+        "rotate": 123,
+        "negate": 0
+      }
+    }
+  },
+  "blind": {
+    "64": {
+      "learned": {
+        "n": 1920,
+        "correct": 1919,
+        "nonzero": 1814,
+        "correct_nonzero": 1813,
+        "to_zero": 1
+      },
+      "block": {
+        "n": 1920,
+        "correct": 1920,
+        "nonzero": 1814,
+        "correct_nonzero": 1814,
+        "to_zero": 0
+      }
+    },
+    "80": {
+      "learned": {
+        "n": 1920,
+        "correct": 1654,
+        "nonzero": 1814,
+        "correct_nonzero": 1548,
+        "to_zero": 266
+      },
+      "block": {
+        "n": 1920,
+        "correct": 1920,
+        "nonzero": 1814,
+        "correct_nonzero": 1814,
+        "to_zero": 0
+      }
+    },
+    "88": {
+      "learned": {
+        "n": 1920,
+        "correct": 722,
+        "nonzero": 1814,
+        "correct_nonzero": 616,
+        "to_zero": 1198
+      },
+      "block": {
+        "n": 1920,
+        "correct": 1920,
+        "nonzero": 1814,
+        "correct_nonzero": 1814,
+        "to_zero": 0
+      }
+    },
+    "96": {
+      "learned": {
+        "n": 1920,
+        "correct": 179,
+        "nonzero": 1814,
+        "correct_nonzero": 73,
+        "to_zero": 1741
+      },
+      "block": {
+        "n": 1920,
+        "correct": 1920,
+        "nonzero": 1814,
+        "correct_nonzero": 1814,
+        "to_zero": 0
+      }
+    },
+    "104": {
+      "learned": {
+        "n": 1920,
+        "correct": 108,
+        "nonzero": 1814,
+        "correct_nonzero": 2,
+        "to_zero": 1812
+      },
+      "block": {
+        "n": 1920,
+        "correct": 1920,
+        "nonzero": 1814,
+        "correct_nonzero": 1814,
+        "to_zero": 0
+      }
+    },
+    "112": {
+      "learned": {
+        "n": 1920,
+        "correct": 106,
+        "nonzero": 1814,
+        "correct_nonzero": 0,
+        "to_zero": 1814
+      },
+      "block": {
+        "n": 1920,
+        "correct": 1920,
+        "nonzero": 1814,
+        "correct_nonzero": 1814,
+        "to_zero": 0
+      }
+    },
+    "128": {
+      "learned": {
+        "n": 1920,
+        "correct": 106,
+        "nonzero": 1814,
+        "correct_nonzero": 0,
+        "to_zero": 1814
+      },
+      "block": {
+        "n": 1920,
+        "correct": 1920,
+        "nonzero": 1814,
+        "correct_nonzero": 1814,
+        "to_zero": 0
+      }
+    }
+  },
+  "noise_gate": [
+    0.00784053560346365,
+    0.007805549073964357,
+    0.007813991978764534,
+    0.00753758242353797,
+    0.007429723162204027
+  ],
+  "half": [
+    88.05856232753173,
+    88.45482153650124,
+    88.3588719387172,
+    91.6118087414441,
+    92.94680558468856
+  ]
+}

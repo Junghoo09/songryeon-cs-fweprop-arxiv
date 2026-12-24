@@ -1,0 +1,6 @@
+7 [('fresh', 384), ('change_value', 384), ('change_query', 384), ('remove_writes', 26), ('swap_tags', 13), ('all_store', 30), ('remap', 384), ('attack_32', 384), ('attack_64', 384), ('attack_128', 0), ('attack_270', 0), ('random_collisions', 384), ('dense63', 384)]
+8 [('fresh', 384), ('change_value', 384), ('change_query', 384), ('remove_writes', 21), ('swap_tags', 33), ('all_store', 66), ('remap', 384), ('attack_32', 384), ('attack_64', 384), ('attack_128', 0), ('attack_270', 0), ('random_collisions', 382), ('dense63', 384)]
+9 [('fresh', 384), ('change_value', 384), ('change_query', 384), ('remove_writes', 26), ('swap_tags', 19), ('all_store', 34), ('remap', 384), ('attack_32', 384), ('attack_64', 384), ('attack_128', 0), ('attack_270', 0), ('random_collisions', 382), ('dense63', 384)]
+10 [('fresh', 384), ('change_value', 384), ('change_query', 384), ('remove_writes', 25), ('swap_tags', 31), ('all_store', 48), ('remap', 384), ('attack_32', 384), ('attack_64', 384), ('attack_128', 0), ('attack_270', 0), ('random_collisions', 383), ('dense63', 384)]
+11 [('fresh', 384), ('change_value', 384), ('change_query', 384), ('remove_writes', 28), ('swap_tags', 18), ('all_store', 40), ('remap', 384), ('attack_32', 384), ('attack_64', 384), ('attack_128', 0), ('attack_270', 0), ('random_collisions', 384), ('dense63', 384)]
+DONE

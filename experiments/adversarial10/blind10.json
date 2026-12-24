@@ -1,0 +1,114 @@
+{
+  "64": {
+    "learned": {
+      "n": 384,
+      "correct": 384,
+      "nonzero": 366,
+      "correct_nonzero": 366,
+      "to_zero": 0
+    },
+    "block": {
+      "n": 384,
+      "correct": 384,
+      "nonzero": 366,
+      "correct_nonzero": 366,
+      "to_zero": 0
+    }
+  },
+  "80": {
+    "learned": {
+      "n": 384,
+      "correct": 358,
+      "nonzero": 366,
+      "correct_nonzero": 340,
+      "to_zero": 26
+    },
+    "block": {
+      "n": 384,
+      "correct": 384,
+      "nonzero": 366,
+      "correct_nonzero": 366,
+      "to_zero": 0
+    }
+  },
+  "88": {
+    "learned": {
+      "n": 384,
+      "correct": 201,
+      "nonzero": 366,
+      "correct_nonzero": 183,
+      "to_zero": 183
+    },
+    "block": {
+      "n": 384,
+      "correct": 384,
+      "nonzero": 366,
+      "correct_nonzero": 366,
+      "to_zero": 0
+    }
+  },
+  "96": {
+    "learned": {
+      "n": 384,
+      "correct": 44,
+      "nonzero": 366,
+      "correct_nonzero": 26,
+      "to_zero": 340
+    },
+    "block": {
+      "n": 384,
+      "correct": 384,
+      "nonzero": 366,
+      "correct_nonzero": 366,
+      "to_zero": 0
+    }
+  },
+  "104": {
+    "learned": {
+      "n": 384,
+      "correct": 18,
+      "nonzero": 366,
+      "correct_nonzero": 0,
+      "to_zero": 366
+    },
+    "block": {
+      "n": 384,
+      "correct": 384,
+      "nonzero": 366,
+      "correct_nonzero": 366,
+      "to_zero": 0
+    }
+  },
+  "112": {
+    "learned": {
+      "n": 384,
+      "correct": 18,
+      "nonzero": 366,
+      "correct_nonzero": 0,
+      "to_zero": 366
+    },
+    "block": {
+      "n": 384,
+      "correct": 384,
+      "nonzero": 366,
+      "correct_nonzero": 366,
+      "to_zero": 0
+    }
+  },
+  "128": {
+    "learned": {
+      "n": 384,
+      "correct": 18,
+      "nonzero": 366,
+      "correct_nonzero": 0,
+      "to_zero": 366
+    },
+    "block": {
+      "n": 384,
+      "correct": 384,
+      "nonzero": 366,
+      "correct_nonzero": 366,
+      "to_zero": 0
+    }
+  }
+}

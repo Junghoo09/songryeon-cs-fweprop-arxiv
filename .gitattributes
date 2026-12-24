@@ -1,1 +1,14 @@
 * text=auto eol=lf
+
+# Preserve bytes of Round 10 evidence across checkouts.
+/results/results_round10*.json -text
+/LITERATURE_SCOUT_R10.md -text
+/ROUND10*_KO.md -text
+/input_audit10.json -text
+/spice10.json -text
+/progress10.json -text
+/scout_api.jsonl -text
+/train10.log -text
+/experiments/adversarial10/** -text
+/experiments/round10b/** -text
+/*10*.sha256 -text

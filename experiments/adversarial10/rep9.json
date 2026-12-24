@@ -1,0 +1,212 @@
+{
+  "seed": 9,
+  "match": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "exact_json": false,
+  "unchanged_and_label_free": true,
+  "checks": 720,
+  "replay": {
+    "seed": 9,
+    "noise_key_repeat": 379,
+    "intermediate_queries": 0,
+    "strict_repeat": 0,
+    "n": 384,
+    "results": [
+      {
+        "arm": [
+          16,
+          true,
+          true
+        ],
+        "gate": [
+          0.996254563331604,
+          0.001401533023454249
+        ],
+        "original": {
+          "correct": 371,
+          "n": 384,
+          "overwrite": [
+            62,
+            62
+          ],
+          "far": [
+            162,
+            169
+          ],
+          "bits": "ffffffffffffffffef7ffffbffefdffffffbfffffffeffffffffffffffff7ffff7ffdfffffeffffffffffffffbfeffff"
+        },
+        "strict": {
+          "correct": 375,
+          "n": 384,
+          "overwrite": [
+            62,
+            62
+          ],
+          "far": [
+            165,
+            169
+          ],
+          "bits": "fffffffffffffff7ff7ffffbffeffffdfffffffffffffffffffffffffffffffff7ffdffffffffffffffffffffbfeffff"
+        }
+      },
+      {
+        "arm": [
+          32,
+          true,
+          true
+        ],
+        "gate": [
+          0.9971160888671875,
+          0.0034898724406957626
+        ],
+        "original": {
+          "correct": 384,
+          "n": 384,
+          "overwrite": [
+            62,
+            62
+          ],
+          "far": [
+            169,
+            169
+          ],
+          "bits": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        "strict": {
+          "correct": 384,
+          "n": 384,
+          "overwrite": [
+            62,
+            62
+          ],
+          "far": [
+            169,
+            169
+          ],
+          "bits": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      },
+      {
+        "arm": [
+          64,
+          true,
+          true
+        ],
+        "gate": [
+          0.997061550617218,
+          0.007813991978764534
+        ],
+        "original": {
+          "correct": 384,
+          "n": 384,
+          "overwrite": [
+            62,
+            62
+          ],
+          "far": [
+            169,
+            169
+          ],
+          "bits": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        "strict": {
+          "correct": 384,
+          "n": 384,
+          "overwrite": [
+            62,
+            62
+          ],
+          "far": [
+            169,
+            169
+          ],
+          "bits": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      },
+      {
+        "arm": [
+          64,
+          false,
+          true
+        ],
+        "gate": [
+          0.5,
+          0.5
+        ],
+        "original": {
+          "correct": 34,
+          "n": 384,
+          "overwrite": [
+            7,
+            62
+          ],
+          "far": [
+            9,
+            169
+          ],
+          "bits": "0000a02040004020a1041002000290001000080001000003001400000200004002000000084000000082044000102001"
+        },
+        "strict": {
+          "correct": 384,
+          "n": 384,
+          "overwrite": [
+            62,
+            62
+          ],
+          "far": [
+            169,
+            169
+          ],
+          "bits": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      },
+      {
+        "arm": [
+          64,
+          true,
+          false
+        ],
+        "gate": [
+          0.9970358610153198,
+          0.008134175091981888
+        ],
+        "original": {
+          "correct": 384,
+          "n": 384,
+          "overwrite": [
+            62,
+            62
+          ],
+          "far": [
+            169,
+            169
+          ],
+          "bits": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        },
+        "strict": {
+          "correct": 384,
+          "n": 384,
+          "overwrite": [
+            62,
+            62
+          ],
+          "far": [
+            169,
+            169
+          ],
+          "bits": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front0_7 1 3.452971 3.467087 83.3
+front0_7 2 3.479186 3.496288 169.8
+front0_7 3 3.723494 3.739619 256.5
+front0_7 4 3.990704 4.007178 343.0
+front0_7 5 4.684316 4.700615 429.6
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front1_7 1 3.350834 3.363984 88.6
+front1_7 2 3.454091 3.473289 175.2
+front1_7 3 3.37618 3.393917 262.0
+front1_7 4 3.293422 3.309602 348.5
+front1_7 5 3.255911 3.27152 435.1
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean0_7 1 2.138407 None 57.2
+clean0_7 2 1.898505 None 112.7
+clean0_7 3 1.818663 None 168.2
+clean0_7 4 1.782056 None 223.6
+clean0_7 5 1.755039 None 278.9
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean1_7 1 2.144866 None 57.0
+clean1_7 2 1.906276 None 112.6
+clean1_7 3 1.820949 None 168.3
+clean1_7 4 1.776806 None 224.0
+clean1_7 5 1.754376 None 279.6
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front0_8 1 3.384178 3.395048 88.7
+front0_8 2 3.54911 3.571787 177.3
+front0_8 3 5.2276 5.236373 270.3
+front0_8 4 4.12689 4.154735 363.3
+front0_8 5 4.373889 4.397607 456.2
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front1_8 1 3.263338 3.273842 95.0
+front1_8 2 3.533282 3.5541 188.1
+front1_8 3 3.651127 3.664968 280.8
+front1_8 4 3.437434 3.454471 373.5
+front1_8 5 3.381922 3.398316 466.2
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean0_8 1 2.131305 None 61.2
+clean0_8 2 1.894434 None 120.9
+clean0_8 3 1.814789 None 180.4
+clean0_8 4 1.775404 None 240.0
+clean0_8 5 2.712937 None 299.7
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean1_8 1 2.137127 None 61.2
+clean1_8 2 1.89876 None 120.8
+clean1_8 3 1.814423 None 180.5
+clean1_8 4 1.767993 None 240.1
+clean1_8 5 1.750076 None 299.7
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front0_9 1 3.618203 3.627745 94.8
+front0_9 2 5.649436 5.659982 187.7
+front0_9 3 4.372136 4.388984 281.1
+front0_9 4 4.838606 4.842565 373.9
+front0_9 5 4.544277 4.546409 466.6
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front1_9 1 3.513905 3.527157 94.9
+front1_9 2 3.531892 3.549522 187.8
+front1_9 3 6.392888 6.407403 280.5
+front1_9 4 4.248016 4.255255 373.2
+front1_9 5 4.647208 4.654867 466.1
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean0_9 1 2.126088 None 61.3
+clean0_9 2 1.896113 None 120.7
+clean0_9 3 3.813082 None 180.3
+clean0_9 4 3.278477 None 240.0
+clean0_9 5 3.047206 None 299.7
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean1_9 1 2.133862 None 61.4
+clean1_9 2 1.902876 None 121.2
+clean1_9 3 4.314212 None 181.0
+clean1_9 4 4.134834 None 240.6
+clean1_9 5 4.074892 None 300.4
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front0_10 1 3.448763 3.473954 94.9
+front0_10 2 3.630505 3.660403 187.9
+front0_10 3 3.693381 3.712467 280.8
+front0_10 4 3.882818 3.899026 373.7
+front0_10 5 9.836058 9.83044 466.3
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front1_10 1 3.601671 3.614287 95.0
+front1_10 2 3.733284 3.752056 187.9
+front1_10 3 3.680933 3.7109 280.6
+front1_10 4 3.712489 3.740495 373.3
+front1_10 5 3.713197 3.735936 466.1
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean0_10 1 2.12431 None 61.2
+clean0_10 2 1.902782 None 120.8
+clean0_10 3 1.814638 None 180.6
+clean0_10 4 1.770424 None 240.4
+clean0_10 5 2.713766 None 300.0
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean1_10 1 2.130779 None 61.3
+clean1_10 2 1.90671 None 120.9
+clean1_10 3 1.810304 None 180.5
+clean1_10 4 1.770751 None 240.4
+clean1_10 5 1.75157 None 300.2
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front0_11 1 3.319059 3.32646 95.1
+front0_11 2 3.578526 3.595333 188.0
+front0_11 3 4.003283 4.022269 280.8
+front0_11 4 4.381347 4.392696 373.6
+front0_11 5 4.507522 4.517124 466.3
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+front1_11 1 3.30376 3.314921 95.0
+front1_11 2 3.345283 3.361917 187.8
+front1_11 3 3.538352 3.559617 280.6
+front1_11 4 4.275287 4.29742 373.5
+front1_11 5 6.016973 6.03392 466.5
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean0_11 1 2.131029 None 61.3
+clean0_11 2 1.903378 None 121.0
+clean0_11 3 1.816921 None 180.8
+clean0_11 4 1.77946 None 240.5
+clean0_11 5 1.760304 None 300.1
+{'loss_error': 0.0, 'gradient_error': 0.0, 'lateral_error': 0.0}
+clean1_11 1 2.138284 None 61.2
+clean1_11 2 1.906838 None 120.8
+clean1_11 3 1.815101 None 180.8
+clean1_11 4 1.773618 None 240.8
+clean1_11 5 1.754678 None 300.7
+DONE

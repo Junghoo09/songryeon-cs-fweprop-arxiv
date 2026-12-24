@@ -3,3 +3,21 @@ __pycache__/
 data_arxiv/*.npy
 smoke_out/
 full_out/
+
+# Round 10 local tools, model snapshots and temporary files
+.deps/
+.spice/
+adc.xlsx
+*.pt
+*.tmp
+metadata.json
+metadata2.json
+spice10/
+main10.log
+refs.log
+cell10.log
+metadata.log
+sweep10.log
+scout[1-4].log
+power10.json
+experiments/adversarial10/replay.sha256
