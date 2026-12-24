@@ -7,6 +7,8 @@
 **Manuscript:** [`paper/paper_en.pdf`](paper/paper_en.pdf) (English, 13 pp.) · [`paper/paper_ko.pdf`](paper/paper_ko.pdf) (Korean, 13 pp.) · [`paper/paper_bilingual_en_ko.pdf`](paper/paper_bilingual_en_ko.pdf) (Combined, 26 pp.)  
 **Permanent DOI (Zenodo / CERN):** [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124) (Concept DOI: [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123))
 
+![Continuity Intelligence Architecture & Mixed-Signal Physical Boundary](assets/hero_continuity_intelligence.png)
+
 ---
 
 ## Author's Note — Why This Exists (저자의 말)
@@ -57,6 +59,101 @@ so I make these words public.
 
 ---
 
+## TL;DR — Why Engineers & Researchers Should Care (30초 핵심 요약)
+
+### 1. Player ≠ Referee: Catching Our Own AI's 95.3% Benchmark Shortcut
+
+> **How does a middle-school-educated researcher who does not derive equations by hand enforce scientific rigor across 787 experiments?**  
+> By treating AI models as untrusted players and separating **Solver (Player)** from **SHA-256-locked Evaluator (Referee)** with a hard runtime `forbid_autograd()` trap.
+>
+> **The real catch (`R9-01A` → `R9-01B`):** In our preliminary length-512 associative recall benchmark, local learning appeared to score an impressive **87.66%**. Rather than celebrating, we audited the generator with causal masking controls and exposed a silent shortcut: the final query key was reappearing in intermediate queries in **95.3% (1,830 / 1,920)** of episodes. Masking only those target intermediate answers crashed recall from **87.66% → 25.93%** (while masking matched non-target keys left recall at **88.18%**). We threw out the inflated score, rebuilt a strict **0%-hint (`0 / 1,920`)** benchmark from scratch, and verified that forward gate eligibility traces recover **54.8%** recall vs. **24.9%** without them—with **0% backpropagation**.
+
+> **[한국어 요약] AI의 95.3% 벤치마크 꼼수를 직접 적발해 목 친 실화 (`Player ≠ Referee`)**  
+> 수식을 직접 유도하지 않는 중졸 저자가 787건의 실험 무결성을 강제한 방법은 단순합니다. 코드를 짜는 AI(**Player**)와 SHA-256으로 봉인된 채점판(**Referee**)을 철저히 분리하고, 런타임에 역전파를 원천 차단하는 `forbid_autograd()` 덫을 깔았습니다.  
+> 예비 평가(길이 512 연상 기억)에서 **87.66%**라는 높은 점수가 나왔을 때, 대조군 마스킹 감사를 걸어 목표 열쇠가 중간 질문에 **95.3%(1,830/1,920)** 재등장하는 **힌트 누수**를 직접 적발했습니다(해당 힌트만 가리면 **25.93%**로 폭락, 다른 열쇠를 가리면 **88.18%** 유지). 부풀려진 점수를 그대로 폐기하고 **힌트 0%(`0/1,920`)** 과제로 재학습해, 게이트 적격 흔적만으로 **54.8%**(흔적 제거 시 **24.9%**)를 뚫어낸 기록을 원본 그대로 공개합니다.
+
+---
+
+### 2. Scorecard at a Glance: What Broke Through vs. Honest Physical Limits (한눈에 보는 성적표)
+
+| Dimension (검증 항목) | Standard Baseline / BPTT (기존 기준) | This Repo — Local CS-FWeProp × 2-Phase Bregman PC (본 레포) | Verdict & Honest Boundary (판정 및 정직한 한계) |
+| :--- | :--- | :--- | :--- |
+| **Backpropagation Usage**<br>역전파 사용률 | 100% reverse-mode autograd across time & space | **0% in both time and space** (`forbid_autograd()` runtime trap in locked harness) | **Verified.** Autograd is only used for exact FP64 gradient audits, BPTT oracle ceilings, and the isolated RLS control. |
+| **Streaming Memory (`L=64 → 4,096`, `B=4`)**<br>스트리밍 메모리 | BPTT explodes **63×**: `3.21 MiB → 202.05 MiB` ($O(L)$ activation tape) | **Byte-exact constant `2.90 MiB` (`3,037,696 B`)** across `L=64, 256, 1024, 4096` (**69.7× lower** at `L=4,096`) | **True $O(1)$ in online streaming.** *(Honest footnote: in batched GPU chunked LM training at `B=32`, spatial PC caches chunk activations for GPU vectorization, so peak delta scales `165.1 → 718.4 MiB` for chunk `16 → 128` vs. BPTT `55.8 → 432.5 MiB`.)* |
+| **2% Analog State Noise + 10% Feedback Mismatch**<br>아날로그 잡음 2% + 비대칭 10% (`1.91M` char LM) | Standard 1-Phase PC (`1P×24`, $\beta=0.02$) **collapses**: predicts space `' '` **91.83%** of the time (`4.922 BPC`, `14.64%` acc) | **2-Phase Bregman PC** ($\beta=0.20$, Adam, equal 48-tick budget): **5/5 seeds survive** at **40.14% acc / 2.927 BPC** (`0/5` failures) | **Clear breakthrough.** Equal-budget 16-cell causal ablation (`R9-02B`) isolates 2-phase centering + larger $\beta$ + Bregman + Adam as the survival mechanism. |
+| **Where BPTT Still Wins & Why 100% Analog Fails**<br>정직하게 밝히는 한계 | Full BPTT hits **82.6%** on overloaded unhinted `L=836`; pure digital SRAM has zero DC offset drift | Compressed key trace $M_k$ hits **29.6%** at `L=836` (beating Recent-16's **26.1%** with 29.5% fewer scalars, and reversing key cosine **0.771 vs. 0.261** at step 900) | **Honest boundary:** Local $M_k$ still trails BPTT (`29.6%` vs `82.6%`) on extreme unhinted `L=836`. In 50 ns switched-capacitor physics, thermal noise ($\propto 1/\sqrt{1-a^2}$) survives, but **persistent DC offset accumulates as $1/(1-a)$**—breaking long traces ($a \ge 0.995$). **Conclusion: 100% analog fails; build a mixed-signal hybrid** (analog for short traces, digital/auto-zeroed for $a \ge 0.995$). |
+
+---
+
+## Key Empirical Evidence — Scrollable Figures (핵심 실측 그래프 3선)
+
+No need to open the PDF first—every chart below is rendered directly from the SHA-256-locked five-seed JSON (`results/results_round9_why_locked.json`).
+
+### Figure 1 — Catching the 95.3% Hint Leak, 0%-Hint Recovery & Key-Trace Reversal
+![Figure 1: Hint Leak Audit, 0%-Hint Recovery & Key Alignment Reversal](assets/fig1_hint_leak_and_key_trace.png)
+- **EN:** **(A)** Causal masking exposed a 95.3% intermediate-query shortcut (`87.66% → 25.93%` drop when masking target answers vs. `88.18%` matched control). **(B)** Rebuilt with `0 / 1,920` hints, forward gate traces recover `54.8%` at `L=512` vs. `24.9%` without them. **(C)** At `L=836`, compressed $M_k$ reverses Recent-16's key-gradient alignment by step 900 (`0.771` vs. `0.261`) as distant (`>64`-step) exact gradient share shifts `5.8% → 72.3%`.
+- **KO:** **(A)** 중간 힌트 마스킹으로 95.3% 누수를 적발(`87.66% → 25.93%` 폭락, 대조군 `88.18%`). **(B)** 힌트 0% 재학습에서 게이트 흔적이 `54.8%` vs `24.9%` 격차를 증명. **(C)** `L=836`에서 학습이 진행될수록 압축 열쇠 흔적($M_k$)이 Recent-16 버퍼의 기울기 정렬도를 역전(`0.771` vs `0.261`).
+
+### Figure 2 — 1-Phase Collapse vs. 2-Phase Bregman Survival Under 2% Analog State Noise
+![Figure 2: 2% Analog Noise Cliff & Equal 48-Tick Factorial Dissection](assets/fig2_noise_cliff_bregman.png)
+- **EN:** **(A)** Under 10% feedback weight mismatch, 1-Phase Standard PC falls off a cliff above `1.25%` state noise (`91.83%` space-token collapse at `2%`), whereas 2-Phase Bregman PC stays stable. **(B)** Under an equal 48-tick budget at `2%` noise (`R9-02B`, 5 seeds), `Breg 2P×24 (β=0.20, Adam)` achieves **40.14% accuracy / 2.927 BPC** with `0/5` failures.
+- **KO:** **(A)** 피드백 비대칭 10% 환경에서 기존 1위상 PC는 상태 잡음 1.25%를 넘자 공백(`' '`)만 91.83% 출력하며 붕괴. **(B)** 동일 48틱 예산의 16셀 인과 분해(`R9-02B`)에서 2위상 Bregman PC($\beta=0.20$, Adam)가 5시드 전원 생존(**40.14% / 2.927 BPC**).
+
+### Figure 3 — Byte-Exact O(1) Streaming Memory & 50 ns Switched-Capacitor Hybrid Boundary
+![Figure 3: O(1) Constant Streaming Memory & 50 ns Mixed-Signal Nonideality Isolation](assets/fig3_memory_and_hybrid_boundary.png)
+- **EN:** **(A)** Streaming training peak CUDA delta (`B=4`) stays byte-identical at **`2.90 MiB` (`3,037,696 B`)** from `L=64` to `L=4,096` while BPTT explodes to **`202.05 MiB`**. **(B)** Single-nonideality isolation (`R9-03B2`) proves zero-mean $k_{\mathrm{B}}T/C$ thermal noise (`10–100 fF`) and $R_{\min}$ floor barely affect recall, while persistent DC offset (`0.5–2.0 mV`) and leakage collapse long-horizon recall via $1/(1-a)$ accumulation—pinpointing the exact analog/digital hybrid split at $a \ge 0.995$.
+- **KO:** **(A)** 온라인 스트리밍 피크 메모리는 `L=64→4,096` 구간 내내 **`2.90 MiB`** 바이트 단위 고정(BPTT는 `202.05 MiB` 폭발). **(B)** 50 ns 커패시터 단일 비이상 분리 실험에서 열잡음과 저항 하한은 버티지만 반복 DC 오프셋(`0.5–2.0 mV`)과 누설이 $1/(1-a)$로 누적되어 붕괴하므로, 짧은 흔적은 아날로그·긴 흔적($a \ge 0.995$)은 디지털로 분리해야 함을 입증.
+
+---
+
+## Don't Trust the Author or the AI — Verify in 30 Seconds (GPU 없이 30초 반칙 검증)
+
+No H100 or GPU cluster required. Clone the repository and audit the locked SHA-256 files, zero-autograd enforcement, and raw five-seed JSON numbers directly on any CPU laptop in under 30 seconds:
+
+```bash
+git clone https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv.git
+cd songryeon-cs-fweprop-arxiv
+
+# 1. Verify SHA-256 lockfiles for all three immutable evaluation harnesses
+sha256sum -c round9_why_locked.sha256 arxiv_suite_locked.sha256 benchmark_locked.sha256
+
+# 2. Audit zero-autograd enforcement (0 backward/autograd.grad calls in solver_round9.py + runtime trap in harness)
+python -c "
+import ast, pathlib
+solver = pathlib.Path('solver_round9.py').read_text(encoding='utf-8')
+harness = pathlib.Path('round9_why_locked.py').read_text(encoding='utf-8')
+tree = ast.parse(solver)
+bad_calls = [n.lineno for n in ast.walk(tree) if isinstance(n, ast.Attribute) and n.attr in ('backward', 'grad')]
+print('solver_round9.py .backward()/.grad() calls:', len(bad_calls), '(expected: 0)')
+print('solver_round9.py @torch.no_grad() guards  :', solver.count('@torch.no_grad()'))
+print('round9_why_locked.py forbid_autograd trap :', 'DISQUALIFIED: Autograd backward/grad called' in harness)
+assert len(bad_calls) == 0 and 'def forbid_autograd():' in harness, 'AUDIT FAILED'
+print('ZERO-AUTOGRAD STATIC AUDIT: PASS')
+"
+
+# 3. Dump the headline 5-seed metrics straight from the locked JSON (no GPU needed)
+python -c "
+import json
+d = json.load(open('results/results_round9_why_locked.json', encoding='utf-8'))
+r1a = d['R9_01_unhinted_long_recall_and_key_gradients']['R9_01A_mqar_intermediate_mask_intervention']['full']['L512']
+r1b = d['R9_01_unhinted_long_recall_and_key_gradients']['R9_01B_mqar_nohint_v2048_5seed']
+r1c = d['R9_01_unhinted_long_recall_and_key_gradients']['R9_01C_overloaded_shared64_long_horizon_5seed']
+r1d = d['R9_01_unhinted_long_recall_and_key_gradients']['R9_01D_memory_scaling_recall_vs_lm']
+r2a = d['R9_02_noise_robustness_causal_dissection']['R9_02A_cliff_1pct_to_2pct_5seed']
+r2b = d['R9_02_noise_robustness_causal_dissection']['R9_02B_factorial16_equal48ticks_5seed']
+r3  = d['R9_03_analog_trace_cell_feasibility']['R9_03B2_single_nonideality_isolation_5seed']
+kt  = [m for m in r1d['recall_by_key_mode'] if m['key_mode']=='key_trace'][0]['cuda_by_length']
+print(f'[R9-01A L512 Hint Audit] unmasked={r1a[\"acc_unmasked\"][\"mean\"]*100:.2f}% -> mask_target={r1a[\"acc_mask_final_key_inter_ans\"][\"mean\"]*100:.2f}% (other={r1a[\"acc_mask_other_key_inter_ans_matched\"][\"mean\"]*100:.2f}%, leak={r1a[\"target_hint_sample_rate\"][\"mean\"]*100:.1f}%)')
+print(f'[R9-01B L512 0%-Hint  ] Mk={r1b[\"SongRyeon_Mk\"][\"curve_5seed\"][\"L512\"][\"acc\"][\"mean\"]*100:.1f}% vs NoGate={r1b[\"NoGateTrace_Mk\"][\"curve_5seed\"][\"L512\"][\"acc\"][\"mean\"]*100:.1f}% vs BPTT={r1b[\"Full_BPTT_Oracle\"][\"curve_5seed\"][\"L512\"][\"acc\"][\"mean\"]*100:.1f}%')
+print(f'[R9-01C L836 Overload ] Mk={r1c[\"SongRyeon_Mk\"][\"curve_5seed\"][\"L836\"][\"acc\"][\"mean\"]*100:.1f}% vs Recent16={r1c[\"Key_Recent16\"][\"curve_5seed\"][\"L836\"][\"acc\"][\"mean\"]*100:.1f}% vs BPTT={r1c[\"Full_BPTT_Oracle\"][\"curve_5seed\"][\"L836\"][\"acc\"][\"mean\"]*100:.1f}%')
+print(f'[R9-01D Memory L64->4K] Local={kt[\"L64\"][\"train_peak_delta_bytes_B4\"]/1048576:.2f}->{kt[\"L4096\"][\"train_peak_delta_bytes_B4\"]/1048576:.2f} MiB vs BPTT={r1d[\"recall_bptt_reference\"][\"L64\"][\"bptt_peak_delta_bytes_B4\"]/1048576:.2f}->{r1d[\"recall_bptt_reference\"][\"L4096\"][\"bptt_peak_delta_bytes_B4\"]/1048576:.2f} MiB')
+print(f'[R9-02A/B 2% Noise    ] Std1P24 space={r2a[\"OrigBaseline_Std_1P24_b002_Adam__sigma_0.0200\"][\"pred_space_ratio\"][\"mean\"]*100:.2f}% ({r2a[\"OrigBaseline_Std_1P24_b002_Adam__sigma_0.0200\"][\"noisy_bpc\"][\"mean\"]:.3f} BPC) | Breg2P24 Adam={r2b[\"Breg_2Px24_b020_Adam\"][\"acc_2pct_noisy\"][\"mean\"]*100:.2f}% ({r2b[\"Breg_2Px24_b020_Adam\"][\"bpc_2pct_noisy\"][\"mean\"]:.3f} BPC, fail={r2b[\"Breg_2Px24_b020_Adam\"][\"failure_rate_2pct\"]*100:.0f}%)')
+print(f'[R9-03B2 50ns Cap Cell] Thermal100fF L428={r3[\"ThermalOnly_100fF\"][\"curve_5seed\"][\"L428\"][\"acc\"][\"mean\"]*100:.1f}% vs Offset2mV L428={r3[\"OffsetOnly_2p0mV\"][\"curve_5seed\"][\"L428\"][\"acc\"][\"mean\"]*100:.1f}% (L836={r3[\"OffsetOnly_2p0mV\"][\"curve_5seed\"][\"L836\"][\"acc\"][\"mean\"]*100:.1f}%)')
+"
+```
+
+---
+
 ## Overview
 
 This repository contains the manuscript, locked evaluation harnesses, local-learning solvers, and aggregated five-seed experimental records investigating online credit assignment in gated fast-weight memories and the sensitivity of spatial predictive coding (PC) and switched-capacitor eligibility traces to simulated mixed-signal errors.
@@ -85,6 +182,12 @@ All local parameter updates run with reverse-mode automatic differentiation disa
 
 ```text
 .
+├── assets/
+│   ├── hero_continuity_intelligence.png     # 3-stage architecture & mixed-signal physical boundary diagram
+│   ├── fig1_hint_leak_and_key_trace.png     # R9-01A/B/C hint-leak audit, 0%-hint recovery & key-trace reversal
+│   ├── fig2_noise_cliff_bregman.png         # R9-02A/B 2% analog noise cliff & equal-48-tick ablation
+│   ├── fig3_memory_and_hybrid_boundary.png  # R9-01D O(1) streaming memory & R9-03B2 50 ns cap boundary
+│   └── social_preview_1280x640.png          # 1280×640 social preview card (GitHub / X / HN / GeekNews)
 ├── paper/
 │   ├── paper_en.pdf                         # English manuscript (pp. 1–13, incl. Appendices A–C)
 │   ├── paper_ko.pdf                         # Korean manuscript (pp. 1–13, incl. Appendices A–C)
