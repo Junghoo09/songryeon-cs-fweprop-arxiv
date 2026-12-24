@@ -1,0 +1,1955 @@
+{
+ "size": "0.6B",
+ "check": {
+  "bytes_by_turn": [
+   [
+    1,
+    294968
+   ],
+   [
+    10,
+    294968
+   ],
+   [
+    100,
+    294968
+   ],
+   [
+    1000,
+    294968
+   ],
+   [
+    10000,
+    294968
+   ]
+  ],
+  "derivative": [
+   1.0857995058621839e-11,
+   1.2267881155381133e-11
+  ]
+ },
+ "rows": [
+  {
+   "seed": 7,
+   "case": "single",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "noise",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "both",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "single",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "noise",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "both",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "single",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "noise",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "both",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "single",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "noise",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "both",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "single",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "noise",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "both",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "single",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "noise",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "case": "both",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "single",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "noise",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "both",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "single",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "noise",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "both",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "single",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "noise",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "both",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "single",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "noise",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "both",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "single",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "noise",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "both",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "single",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "noise",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "case": "both",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "single",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "noise",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "both",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "single",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "noise",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "both",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "single",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "noise",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "both",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "single",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "noise",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "both",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "single",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "noise",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "both",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "single",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "noise",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "case": "both",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "single",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "noise",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "both",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "single",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "noise",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "both",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "single",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "noise",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "both",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "single",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "noise",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "both",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "single",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "noise",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "both",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "single",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "noise",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "case": "both",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "single",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "noise",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "both",
+   "language": "ko",
+   "slot": 0,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "single",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "noise",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "both",
+   "language": "ko",
+   "slot": 1,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "single",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "overwrite",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "noise",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "both",
+   "language": "ko",
+   "slot": 2,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "single",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "noise",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "both",
+   "language": "en",
+   "slot": 3,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "single",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "noise",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "both",
+   "language": "en",
+   "slot": 4,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "single",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "overwrite",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "noise",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "case": "both",
+   "language": "en",
+   "slot": 5,
+   "hit": [
+    0,
+    0,
+    0
+   ],
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "parser": "27028c05932652d9f2e344637963616ec04a4fd8894f7f41cb5f97f52f985d64",
+ "core": "567b4d60cba432baad46beb9c2ba406dde0b728dac53386a816ef667003ac509"
+}

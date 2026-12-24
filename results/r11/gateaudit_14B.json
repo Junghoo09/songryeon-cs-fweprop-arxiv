@@ -1,0 +1,1209 @@
+{
+ "order": [
+  "adaptive",
+  "frozen_same_prior",
+  "zero_logits"
+ ],
+ "rows": [
+  {
+   "seed": 7,
+   "i": 0,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 0,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 0,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 0,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 1,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 1,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 1,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 1,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 2,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 2,
+   "case": "overwrite",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 2,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 2,
+   "case": "both",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 3,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 3,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 3,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 3,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 4,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 4,
+   "case": "overwrite",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 4,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 4,
+   "case": "both",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 5,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 5,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 5,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 7,
+   "i": 5,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 0,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 0,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 0,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 0,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 1,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 1,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 1,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 1,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 2,
+   "case": "single",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 2,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 2,
+   "case": "noise",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 2,
+   "case": "both",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 3,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 3,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 3,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 3,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 4,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 4,
+   "case": "overwrite",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 4,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 4,
+   "case": "both",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 5,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 5,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 5,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 8,
+   "i": 5,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 0,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 0,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 0,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 0,
+   "case": "both",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 1,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 1,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 1,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 1,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 2,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 2,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 2,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 2,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 3,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 3,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 3,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 3,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 4,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 4,
+   "case": "overwrite",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 4,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 4,
+   "case": "both",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 5,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 5,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 5,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 9,
+   "i": 5,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 0,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 0,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 0,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 0,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 1,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 1,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 1,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 1,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 2,
+   "case": "single",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 2,
+   "case": "overwrite",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 2,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 2,
+   "case": "both",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 3,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 3,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 3,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 3,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 4,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 4,
+   "case": "overwrite",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 4,
+   "case": "noise",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 4,
+   "case": "both",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 5,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 5,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 5,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 10,
+   "i": 5,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 0,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 0,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 0,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 0,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 1,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 1,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 1,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 1,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 2,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 2,
+   "case": "overwrite",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 2,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 2,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 3,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 3,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 3,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 3,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 4,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 4,
+   "case": "overwrite",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 4,
+   "case": "noise",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 4,
+   "case": "both",
+   "exact": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 5,
+   "case": "single",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 5,
+   "case": "overwrite",
+   "exact": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 5,
+   "case": "noise",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "seed": 11,
+   "i": 5,
+   "case": "both",
+   "exact": [
+    1,
+    1,
+    0
+   ]
+  }
+ ]
+}
