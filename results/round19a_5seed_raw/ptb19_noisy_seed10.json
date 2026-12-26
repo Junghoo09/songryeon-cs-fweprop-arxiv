@@ -1,0 +1,62 @@
+{
+  "seed": 10,
+  "noisy": true,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_bpc": 3.3054,
+      "test_bpc": 2.9153,
+      "noisy_test_bpc": 2.9191,
+      "min_lateral_eigs": [
+        0.00867,
+        0.00327,
+        0.00205
+      ]
+    },
+    {
+      "epoch": 2,
+      "train_bpc": 2.8127,
+      "test_bpc": 2.6943,
+      "noisy_test_bpc": 2.6995,
+      "min_lateral_eigs": [
+        0.00617,
+        0.00313,
+        0.00204
+      ]
+    },
+    {
+      "epoch": 3,
+      "train_bpc": 2.6693,
+      "test_bpc": 2.5674,
+      "noisy_test_bpc": 2.5737,
+      "min_lateral_eigs": [
+        0.00818,
+        0.0038,
+        0.00248
+      ]
+    },
+    {
+      "epoch": 4,
+      "train_bpc": 2.5438,
+      "test_bpc": 2.4668,
+      "noisy_test_bpc": 2.4734,
+      "min_lateral_eigs": [
+        0.00908,
+        0.00377,
+        0.00215
+      ]
+    },
+    {
+      "epoch": 5,
+      "train_bpc": 2.4603,
+      "test_bpc": 2.4003,
+      "noisy_test_bpc": 2.4073,
+      "min_lateral_eigs": [
+        0.00515,
+        0.00371,
+        0.00234
+      ]
+    }
+  ],
+  "elapsed_sec": 357.67
+}

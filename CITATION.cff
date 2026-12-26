@@ -1,37 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this software or manuscript, please cite it using the metadata from this file."
-title: "Gated Fast-Weight Eligibility Traces and Predictive Coding under Simulated Mixed-Signal Nonidealities"
-type: software
+message: "If you use this software, locked benchmark suite, or manuscript, please cite it as below."
 authors:
   - family-names: "Huh"
     given-names: "Junghoo"
-    affiliation: "Independent Researcher"
-version: "1.0.0"
-doi: "10.5281/zenodo.25549124"
-date-released: "2026-12-23"
-license: MIT
-repository-code: "https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv"
+title: "Sylvester-Congruence Plasticity, Left-Sketched Forward RTRL, and Survival-Tone State Vessels for Zero-Backpropagation Continual Learning"
+version: 2.0.0
+doi: 10.5281/zenodo.25549123
+date-released: 2026-12-26
 url: "https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv"
-abstract: >-
-  Motivated by overcoming AI context-window amnesia through Continuity Intelligence
-  (연속성 지능)—an always-on, cost-effective, real-time continual-learning controller
-  aimed in the medium term at orchestrating LLM agents in place of a human, and in
-  the long term at non-GPU mixed-signal/neuromorphic hardware—this repository provides
-  the bilingual manuscript, SHA-256 locked evaluation harnesses (787 five-seed runs),
-  backpropagation-free solvers (forbid_autograd()), and single-cell 50 ns ngspice
-  verification investigating gated fast-weight forward eligibility traces, two-phase
-  Bregman spatial predictive coding under 2% state noise and 10% feedback mismatch,
-  and switched-capacitor thermal noise versus 1/(1-a) offset/leakage accumulation.
-keywords:
-  - "Continuity Intelligence"
-  - "연속성 지능"
-  - "fast weights"
-  - "eligibility traces"
-  - "e-prop"
-  - "predictive coding"
-  - "Bregman divergence"
-  - "mixed-signal neuromorphic"
-  - "switched-capacitor"
-  - "continual learning"
-  - "local learning"
-  - "LLM agent orchestration"
+repository-code: "https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv"
+license: MIT

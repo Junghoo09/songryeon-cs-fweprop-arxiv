@@ -1,13 +1,40 @@
-# Gated Fast-Weight Eligibility Traces and Predictive Coding under Simulated Mixed-Signal Nonidealities
+# Sylvester-Congruence Plasticity, Left-Sketched Forward RTRL, and Survival-Tone State Vessels for Zero-Backpropagation Continual Learning (v2)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
+*(Includes v1 Baseline Archive: Gated Fast-Weight Eligibility Traces and Predictive Coding under Simulated Mixed-Signal Nonidealities)*
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549123.svg)](https://doi.org/10.5281/zenodo.25549123)
+[![v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
 [![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
 
 **Author:** Junghoo Huh (Independent Researcher)  
-**Manuscript:** [`paper/paper_en.pdf`](paper/paper_en.pdf) (English, 13 pp.) · [`paper/paper_ko.pdf`](paper/paper_ko.pdf) (Korean, 13 pp.) · [`paper/paper_bilingual_en_ko.pdf`](paper/paper_bilingual_en_ko.pdf) (Combined, 26 pp.)  
-**Permanent DOI (Zenodo / CERN):** [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124) (Concept DOI: [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123))
+**v2 Preprint (Dec 26, 2026):** [`paper/paper_v2_en.pdf`](paper/paper_v2_en.pdf) (English v2 Preprint) · [`paper/technical_report_r20_ko.pdf`](paper/technical_report_r20_ko.pdf) (Korean R20 Report)  
+**v1 Archive Manuscripts:** [`paper/paper_en.pdf`](paper/paper_en.pdf) (EN, 13 pp.) · [`paper/paper_ko.pdf`](paper/paper_ko.pdf) (KO, 13 pp.) · [`paper/paper_bilingual_en_ko.pdf`](paper/paper_bilingual_en_ko.pdf) (26 pp.)  
+**Permanent DOI (Zenodo / CERN):** Concept DOI [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123) (v1 DOI: [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124))
 
 ![Continuity Intelligence Architecture & Mixed-Signal Physical Boundary](assets/hero_continuity_intelligence.png)
+
+---
+
+## What's New in v2 (2026-12-26) — Breaking v1's Three Open Walls Under the Same Locked Referee
+
+In **v1**, our SHA-256-locked zero-autograd harness (`round9_why_locked.py`, `SHA-256: 31d97e45...`, `39,386` exact state scalars/sample) honestly exposed three unsolved failure modes: (1) overloaded unhinted `L = 836` recall stalled at **`29.74%`** (`571/1,920`), (2) 5-epoch PTB spatial predictive coding suffered late-epoch Jordan-whitening spikes (Seed 9 jumping to `3.05–4.07` BPC clean and `4.70–9.83` BPC at `2%` analog noise), and (3) `batch = 1` domain streaming (`A1 → B → A2`) suffered severe negative transfer (`-3.1704` BPC).
+
+**v2** resolves all three walls *without modifying a single byte* of `round9_why_locked.py` or `solver_round9.py`, and extends the substrate to survival-tone (`Vedana`) state vessels and non-destructive content-addressed memory lineage:
+
+| Locked 5-Seed Benchmark (`Seeds 7..11`, `0%` Autograd) | v1 Baseline (`Round 9`) | v2 Breakthrough (`Round 19A / Round 20`) | Core Mechanism & Honest Scope |
+| :--- | :--- | :--- | :--- |
+| **Wall 1: Unhinted `L = 836` Recall**<br>(`39,386` exact state scalars, `0/1,920` hints) | `571 / 1,920` (**`29.74%`**) | **`1,460 / 1,920` (`76.04%`)**<br>*(median `82.03%`, best `91.67%`)* | **Theorem 2:** 16-row Hadamard left-sketched forward RTRL commutes with Delta right-erasure (`16×` trace compression; FP64 FD error `1.60e-11`). |
+| **Wall 2A: PTB 5-Epoch Stability (Clean)**<br>(`1.91M` char LM, `20` epoch transitions) | `2.3979 BPC` (`3/20` spikes) | **`1.7691 BPC` (`0/20` spikes)**<br>*(ep-3 mean `1.8403`; 5/5 beat 3-ep Full BPTT `1.8612`)* | **Theorem 1:** Sylvester-Congruence lateral precision $M_{t+1} = P_t \tilde{M}_t P_t^\top \succ 0$ eliminates negative eigenvalue flips (`min_eig >= +0.00386`). |
+| **Wall 2A: PTB `2%` State Noise + `10%` Mismatch**<br>(Noisy train & noisy eval, 5 epochs) | `5.5984 BPC` (`9/20` spikes) | **`2.4062 BPC` (`0/20` spikes)**<br>*(SD `0.0363`, `min_eig >= +0.00180`)* | Sylvester-Congruence + SNR-normalized local `Soft-Lion` silences zero-mean noise random walks on quiescent synapses. |
+| **Wall 2B: `Batch = 1` Continual Stream (`A1→B→A2`)**<br>(`2%` analog noise, `30,720` tokens) | `-3.1704 BPC` `A2` loss | **`+0.1468 BPC` online (`5/5 > 0`)**<br>*(`+0.3035 BPC` on held-out `A_val`)* | Benna–Fusi two-timescale synaptic cascade (`slow`, `imp`) cuts domain-shift forgetting `4.2×–37.7×`. |
+| **Round 20: Dyadic Vessel × Survival Tone (`Vedana`)**<br>(Latent 16-turn regime + 14-step quiet noise) | `19.08 / 96` turns (`no_tone`)<br>`71.37 / 96` (`no_vessel`) | **`96.00 / 96` turns (`0.0%` fail)**<br>*(`95.86%` partner action pred)* | Multi-timescale `8×8` numeric vessel ($\gamma_r \in [0.55, 0.96]$) + homeostatic survival-tone 3-factor local plasticity. |
+| **Round 20: Epistemic Hash Lineage & 2-Hop Field**<br>(`core_ledger.py` + incremental `CS-Delta`) | `26.7%` zero-overlap 2-hop | **`96.7%` 2-hop · `8/8` lineage audit** | Separates code-owned `Absolute` SHA-256 leaves (`depth=0`) from `Relative` (`1:1`) & `Mixed` (bundle) nodes with non-destructive invalidation. |
+
+### Verify All v2 Lockfiles, Zero-Autograd ASTs, FP64 Theorems & 5-Seed Raw JSONs in 5 Seconds (Zero Dependencies!)
+
+```bash
+python round19_20/verify_v2_cpu_30s.py
+```
 
 ---
 
@@ -182,6 +209,15 @@ All local parameter updates run with reverse-mode automatic differentiation disa
 
 ```text
 .
+├── round19_20/                              # v2 Breakthrough Solvers, Theorems & Zero-Dependency Audit
+│   ├── verify_v2_cpu_30s.py                 # 5-second zero-dependency CPU audit (lockfiles, AST, FP64 proofs, JSONs)
+│   ├── verify_theorems_fp64.py              # PyTorch FP64 proofs of Theorem 1 (Sylvester) & Theorem 2 (Hadamard RTRL)
+│   ├── graft19_recall.py                    # 39,386-scalar Hadamard left-sketched forward RTRL solver (L=836 76.04%)
+│   ├── sylvester_plasticity19.py            # Sylvester-Congruence lateral precision + Soft-Lion + Benna-Fusi cascade
+│   ├── run_r19a_locked_5seed.py             # Portable 5-seed locked-referee reproduction runner
+│   ├── core_ledger.py                       # Code-owned Absolute / Relative / Mixed SHA-256 provenance DAG
+│   ├── vessel_neural.py                     # Multi-timescale 8x8 state vessel & survival-tone 3-factor plasticity
+│   └── dyadic_vedana_bench.py               # Portable CPU 5-seed dyadic latent-regime survival-tone benchmark
 ├── assets/
 │   ├── hero_continuity_intelligence.png     # 3-stage architecture & mixed-signal physical boundary diagram
 │   ├── fig1_hint_leak_and_key_trace.png     # R9-01A/B/C hint-leak audit, 0%-hint recovery & key-trace reversal
@@ -189,15 +225,18 @@ All local parameter updates run with reverse-mode automatic differentiation disa
 │   ├── fig3_memory_and_hybrid_boundary.png  # R9-01D O(1) streaming memory & R9-03B2 50 ns cap boundary
 │   └── social_preview_1280x640.png          # 1280×640 social preview card (GitHub / X / HN / GeekNews)
 ├── paper/
-│   ├── paper_en.pdf                         # English manuscript (pp. 1–13, incl. Appendices A–C)
-│   ├── paper_ko.pdf                         # Korean manuscript (pp. 1–13, incl. Appendices A–C)
-│   ├── paper_bilingual_en_ko.pdf            # Combined English + Korean edition (26 pp.)
+│   ├── paper_v2_en.pdf                      # v2 English preprint (6 pp., Sylvester + Hadamard RTRL + Survival Vessel)
+│   ├── paper_v2_en.typ                      # Typst source for v2 English preprint
+│   ├── technical_report_r20_ko.pdf          # v2 Korean Round 20 technical report (3 pp.)
+│   ├── paper_en.pdf                         # v1 English baseline manuscript (pp. 1–13, incl. Appendices A–C)
+│   ├── paper_ko.pdf                         # v1 Korean baseline manuscript (pp. 1–13, incl. Appendices A–C)
+│   ├── paper_bilingual_en_ko.pdf            # v1 Combined English + Korean edition (26 pp.)
 │   └── spice/
 │       ├── trace_cell_e1wa_50ns.cir         # Reference 50 ns switched-capacitor ngspice netlist
 │       └── SPICE_VERIFICATION_GUIDE_KO.md   # Single-cell transient verification notes
-├── round9_why_locked.py                     # Main evaluation harness (Round 9, 486 jobs)
+├── round9_why_locked.py                     # Immutable evaluation harness (Round 9 / v2 referee, 486 jobs)
 ├── round9_why_locked.sha256                 # SHA-256 lockfile for Round 9 harness
-├── solver_round9.py                         # Main local-learning solver & behavioral trace model
+├── solver_round9.py                         # Base local-learning solver & behavioral trace model
 ├── arxiv_suite_locked.py                    # Preliminary evaluation harness (Round 8.5, 301 jobs)
 ├── arxiv_suite_locked.sha256                # SHA-256 lockfile for Round 8.5 harness
 ├── solver_round8.py                         # Preliminary Round 8.5 solver
@@ -207,17 +246,20 @@ All local parameter updates run with reverse-mode automatic differentiation disa
 ├── data_arxiv/
 │   └── ptb_manifest.json                    # Dataset split hashes (TinyShakespeare, PTB)
 ├── results/
-│   ├── results_round9_why_locked.json       # Aggregated 5-seed metrics for all 486 Round 9 jobs
-│   ├── results_arxiv_5seed_locked.json      # Aggregated 5-seed metrics for all 301 Round 8.5 jobs
+│   ├── round19a_5seed_raw/                  # Raw per-seed v2 JSON outputs (25 files: recall, ptb, stream)
+│   ├── results_round19a_summary.json        # Aggregated v2 Round 19A 5-seed metrics
+│   ├── results_round20_dyadic_vedana_5seed.json  # 5-seed Dyadic Vessel x Survival-Tone ablation metrics
+│   ├── results_round20_core_lineage_eval.json    # 8/8 epistemic hash-lineage & non-destructive invalidation checks
+│   ├── results_round9_why_locked.json       # Aggregated v1 5-seed metrics for all 486 Round 9 jobs
+│   ├── results_arxiv_5seed_locked.json      # Aggregated v1 5-seed metrics for all 301 Round 8.5 jobs
 │   ├── results_round8_5_locked.json         # Preliminary Round 8.5 snapshot
 │   └── spice_cell_waveforms_r9.json         # Behavioral & single-cell reference voltage traces
 ├── docs/
 │   ├── ROUND9_SOLVER_SPEC.md                # Evaluator–solver interface contract (Round 9)
 │   ├── ARXIV_SOLVER_SPEC.md                 # Evaluator–solver interface contract (Round 8.5)
 │   └── SOLVER_SPEC.md                       # Base Round 8 interface contract
-├── logs/                                    # Worker execution logs
 ├── AUTHOR_NOTE_RAW_KO.md                    # Unedited Korean original of Author's Note
-├── CITATION.cff                             # GitHub & Zenodo DOI citation metadata
+├── CITATION.cff                             # GitHub & Zenodo DOI citation metadata (v2.0.0)
 ├── SHA256SUMS.txt                           # Full repository SHA-256 manifest
 └── LICENSE                                  # MIT (code) / CC BY 4.0 (manuscript)
 ```
@@ -272,9 +314,20 @@ Junghoo Huh directed problem formulation, hardware constraints, benchmark auditi
 ## Citation
 
 ```bibtex
+@misc{huh2026sylvester,
+  author       = {Junghoo Huh},
+  title        = {Sylvester-Congruence Plasticity, Left-Sketched Forward RTRL, and Survival-Tone State Vessels for Zero-Backpropagation Continual Learning},
+  year         = {2026},
+  version      = {2.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25549123},
+  url          = {https://doi.org/10.5281/zenodo.25549123},
+  howpublished = {\url{https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv}}
+}
+
 @misc{huh2026gated,
   author       = {Junghoo Huh},
-  title        = {Gated Fast-Weight Eligibility Traces and Predictive Coding under Simulated Mixed-Signal Nonidealities},
+  title        = {Gated Fast-Weight Eligibility Traces and Predictive Coding under Simulated Mixed-Signal Nonidealities (v1)},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25549124},

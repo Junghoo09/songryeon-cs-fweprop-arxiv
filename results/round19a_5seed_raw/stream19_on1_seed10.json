@@ -1,0 +1,25 @@
+{
+  "seed": 10,
+  "on": true,
+  "phases": [
+    {
+      "stage": 0,
+      "pre_bpc": 4.5194,
+      "A_val": 4.2601,
+      "B_val": 4.4472
+    },
+    {
+      "stage": 1,
+      "pre_bpc": 3.8273,
+      "A_val": 4.4826,
+      "B_val": 3.5241
+    },
+    {
+      "stage": 2,
+      "pre_bpc": 3.9912,
+      "A_val": 3.9237,
+      "B_val": 3.5513
+    }
+  ],
+  "elapsed_sec": 302.91
+}

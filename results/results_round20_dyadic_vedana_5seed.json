@@ -1,0 +1,410 @@
+{
+  "experiment": "Dyadic_Vessel_Vedana_5Seed_Controlled_Ablation",
+  "philosophy_source": "Dyadic_Vessel_Functional_Consciousness_Philosophy_2026_07_03.md",
+  "autograd_calls": 0,
+  "seeds": [
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "elapsed_sec": 29.36,
+  "summary": {
+    "random_agent": {
+      "episode_survival_turns": {
+        "mean": 21.924,
+        "sd": 1.9023,
+        "per_seed": [
+          21,
+          23.5,
+          23.12,
+          23,
+          19
+        ]
+      },
+      "terminal_failure_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "mean_matrix_prediction_error": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_tone_prediction_error": {
+        "mean": 0.1532,
+        "sd": 0.0029,
+        "per_seed": [
+          0.15018,
+          0.15045,
+          0.15497,
+          0.1537,
+          0.15688
+        ]
+      },
+      "partner_action_prediction_accuracy": {
+        "mean": 0.2617,
+        "sd": 0.0162,
+        "per_seed": [
+          0.2381,
+          0.2633,
+          0.2838,
+          0.2636,
+          0.2599
+        ]
+      },
+      "resource_integrity_auc": {
+        "mean": 0.1468,
+        "sd": 0.0149,
+        "per_seed": [
+          0.1435,
+          0.1612,
+          0.1606,
+          0.1438,
+          0.1251
+        ]
+      },
+      "same_failure_repeat_rate": {
+        "mean": 0.251,
+        "sd": 0.0417,
+        "per_seed": [
+          0.2237,
+          0.253,
+          0.2593,
+          0.2048,
+          0.3143
+        ]
+      }
+    },
+    "no_vessel_survival_tone": {
+      "episode_survival_turns": {
+        "mean": 71.374,
+        "sd": 10.8044,
+        "per_seed": [
+          62.5,
+          87.38,
+          69.62,
+          61.12,
+          76.25
+        ]
+      },
+      "terminal_failure_rate": {
+        "mean": 0.625,
+        "sd": 0.2652,
+        "per_seed": [
+          0.875,
+          0.25,
+          0.625,
+          0.875,
+          0.5
+        ]
+      },
+      "mean_matrix_prediction_error": {
+        "mean": 0.0001,
+        "sd": 0.0,
+        "per_seed": [
+          0.0001,
+          0.00014,
+          0.00015,
+          0.00015,
+          0.00013
+        ]
+      },
+      "mean_tone_prediction_error": {
+        "mean": 0.1463,
+        "sd": 0.0106,
+        "per_seed": [
+          0.15118,
+          0.12754,
+          0.14997,
+          0.14961,
+          0.15313
+        ]
+      },
+      "partner_action_prediction_accuracy": {
+        "mean": 0.6762,
+        "sd": 0.0792,
+        "per_seed": [
+          0.594,
+          0.8019,
+          0.6661,
+          0.6288,
+          0.6902
+        ]
+      },
+      "resource_integrity_auc": {
+        "mean": 0.9194,
+        "sd": 0.3685,
+        "per_seed": [
+          0.6064,
+          1.5174,
+          0.8498,
+          0.6392,
+          0.9841
+        ]
+      },
+      "same_failure_repeat_rate": {
+        "mean": 0.0368,
+        "sd": 0.0144,
+        "per_seed": [
+          0.0275,
+          0.0513,
+          0.0317,
+          0.0526,
+          0.0208
+        ]
+      }
+    },
+    "vessel_no_tone": {
+      "episode_survival_turns": {
+        "mean": 19.076,
+        "sd": 2.3791,
+        "per_seed": [
+          15.5,
+          20,
+          21.88,
+          18.25,
+          19.75
+        ]
+      },
+      "terminal_failure_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "mean_matrix_prediction_error": {
+        "mean": 0.0205,
+        "sd": 0.0013,
+        "per_seed": [
+          0.02126,
+          0.01965,
+          0.01956,
+          0.02241,
+          0.01975
+        ]
+      },
+      "mean_tone_prediction_error": {
+        "mean": 0.1557,
+        "sd": 0.005,
+        "per_seed": [
+          0.16262,
+          0.15316,
+          0.15471,
+          0.1586,
+          0.14956
+        ]
+      },
+      "partner_action_prediction_accuracy": {
+        "mean": 0.2597,
+        "sd": 0.0407,
+        "per_seed": [
+          0.3266,
+          0.2594,
+          0.2371,
+          0.2192,
+          0.2563
+        ]
+      },
+      "resource_integrity_auc": {
+        "mean": 0.1282,
+        "sd": 0.013,
+        "per_seed": [
+          0.1063,
+          0.1269,
+          0.1349,
+          0.1341,
+          0.1387
+        ]
+      },
+      "same_failure_repeat_rate": {
+        "mean": 0.2498,
+        "sd": 0.0491,
+        "per_seed": [
+          0.3231,
+          0.2405,
+          0.1954,
+          0.2206,
+          0.2692
+        ]
+      }
+    },
+    "vessel_random_tone": {
+      "episode_survival_turns": {
+        "mean": 22.15,
+        "sd": 4.6891,
+        "per_seed": [
+          17.38,
+          21.5,
+          21.25,
+          30,
+          20.62
+        ]
+      },
+      "terminal_failure_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "mean_matrix_prediction_error": {
+        "mean": 0.0292,
+        "sd": 0.0013,
+        "per_seed": [
+          0.0311,
+          0.02794,
+          0.02866,
+          0.02819,
+          0.02995
+        ]
+      },
+      "mean_tone_prediction_error": {
+        "mean": 0.1682,
+        "sd": 0.0059,
+        "per_seed": [
+          0.17705,
+          0.1685,
+          0.16836,
+          0.16063,
+          0.16626
+        ]
+      },
+      "partner_action_prediction_accuracy": {
+        "mean": 0.5657,
+        "sd": 0.0406,
+        "per_seed": [
+          0.5072,
+          0.6134,
+          0.5471,
+          0.5729,
+          0.5879
+        ]
+      },
+      "resource_integrity_auc": {
+        "mean": 0.1527,
+        "sd": 0.0377,
+        "per_seed": [
+          0.1155,
+          0.15,
+          0.1534,
+          0.2143,
+          0.1302
+        ]
+      },
+      "same_failure_repeat_rate": {
+        "mean": 0.3411,
+        "sd": 0.1297,
+        "per_seed": [
+          0.3857,
+          0.3051,
+          0.4103,
+          0.1346,
+          0.4697
+        ]
+      }
+    },
+    "vessel_survival_tone": {
+      "episode_survival_turns": {
+        "mean": 96,
+        "sd": 0.0,
+        "per_seed": [
+          96,
+          96,
+          96,
+          96,
+          96
+        ]
+      },
+      "terminal_failure_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_matrix_prediction_error": {
+        "mean": 0.0099,
+        "sd": 0.0006,
+        "per_seed": [
+          0.01077,
+          0.00951,
+          0.01032,
+          0.00946,
+          0.0093
+        ]
+      },
+      "mean_tone_prediction_error": {
+        "mean": 0.0364,
+        "sd": 0.004,
+        "per_seed": [
+          0.04127,
+          0.03293,
+          0.03989,
+          0.03223,
+          0.03588
+        ]
+      },
+      "partner_action_prediction_accuracy": {
+        "mean": 0.9586,
+        "sd": 0.0115,
+        "per_seed": [
+          0.944,
+          0.972,
+          0.9505,
+          0.9668,
+          0.9596
+        ]
+      },
+      "resource_integrity_auc": {
+        "mean": 2.3629,
+        "sd": 0.002,
+        "per_seed": [
+          2.3602,
+          2.3614,
+          2.3649,
+          2.3632,
+          2.3646
+        ]
+      },
+      "same_failure_repeat_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

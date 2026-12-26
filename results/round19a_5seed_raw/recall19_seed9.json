@@ -1,0 +1,17 @@
+{
+  "seed": 9,
+  "correct": 333,
+  "n": 384,
+  "acc_pct": 86.72,
+  "overwrite": [
+    55,
+    62
+  ],
+  "gates": {
+    "eta_on_STORE_val": 0.653,
+    "eta_on_NOISE_val": 0.0612,
+    "gam_on_NOISE_val": 0.9905
+  },
+  "ledger_total_scalars": 39386,
+  "elapsed_sec": 539.71
+}
