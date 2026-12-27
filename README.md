@@ -1,17 +1,45 @@
-# Sylvester-Congruence Plasticity, Left-Sketched Forward RTRL, and Survival-Tone State Vessels for Zero-Backpropagation Continual Learning (v2)
+# One-Way Complex Diodes, 106.8M Zero-Autograd Scaling Laws (`WY-ℂS-FWeProp`), and Sylvester-Congruence Plasticity for Continual Learning (v3)
 
-*(Includes v1 Baseline Archive: Gated Fast-Weight Eligibility Traces and Predictive Coding under Simulated Mixed-Signal Nonidealities)*
+*(Includes v2 Sylvester/RTRL/Vessel Breakthroughs & v1 Mixed-Signal Eligibility-Trace Baseline Archive)*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549123.svg)](https://doi.org/10.5281/zenodo.25549123)
 [![v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
 [![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
 
 **Author:** Junghoo Huh (Independent Researcher)  
-**v2 Preprint (Dec 26, 2026):** [`paper/paper_v2_en.pdf`](paper/paper_v2_en.pdf) (English v2 Preprint) · [`paper/technical_report_r20_ko.pdf`](paper/technical_report_r20_ko.pdf) (Korean R20 Report)  
+**v3 Monograph (Dec 27, 2026):** [`paper/technical_report_r21_r22_ko.pdf`](paper/technical_report_r21_r22_ko.pdf) (Korean R21–R22 Monograph: Complex Diode & 106.8M Scaling Law)  
+**v2 Preprints (Dec 26, 2026):** [`paper/paper_v2_en.pdf`](paper/paper_v2_en.pdf) (English v2 Preprint) · [`paper/technical_report_r20_ko.pdf`](paper/technical_report_r20_ko.pdf) (Korean R20 Report)  
 **v1 Archive Manuscripts:** [`paper/paper_en.pdf`](paper/paper_en.pdf) (EN, 13 pp.) · [`paper/paper_ko.pdf`](paper/paper_ko.pdf) (KO, 13 pp.) · [`paper/paper_bilingual_en_ko.pdf`](paper/paper_bilingual_en_ko.pdf) (26 pp.)  
 **Permanent DOI (Zenodo / CERN):** Concept DOI [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123) (v1 DOI: [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124))
 
 ![Continuity Intelligence Architecture & Mixed-Signal Physical Boundary](assets/hero_continuity_intelligence.png)
+
+---
+
+## What's New in v3 (2026-12-27) — One-Way Complex Diodes (`ℂ \ ℝ → ℝ`) & 106.8M Zero-Autograd Scaling Law on `enwik8`
+
+Historically, zero-backpropagation methods (such as Direct Feedback Alignment or shallow local rules) break down when scaled in depth and width, flatlining before `10M–100M` parameters. **v3 (`Round 21` & `Round 22`)** introduces an algebraic **One-Way Complex Information Diode** ($\Pi_\phi(z) = \operatorname{Re}(e^{-i\phi}\odot z): \mathbb{C}^d \to \mathbb{R}^d$, $\dim\ker\Pi_\phi = d > 0$), **Exact Chunk-Local WY Triangular Adjoints (`0%` Autograd)**, and **Isometric Orthogonal Subspace Multiplexing** ($E_\ell = E_{\text{out}} Q_\ell$, $Q_\ell \in O(d)$, `+0` extra parameters, resolving the $\operatorname{rank}(E_{\text{out}}) \le 256 < d$ hidden nullspace bottleneck), demonstrating clean monotonic power-law scaling up to **`106,759,632` parameters (`12` layers)** on Hutter Prize `enwik8` (`2.62M` unique UTF-8 bytes/run, single pass on `RTX 5080 16GB`):
+
+| Benchmark / Scale (`0%` Autograd in R21/R22 & DFA) | Non-Backprop / Stateless Baseline | **SongRyeon v3 (`R21 / R22 WY-ℂS-FWeProp`, `0%` Autograd)** | Exact Global Backprop (`100%` Autograd Ref) & Honest Scope |
+| :--- | :--- | :--- | :--- |
+| **R21: 14-Case Multi-Agent Orchestra Continuity**<br>(Polarity inversion, stale brief, cap/port attacks) | Stateless: `35.71%` (`0%` block)<br>Real-Cosine RAG: `35.71%` (`0%` block) | **`100.0%` (`14 / 14`)**<br>*(`9/9` attacks blocked, `5/5` valid passed)* | Imaginary Hermitian torque $\operatorname{Im}(z_{\text{contract}}^H z_{\text{claim}})$ separates consensus from contradiction (`FP64` Theorems `C1–C4`). |
+| **R21: `L = 2,048` 4-Layer Temporal Order (5 Seeds)**<br>(`360M` tokens, byte-matched fast-weight control) | `4L` Real (`ω=0`): `35.06 ± 2.83%`<br>`4L` Real `2×State`: `38.92 ± 4.66%` | **`58.16 ± 2.11%`** *(best `62.21%`)*<br>*(`+19.2 ~ +23.1%p` win on `5 / 5` seeds)* | Head-coherent unitary phase clocks $\lambda_{\ell,h} = \gamma_{\ell,h} e^{i\omega_{\ell,h}}$ + strict 1-way single-projection $\phi$-diode. |
+| **R22 `enwik8` Scale 1: `1.73M`** (`4L, d=192, H=6`) | DFA: `4.0662 BPB` | **`2.7422 BPB`** (`0.40 GB`, `77.8s`) | `2.5430 BPB` (`0.72 GB`, `91.6s`) |
+| **R22 `enwik8` Scale 2: `6.95M`** (`6L, d=320, H=10`) | DFA: `4.2264 BPB` *(degrades)* | **`2.6945 BPB`** (`0.71 GB`, `113.5s`) | `2.4471 BPB` (`1.68 GB`, `135.1s`) |
+| **R22 `enwik8` Scale 3: `23.41M`** (`8L, d=512, H=16`) | DFA: `4.0321 BPB` | **`2.6621 BPB`** (`1.30 GB`, `151.0s`) | `2.3766 BPB` (`3.53 GB`, `180.6s`) |
+| **R22 `enwik8` Scale 4: `106.76M`** (`12L, d=896, H=28`) | DFA: `4.0049 BPB` (`3.59 GB`) | **`2.6014 BPB`** (**`3.33 GB`**, `230.6s`) | `2.3444 BPB` (**`9.76 GB`**, `277.4s` — R22 uses **`2.93×` less VRAM**) |
+| **Power-Law Fit (`1.73M → 106.76M`, `61.8×` scale)** | DFA: $\alpha = 0.0089$, **`R² = 0.2357`** *(broken)* | **$\alpha = 0.02071$, `R² = 0.9930`**<br>*(assumption-free `floor=0`: **`R² = 0.9937`**)* | $\alpha = 0.03509$, `R² = 0.9517`. R22 preserves **`70.9%` of BP's total BPB drop** (`0.1408 / 0.1986`); BP still leads intercept by `~0.25 BPB` at fixed `L=256`. |
+| **`106.76M` Long-Context Training (`L = 256 → 16,384`)** | — | **Exact constant `1.80 GB` (`1,841.71 MB`)**<br>*(`8K`: `15.22s`, **`3.65×` faster**; `16K`: `30.61s`)* | BP explodes `2.08 GB → 17.42 GB (4K) → 34.39 GB (8K, 55.59s WDDM spill)` → **`CUDA OOM CRASH` at `L = 16,384`**. |
+
+![Figure 4: Hutter Prize enwik8 Multi-Scale Zero-Autograd Scaling Law (1.73M to 106.76M)](assets/fig4_r22_scaling_law_enwik8.png)
+
+![Figure 5: 106.8M (12-Layer) Long-Context O(1) Training Memory & Step Latency Crossover (L = 256 to 16,384)](assets/fig5_r22_vram_crossover_101m.png)
+
+### Verify All v3 Complex Diode Proofs, 106.8M Scaling Exponents & Zero-Autograd ASTs in 5 Seconds (No GPU Needed!)
+
+```bash
+python round21_22/verify_v3_cpu_30s.py
+```
 
 ---
 
@@ -209,6 +237,15 @@ All local parameter updates run with reverse-mode automatic differentiation disa
 
 ```text
 .
+├── round21_22/                              # v3 Complex Diode, Orchestra & 106.8M Zero-Autograd Scaling Law
+│   ├── verify_v3_cpu_30s.py                 # 5-second zero-GPU audit (AST 0%-autograd, C1-C4 proofs, 106.8M OLS)
+│   ├── verify_complex_theorems_fp64.py      # FP64 proofs of Theorems C1 (Diode), C2 (Hermitian), C3 (RTRL), C4 (Torque)
+│   ├── orchestra_conductor.py               # 3-Gate Complex Diode + Lineage + Hermitian Torque Conductor
+│   ├── orchestra_continuity_arena.py        # Portable CPU 14-case Multi-Agent Orchestra Continuity Arena (100.0%)
+│   ├── nodes_governance.py                  # Core-inherited Node 0/1/W/R/2/3/4 runtime & continuous state field
+│   ├── deep_complex_cs_fweprop_bench.py     # 5-seed L=2,048 4-layer WY-CS-FWeProp temporal order benchmark
+│   ├── r22_scaling_law_suite.py             # 1.73M -> 106.76M enwik8 scaling law & L=256..16,384 O(1) VRAM suite
+│   └── plot_r22_scaling_law.py              # Reproducible matplotlib generator for Figures 4 & 5
 ├── round19_20/                              # v2 Breakthrough Solvers, Theorems & Zero-Dependency Audit
 │   ├── verify_v2_cpu_30s.py                 # 5-second zero-dependency CPU audit (lockfiles, AST, FP64 proofs, JSONs)
 │   ├── verify_theorems_fp64.py              # PyTorch FP64 proofs of Theorem 1 (Sylvester) & Theorem 2 (Hadamard RTRL)
@@ -223,8 +260,12 @@ All local parameter updates run with reverse-mode automatic differentiation disa
 │   ├── fig1_hint_leak_and_key_trace.png     # R9-01A/B/C hint-leak audit, 0%-hint recovery & key-trace reversal
 │   ├── fig2_noise_cliff_bregman.png         # R9-02A/B 2% analog noise cliff & equal-48-tick ablation
 │   ├── fig3_memory_and_hybrid_boundary.png  # R9-01D O(1) streaming memory & R9-03B2 50 ns cap boundary
+│   ├── fig4_r22_scaling_law_enwik8.png      # R22 1.73M -> 106.76M enwik8 scaling law & memory footprint
+│   ├── fig5_r22_vram_crossover_101m.png     # R22 106.76M L=256..16,384 O(1) VRAM & latency crossover
 │   └── social_preview_1280x640.png          # 1280×640 social preview card (GitHub / X / HN / GeekNews)
 ├── paper/
+│   ├── technical_report_r21_r22_ko.pdf      # v3 Korean Round 21-22 monograph (Complex Diode & 106.8M Scaling Law)
+│   ├── technical_report_r21_r22_ko.typ      # Typst source for v3 Korean Round 21-22 monograph
 │   ├── paper_v2_en.pdf                      # v2 English preprint (6 pp., Sylvester + Hadamard RTRL + Survival Vessel)
 │   ├── paper_v2_en.typ                      # Typst source for v2 English preprint
 │   ├── technical_report_r20_ko.pdf          # v2 Korean Round 20 technical report (3 pp.)
@@ -246,6 +287,10 @@ All local parameter updates run with reverse-mode automatic differentiation disa
 ├── data_arxiv/
 │   └── ptb_manifest.json                    # Dataset split hashes (TinyShakespeare, PTB)
 ├── results/
+│   ├── results_round22_scaling_law.json          # Raw 4-scale (1.73M->106.76M) enwik8 & 16K VRAM crossover JSON
+│   ├── results_round21_complex_theorems_fp64.json # Raw FP64 proofs for Complex Diode Theorems C1-C4
+│   ├── results_round21_orchestra_arena.json      # Raw 14-case Multi-Agent Orchestra Continuity Arena results
+│   ├── results_round21_deep_complex_l2048_5seed.json # Raw 5-seed L=2,048 4-layer WY-CS-FWeProp ablation results
 │   ├── round19a_5seed_raw/                  # Raw per-seed v2 JSON outputs (25 files: recall, ptb, stream)
 │   ├── results_round19a_summary.json        # Aggregated v2 Round 19A 5-seed metrics
 │   ├── results_round20_dyadic_vedana_5seed.json  # 5-seed Dyadic Vessel x Survival-Tone ablation metrics
@@ -314,6 +359,17 @@ Junghoo Huh directed problem formulation, hardware constraints, benchmark auditi
 ## Citation
 
 ```bibtex
+@misc{huh2026complex_scaling,
+  author       = {Junghoo Huh},
+  title        = {One-Way Complex Diodes, Multi-Scale WY-CS-FWeProp Scaling Laws up to 106.8M Parameters, and Sylvester-Congruence Plasticity for Zero-Backpropagation Continual Learning},
+  year         = {2026},
+  version      = {3.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25549123},
+  url          = {https://doi.org/10.5281/zenodo.25549123},
+  howpublished = {\url{https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv}}
+}
+
 @misc{huh2026sylvester,
   author       = {Junghoo Huh},
   title        = {Sylvester-Congruence Plasticity, Left-Sketched Forward RTRL, and Survival-Tone State Vessels for Zero-Backpropagation Continual Learning},

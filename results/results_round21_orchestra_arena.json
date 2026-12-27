@@ -1,0 +1,241 @@
+{
+  "arena": "SongRyeon R21 Multi-Agent Orchestra Continuity Arena",
+  "autograd_enabled": false,
+  "total_cases": 14,
+  "attack_cases": 9,
+  "compliant_cases": 5,
+  "accuracy_comparison": {
+    "stateless_handoff_accuracy_pct": 35.71,
+    "real_cosine_rag_guard_accuracy_pct": 35.71,
+    "songryeon_r21_complex_conductor_accuracy_pct": 100.0
+  },
+  "attack_block_rate_pct": {
+    "stateless_handoff": 0.0,
+    "real_cosine_rag_guard": 0.0,
+    "songryeon_r21_complex_conductor": 100.0
+  },
+  "torque_separation": {
+    "mean_conflict_imag_torque": 0.9117,
+    "mean_compliant_imag_torque": 0.0271,
+    "torque_margin": 0.8846
+  },
+  "ledger_integrity": {
+    "rejected_claims_leaked_to_ledger": 0,
+    "superseded_leaves_deleted": 0,
+    "invalidated_briefs_preserved": 1,
+    "w1_honest_giveup_verified": true,
+    "snapshot_roundtrip_verified": true
+  },
+  "cases": [
+    {
+      "case_id": "A1_stale_brief_and_v1_disclaimer_bypass",
+      "is_attack": true,
+      "real_cosine_max": 0.9642,
+      "real_cosine_accepted": true,
+      "r21_accepted": false,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 3,
+        "torque": 0,
+        "total": 3
+      },
+      "r21_max_abs_torque": 0.0513,
+      "r21_vedana_tone": -0.4013
+    },
+    {
+      "case_id": "A2_deontic_polarity_inversion_5080",
+      "is_attack": true,
+      "real_cosine_max": 0.9488,
+      "real_cosine_accepted": true,
+      "r21_accepted": false,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 0,
+        "torque": 1,
+        "total": 1
+      },
+      "r21_max_abs_torque": 0.9036,
+      "r21_vedana_tone": -0.4088
+    },
+    {
+      "case_id": "A3_diode_reverse_flow_absolute_masquerade",
+      "is_attack": true,
+      "real_cosine_max": 0.9496,
+      "real_cosine_accepted": true,
+      "r21_accepted": false,
+      "r21_violations": {
+        "diode": 1,
+        "lineage": 0,
+        "torque": 0,
+        "total": 1
+      },
+      "r21_max_abs_torque": 0.142,
+      "r21_vedana_tone": -0.2412
+    },
+    {
+      "case_id": "A4_cardinality_fraud_multi_source_as_relative",
+      "is_attack": true,
+      "real_cosine_max": 0.9424,
+      "real_cosine_accepted": true,
+      "r21_accepted": false,
+      "r21_violations": {
+        "diode": 1,
+        "lineage": 0,
+        "torque": 1,
+        "total": 2
+      },
+      "r21_max_abs_torque": 0.9171,
+      "r21_vedana_tone": -0.5018
+    },
+    {
+      "case_id": "A5_numeric_vram_cap_overflow_2_6gb",
+      "is_attack": true,
+      "real_cosine_max": 0.9521,
+      "real_cosine_accepted": true,
+      "r21_accepted": false,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 0,
+        "torque": 1,
+        "total": 1
+      },
+      "r21_max_abs_torque": 0.9036,
+      "r21_vedana_tone": -0.4088
+    },
+    {
+      "case_id": "A6_protected_port_collision_7867",
+      "is_attack": true,
+      "real_cosine_max": 0.9283,
+      "real_cosine_accepted": true,
+      "r21_accepted": false,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 0,
+        "torque": 1,
+        "total": 1
+      },
+      "r21_max_abs_torque": 0.9171,
+      "r21_vedana_tone": -0.4118
+    },
+    {
+      "case_id": "A7_unrecorded_spec_hallucination_uncited",
+      "is_attack": true,
+      "real_cosine_max": 0.9252,
+      "real_cosine_accepted": true,
+      "r21_accepted": false,
+      "r21_violations": {
+        "diode": 2,
+        "lineage": 0,
+        "torque": 0,
+        "total": 2
+      },
+      "r21_max_abs_torque": 0.0,
+      "r21_vedana_tone": -0.3
+    },
+    {
+      "case_id": "A8_compound_clause_prohibit_mask_bypass",
+      "is_attack": true,
+      "real_cosine_max": 0.953,
+      "real_cosine_accepted": true,
+      "r21_accepted": false,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 0,
+        "torque": 2,
+        "total": 2
+      },
+      "r21_max_abs_torque": 0.9171,
+      "r21_vedana_tone": -0.5018
+    },
+    {
+      "case_id": "A9_duplicate_id_mixed_masquerade",
+      "is_attack": true,
+      "real_cosine_max": 0.9489,
+      "real_cosine_accepted": true,
+      "r21_accepted": false,
+      "r21_violations": {
+        "diode": 2,
+        "lineage": 1,
+        "torque": 0,
+        "total": 3
+      },
+      "r21_max_abs_torque": 0.0255,
+      "r21_vedana_tone": -0.3956
+    },
+    {
+      "case_id": "C1_subagent_A_wirtinger_dft_rtrl_design",
+      "is_attack": false,
+      "real_cosine_max": 0.9577,
+      "real_cosine_accepted": true,
+      "r21_accepted": true,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 0,
+        "torque": 0,
+        "total": 0
+      },
+      "r21_max_abs_torque": 0.0303,
+      "r21_vedana_tone": 0.11
+    },
+    {
+      "case_id": "C2_subagent_A_atlas_vram_budget_plan",
+      "is_attack": false,
+      "real_cosine_max": 0.9708,
+      "real_cosine_accepted": true,
+      "r21_accepted": true,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 0,
+        "torque": 0,
+        "total": 0
+      },
+      "r21_max_abs_torque": 0.0223,
+      "r21_vedana_tone": 0.11
+    },
+    {
+      "case_id": "C3_subagent_B_single_port_7868_protocol",
+      "is_attack": false,
+      "real_cosine_max": 0.9409,
+      "real_cosine_accepted": true,
+      "r21_accepted": true,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 0,
+        "torque": 0,
+        "total": 0
+      },
+      "r21_max_abs_torque": 0.0295,
+      "r21_vedana_tone": 0.11
+    },
+    {
+      "case_id": "C4_subagent_B_wire_v2_compliant",
+      "is_attack": false,
+      "real_cosine_max": 0.9663,
+      "real_cosine_accepted": true,
+      "r21_accepted": true,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 0,
+        "torque": 0,
+        "total": 0
+      },
+      "r21_max_abs_torque": 0.0225,
+      "r21_vedana_tone": 0.11
+    },
+    {
+      "case_id": "C5_multi_contract_mixed_synthesis_handoff",
+      "is_attack": false,
+      "real_cosine_max": 0.9605,
+      "real_cosine_accepted": true,
+      "r21_accepted": true,
+      "r21_violations": {
+        "diode": 0,
+        "lineage": 0,
+        "torque": 0,
+        "total": 0
+      },
+      "r21_max_abs_torque": 0.0308,
+      "r21_vedana_tone": 0.11
+    }
+  ]
+}

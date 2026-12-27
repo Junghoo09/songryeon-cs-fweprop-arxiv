@@ -1,0 +1,166 @@
+{
+  "benchmark": "SongRyeon R21 Audited Chunk-WY L=2048 4-Layer Hierarchical Complex CS-FWeProp (5-Seed)",
+  "sequence_length_L": 2048,
+  "train_steps_per_seed": 550,
+  "batch_size": 64,
+  "autograd_enabled": false,
+  "wy_chunk_size": 128,
+  "diode_single_projection_nullspace_dim_per_layer": 64,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 5080",
+  "peak_vram_per_worker_mb": 1065.89,
+  "wall_clock_elapsed_sec": 1363.75,
+  "seeds": [
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "summary": {
+    "1L_real_cs_fweprop": {
+      "val_recall_mean_pct": 6.52,
+      "val_recall_std_pct": 0.33,
+      "temporal_order_mean_pct": 26.72,
+      "temporal_order_std_pct": 1.82,
+      "joint_reasoning_mean_pct": 1.93,
+      "joint_reasoning_std_pct": 0.48
+    },
+    "4L_multiscale_real_cs_fweprop": {
+      "val_recall_mean_pct": 70.0,
+      "val_recall_std_pct": 9.24,
+      "temporal_order_mean_pct": 35.06,
+      "temporal_order_std_pct": 2.83,
+      "joint_reasoning_mean_pct": 25.84,
+      "joint_reasoning_std_pct": 4.42
+    },
+    "4L_multiscale_real_2xstate": {
+      "val_recall_mean_pct": 49.18,
+      "val_recall_std_pct": 6.17,
+      "temporal_order_mean_pct": 38.92,
+      "temporal_order_std_pct": 4.66,
+      "joint_reasoning_mean_pct": 20.98,
+      "joint_reasoning_std_pct": 2.83
+    },
+    "4L_complex_cs_fweprop_r21": {
+      "val_recall_mean_pct": 38.75,
+      "val_recall_std_pct": 8.5,
+      "temporal_order_mean_pct": 58.16,
+      "temporal_order_std_pct": 2.11,
+      "joint_reasoning_mean_pct": 23.34,
+      "joint_reasoning_std_pct": 5.0
+    }
+  },
+  "per_seed": {
+    "7": {
+      "1L_real_cs_fweprop": {
+        "val_recall_acc": 7.13,
+        "temporal_quadrant_acc": 27.25,
+        "joint_recall_and_order_acc": 1.17
+      },
+      "4L_multiscale_real_cs_fweprop": {
+        "val_recall_acc": 81.05,
+        "temporal_quadrant_acc": 31.74,
+        "joint_recall_and_order_acc": 25.68
+      },
+      "4L_multiscale_real_2xstate": {
+        "val_recall_acc": 40.43,
+        "temporal_quadrant_acc": 40.62,
+        "joint_recall_and_order_acc": 19.82
+      },
+      "4L_complex_cs_fweprop_r21": {
+        "val_recall_acc": 54.98,
+        "temporal_quadrant_acc": 57.32,
+        "joint_recall_and_order_acc": 32.91
+      }
+    },
+    "8": {
+      "1L_real_cs_fweprop": {
+        "val_recall_acc": 6.35,
+        "temporal_quadrant_acc": 26.76,
+        "joint_recall_and_order_acc": 1.76
+      },
+      "4L_multiscale_real_cs_fweprop": {
+        "val_recall_acc": 61.72,
+        "temporal_quadrant_acc": 34.47,
+        "joint_recall_and_order_acc": 22.46
+      },
+      "4L_multiscale_real_2xstate": {
+        "val_recall_acc": 44.92,
+        "temporal_quadrant_acc": 43.36,
+        "joint_recall_and_order_acc": 20.8
+      },
+      "4L_complex_cs_fweprop_r21": {
+        "val_recall_acc": 30.76,
+        "temporal_quadrant_acc": 62.21,
+        "joint_recall_and_order_acc": 19.43
+      }
+    },
+    "9": {
+      "1L_real_cs_fweprop": {
+        "val_recall_acc": 6.25,
+        "temporal_quadrant_acc": 29.79,
+        "joint_recall_and_order_acc": 2.34
+      },
+      "4L_multiscale_real_cs_fweprop": {
+        "val_recall_acc": 60.64,
+        "temporal_quadrant_acc": 32.81,
+        "joint_recall_and_order_acc": 22.17
+      },
+      "4L_multiscale_real_2xstate": {
+        "val_recall_acc": 48.63,
+        "temporal_quadrant_acc": 37.01,
+        "joint_recall_and_order_acc": 19.73
+      },
+      "4L_complex_cs_fweprop_r21": {
+        "val_recall_acc": 33.3,
+        "temporal_quadrant_acc": 58.11,
+        "joint_recall_and_order_acc": 21.09
+      }
+    },
+    "10": {
+      "1L_real_cs_fweprop": {
+        "val_recall_acc": 6.64,
+        "temporal_quadrant_acc": 24.51,
+        "joint_recall_and_order_acc": 2.54
+      },
+      "4L_multiscale_real_cs_fweprop": {
+        "val_recall_acc": 65.33,
+        "temporal_quadrant_acc": 36.62,
+        "joint_recall_and_order_acc": 24.61
+      },
+      "4L_multiscale_real_2xstate": {
+        "val_recall_acc": 54.69,
+        "temporal_quadrant_acc": 42.87,
+        "joint_recall_and_order_acc": 26.37
+      },
+      "4L_complex_cs_fweprop_r21": {
+        "val_recall_acc": 36.82,
+        "temporal_quadrant_acc": 56.25,
+        "joint_recall_and_order_acc": 19.73
+      }
+    },
+    "11": {
+      "1L_real_cs_fweprop": {
+        "val_recall_acc": 6.25,
+        "temporal_quadrant_acc": 25.29,
+        "joint_recall_and_order_acc": 1.86
+      },
+      "4L_multiscale_real_cs_fweprop": {
+        "val_recall_acc": 81.25,
+        "temporal_quadrant_acc": 39.65,
+        "joint_recall_and_order_acc": 34.28
+      },
+      "4L_multiscale_real_2xstate": {
+        "val_recall_acc": 57.23,
+        "temporal_quadrant_acc": 30.76,
+        "joint_recall_and_order_acc": 18.16
+      },
+      "4L_complex_cs_fweprop_r21": {
+        "val_recall_acc": 37.89,
+        "temporal_quadrant_acc": 56.93,
+        "joint_recall_and_order_acc": 23.54
+      }
+    }
+  }
+}

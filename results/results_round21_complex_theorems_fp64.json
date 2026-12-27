@@ -1,0 +1,33 @@
+{
+  "autograd_enabled": false,
+  "theorem_c1_one_way_complex_diode": {
+    "perspective_identity_error_fp64": 4.440892098500626e-16,
+    "perspective_divergence_l2": 10.849373,
+    "nullspace_invisibility_max_error_fp64": 4.440892098500626e-16,
+    "hidden_nullspace_perturbation_l2": 10.0,
+    "min_norm_irreversible_quadrature_gap_l2": 12.525384,
+    "pythagorean_decomposition_error_fp64": 1.7763568394002505e-15,
+    "jacobian_null_singular_value_max_fp64": 0.0
+  },
+  "theorem_c2_hermitian_sylvester_precision": {
+    "min_eig_complex_jordan": -0.045502,
+    "min_eig_hermitian_sylvester": 0.021384,
+    "hermitian_congruence_algebraic_error_fp64": 1.4210855325065712e-13,
+    "max_skew_hermitian_norm_fp64": 0.0
+  },
+  "theorem_c3_unitary_dft_wirtinger_rtrl": {
+    "dft_right_erasure_commutator_error_fp64": 5.0242958677880805e-15,
+    "wirtinger_left_sketched_rtrl_max_fd_error_fp64": 2.237988053883054e-10,
+    "num_parameters_verified_including_phase_omega": 44
+  },
+  "theorem_c4_open_halfplane_contradiction_torque": {
+    "trials_per_regime": 4000,
+    "halfplane_margin_deg": 10.0,
+    "modified_jordan_constant_c_delta": 0.122477,
+    "false_positive_orthogonal_topics": 0,
+    "false_positive_agreeing_topics": 0,
+    "false_negative_conflicts": 0,
+    "dipolar_cancellations_rescued_by_T_joint": 2000,
+    "jordan_lower_bound_violations": 0
+  }
+}

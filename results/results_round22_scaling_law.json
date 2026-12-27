@@ -1,0 +1,543 @@
+{
+  "experiment": "SongRyeon Round 22 \u2014 Zero-Autograd WY-CS-FWeProp Scaling Law & Long-Context Frontier",
+  "corpus": "Hutter Prize enwik8 (100MB Wikipedia, Single-Pass UTF-8 Byte BPB)",
+  "gpu_name": "NVIDIA GeForce RTX 5080",
+  "steps_per_model": 640,
+  "unique_bytes_trained_per_model": 2621440,
+  "elapsed_total_sec": 1755.57,
+  "power_law_fits": {
+    "dfa_random_feedback": {
+      "scaling_exponent_alpha": 0.00893,
+      "log_log_r2": 0.2357,
+      "total_bpb_drop": 0.0613
+    },
+    "songryeon_r22_wy_cs_fweprop": {
+      "scaling_exponent_alpha": 0.02071,
+      "log_log_r2": 0.993,
+      "total_bpb_drop": 0.1408
+    },
+    "exact_backprop": {
+      "scaling_exponent_alpha": 0.03509,
+      "log_log_r2": 0.9517,
+      "total_bpb_drop": 0.1986
+    }
+  },
+  "scaling_grid": {
+    "S1_1.7M": {
+      "spec": {
+        "name": "S1_1.7M",
+        "n_layers": 4,
+        "d_model": 192,
+        "n_heads": 6,
+        "d_ffn": 576
+      },
+      "methods": {
+        "dfa_random_feedback": {
+          "final_val_bpb": 4.0662,
+          "peak_vram_mb": 298.99,
+          "elapsed_sec": 35.83,
+          "autograd_used": false,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 4.0321,
+              "val_bpb": 4.3643
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 4.0037,
+              "val_bpb": 4.1604
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 4.0189,
+              "val_bpb": 4.1012
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 3.8743,
+              "val_bpb": 4.0662
+            }
+          ]
+        },
+        "songryeon_r22_wy_cs_fweprop": {
+          "final_val_bpb": 2.7422,
+          "peak_vram_mb": 410.76,
+          "elapsed_sec": 77.84,
+          "autograd_used": false,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 3.0981,
+              "val_bpb": 3.4497
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 2.8045,
+              "val_bpb": 3.0617
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 2.7168,
+              "val_bpb": 2.8801
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 2.6227,
+              "val_bpb": 2.7422
+            }
+          ]
+        },
+        "exact_backprop": {
+          "final_val_bpb": 2.543,
+          "peak_vram_mb": 736.31,
+          "elapsed_sec": 91.57,
+          "autograd_used": true,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 2.7831,
+              "val_bpb": 3.2012
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 2.5745,
+              "val_bpb": 2.8732
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 2.4986,
+              "val_bpb": 2.6784
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 2.3885,
+              "val_bpb": 2.543
+            }
+          ]
+        }
+      },
+      "num_parameters": 1727064
+    },
+    "S2_6.9M": {
+      "spec": {
+        "name": "S2_6.9M",
+        "n_layers": 6,
+        "d_model": 320,
+        "n_heads": 10,
+        "d_ffn": 960
+      },
+      "methods": {
+        "dfa_random_feedback": {
+          "final_val_bpb": 4.2264,
+          "peak_vram_mb": 631.67,
+          "elapsed_sec": 53.17,
+          "autograd_used": false,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 4.0783,
+              "val_bpb": 4.413
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 4.052,
+              "val_bpb": 4.2322
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 4.082,
+              "val_bpb": 4.248
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 4.0043,
+              "val_bpb": 4.2264
+            }
+          ]
+        },
+        "songryeon_r22_wy_cs_fweprop": {
+          "final_val_bpb": 2.6945,
+          "peak_vram_mb": 723.76,
+          "elapsed_sec": 113.51,
+          "autograd_used": false,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 3.12,
+              "val_bpb": 3.446
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 2.7957,
+              "val_bpb": 3.0512
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 2.6299,
+              "val_bpb": 2.8352
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 2.5617,
+              "val_bpb": 2.6945
+            }
+          ]
+        },
+        "exact_backprop": {
+          "final_val_bpb": 2.4471,
+          "peak_vram_mb": 1719.8,
+          "elapsed_sec": 135.14,
+          "autograd_used": true,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 2.6608,
+              "val_bpb": 3.1279
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 2.4592,
+              "val_bpb": 2.7943
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 2.3911,
+              "val_bpb": 2.5934
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 2.2783,
+              "val_bpb": 2.4471
+            }
+          ]
+        }
+      },
+      "num_parameters": 6946620
+    },
+    "S3_23.4M": {
+      "spec": {
+        "name": "S3_23.4M",
+        "n_layers": 8,
+        "d_model": 512,
+        "n_heads": 16,
+        "d_ffn": 1536
+      },
+      "methods": {
+        "dfa_random_feedback": {
+          "final_val_bpb": 4.0321,
+          "peak_vram_mb": 1263.55,
+          "elapsed_sec": 72.88,
+          "autograd_used": false,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 4.0381,
+              "val_bpb": 4.3804
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 3.9761,
+              "val_bpb": 4.1281
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 3.9645,
+              "val_bpb": 4.0679
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 3.8601,
+              "val_bpb": 4.0321
+            }
+          ]
+        },
+        "songryeon_r22_wy_cs_fweprop": {
+          "final_val_bpb": 2.6621,
+          "peak_vram_mb": 1327.84,
+          "elapsed_sec": 151.02,
+          "autograd_used": false,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 3.0448,
+              "val_bpb": 3.4493
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 2.6952,
+              "val_bpb": 3.0118
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 2.6064,
+              "val_bpb": 2.7938
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 2.5205,
+              "val_bpb": 2.6621
+            }
+          ]
+        },
+        "exact_backprop": {
+          "final_val_bpb": 2.3766,
+          "peak_vram_mb": 3619.64,
+          "elapsed_sec": 180.63,
+          "autograd_used": true,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 2.5972,
+              "val_bpb": 3.0532
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 2.389,
+              "val_bpb": 2.7273
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 2.3336,
+              "val_bpb": 2.5279
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 2.2173,
+              "val_bpb": 2.3766
+            }
+          ]
+        }
+      },
+      "num_parameters": 23407232
+    },
+    "S4_101.5M": {
+      "spec": {
+        "name": "S4_101.5M",
+        "n_layers": 12,
+        "d_model": 896,
+        "n_heads": 28,
+        "d_ffn": 2688
+      },
+      "methods": {
+        "dfa_random_feedback": {
+          "final_val_bpb": 4.0049,
+          "peak_vram_mb": 3673.32,
+          "elapsed_sec": 116.05,
+          "autograd_used": false,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 4.0197,
+              "val_bpb": 4.3851
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 3.9967,
+              "val_bpb": 4.151
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 3.9155,
+              "val_bpb": 4.0498
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 3.7975,
+              "val_bpb": 4.0049
+            }
+          ]
+        },
+        "songryeon_r22_wy_cs_fweprop": {
+          "final_val_bpb": 2.6014,
+          "peak_vram_mb": 3414.7,
+          "elapsed_sec": 230.62,
+          "autograd_used": false,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 3.2379,
+              "val_bpb": 3.54
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 2.7419,
+              "val_bpb": 3.0725
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 2.5775,
+              "val_bpb": 2.7894
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 2.4584,
+              "val_bpb": 2.6014
+            }
+          ]
+        },
+        "exact_backprop": {
+          "final_val_bpb": 2.3444,
+          "peak_vram_mb": 9989.43,
+          "elapsed_sec": 277.44,
+          "autograd_used": true,
+          "curve": [
+            {
+              "step": 160,
+              "tokens": 655360,
+              "train_bpb": 2.562,
+              "val_bpb": 3.0474
+            },
+            {
+              "step": 320,
+              "tokens": 1310720,
+              "train_bpb": 2.3475,
+              "val_bpb": 2.7052
+            },
+            {
+              "step": 480,
+              "tokens": 1966080,
+              "train_bpb": 2.2613,
+              "val_bpb": 2.4744
+            },
+            {
+              "step": 640,
+              "tokens": 2621440,
+              "train_bpb": 2.1695,
+              "val_bpb": 2.3444
+            }
+          ]
+        }
+      },
+      "num_parameters": 106759632
+    }
+  },
+  "long_context_vram_frontier": {
+    "spec": {
+      "name": "S4_101.5M",
+      "n_layers": 12,
+      "d_model": 896,
+      "n_heads": 28,
+      "d_ffn": 2688
+    },
+    "batch_size": 2,
+    "lengths": {
+      "256": {
+        "songryeon_r22_0pct_autograd": {
+          "status": "OK",
+          "peak_vram_mb": 1841.71,
+          "step_time_ms": 485.1
+        },
+        "exact_backprop_full_bptt": {
+          "status": "OK",
+          "peak_vram_mb": 2128.66,
+          "step_time_ms": 401.6
+        }
+      },
+      "1024": {
+        "songryeon_r22_0pct_autograd": {
+          "status": "OK",
+          "peak_vram_mb": 1841.71,
+          "step_time_ms": 1938.2
+        },
+        "exact_backprop_full_bptt": {
+          "status": "OK",
+          "peak_vram_mb": 4827.99,
+          "step_time_ms": 1399.6
+        }
+      },
+      "2048": {
+        "songryeon_r22_0pct_autograd": {
+          "status": "OK",
+          "peak_vram_mb": 1841.71,
+          "step_time_ms": 3831.1
+        },
+        "exact_backprop_full_bptt": {
+          "status": "OK",
+          "peak_vram_mb": 9150.9,
+          "step_time_ms": 2693.2
+        }
+      },
+      "4096": {
+        "songryeon_r22_0pct_autograd": {
+          "status": "OK",
+          "peak_vram_mb": 1841.71,
+          "step_time_ms": 7653.8
+        },
+        "exact_backprop_full_bptt": {
+          "status": "OK",
+          "peak_vram_mb": 17836.73,
+          "step_time_ms": 11462.7
+        }
+      },
+      "8192": {
+        "songryeon_r22_0pct_autograd": {
+          "status": "OK",
+          "peak_vram_mb": 1841.71,
+          "step_time_ms": 15216.2
+        },
+        "exact_backprop_full_bptt": {
+          "status": "OK",
+          "peak_vram_mb": 35216.64,
+          "step_time_ms": 55585.7
+        }
+      },
+      "16384": {
+        "songryeon_r22_0pct_autograd": {
+          "status": "OK",
+          "peak_vram_mb": 1841.71,
+          "step_time_ms": 30607.0
+        },
+        "exact_backprop_full_bptt": {
+          "status": "CUDA_OOM_EXCEEDED_16GB",
+          "peak_vram_mb": 16303.0,
+          "step_time_ms": null
+        }
+      }
+    }
+  }
+}
