@@ -1,18 +1,66 @@
-# One-Way Complex Diodes, 106.8M Zero-Autograd Scaling Laws (`WY-ℂS-FWeProp`), and Sylvester-Congruence Plasticity for Continual Learning (v3)
+# Exact `O(1)` Infinite-Horizon Forward RTRL, 90MB `enwik8` Zero-Autograd Continual Compression, One-Way Complex Diodes, and 106.8M Scaling Laws (v3.1)
 
-*(Includes v2 Sylvester/RTRL/Vessel Breakthroughs & v1 Mixed-Signal Eligibility-Trace Baseline Archive)*
+*(Includes v3.1 Camp-2 90MB Marathon & Locked `L=836` TBPTT Reversal, v3.0 106.8M Scaling Law, v2 Sylvester/RTRL/Vessel Breakthroughs & v1 Mixed-Signal Archive)*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549123.svg)](https://doi.org/10.5281/zenodo.25549123)
 [![v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
 [![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
 
 **Author:** Junghoo Huh (Independent Researcher)  
-**v3 Monograph (Dec 27, 2026):** [`paper/technical_report_r21_r22_ko.pdf`](paper/technical_report_r21_r22_ko.pdf) (Korean R21–R22 Monograph: Complex Diode & 106.8M Scaling Law)  
+**v3.1 Monograph (Dec 28, 2026):** [`paper/technical_report_r23_ko.pdf`](paper/technical_report_r23_ko.pdf) (Korean R23 Monograph: `O(1)` Forward RTRL TBPTT Reversal & 90MB `enwik8` Marathon)  
+**v3.0 Monograph (Dec 27, 2026):** [`paper/technical_report_r21_r22_ko.pdf`](paper/technical_report_r21_r22_ko.pdf) (Korean R21–R22 Monograph: Complex Diode & 106.8M Scaling Law)  
 **v2 Preprints (Dec 26, 2026):** [`paper/paper_v2_en.pdf`](paper/paper_v2_en.pdf) (English v2 Preprint) · [`paper/technical_report_r20_ko.pdf`](paper/technical_report_r20_ko.pdf) (Korean R20 Report)  
 **v1 Archive Manuscripts:** [`paper/paper_en.pdf`](paper/paper_en.pdf) (EN, 13 pp.) · [`paper/paper_ko.pdf`](paper/paper_ko.pdf) (KO, 13 pp.) · [`paper/paper_bilingual_en_ko.pdf`](paper/paper_bilingual_en_ko.pdf) (26 pp.)  
 **Permanent DOI (Zenodo / CERN):** Concept DOI [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123) (v1 DOI: [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124))
 
 ![Continuity Intelligence Architecture & Mixed-Signal Physical Boundary](assets/hero_continuity_intelligence.png)
+
+---
+
+## What's New in v3.1 (2026-12-28) — Breaking `Stateful TBPTT` Myopia (`95.52%` vs `65.83%`) & Full `90,000,000`-Byte `enwik8` Zero-Autograd Marathon (`1.7311 BPB` Prequential Online)
+
+While **v3.0 (`Round 22`)** proved monotonic power-law scaling up to `106.76M` parameters (`2.6014 BPB` on `2.62M` bytes), two foundational questions remained open: (1) Can a strictly `0%`-Autograd, byte-constant `O(1)`-memory learning rule **decisively defeat `100%`-Autograd `Stateful TBPTT`** (truncated backpropagation with full fast-weight state carry across chunks) in raw long-horizon credit assignment? (2) Can a `0%`-Autograd deep network train across **100% of the `90,000,000`-byte Hutter Prize `enwik8` corpus** without plateauing or diverging, breaking the `2.0 BPB` wall into genuine encyclopedic language-modeling territory (`1.7–1.8 BPB`)?
+
+**v3.1 (`Round 23`)** answers both questions affirmatively on a single `RTX 5080 (16GB)`, while providing a 100%-transparent ablation separating where `0%`-Autograd already beats Backprop from the remaining 8-layer compositional gap:
+
+1. **`FP64` Infinite-Horizon Cross-Chunk Forward RTRL & Dual-Boost Theorems (`round23/verify_r23_infinite_rtrl_fp64.py`)**:
+   - **Theorem R23-1 (`S_t = W_v Z_t`)**: Keeping complex-head value inputs $v_t = W_v x_t$ unrotated on the left commutes with right-side complex eigenvalue erasure/rotation, yielding exact factorization (`9.44e-16`) and cross-chunk gradient FD relative error **`3.91e-11` (`cosine = 1.00000000`)**, whereas `Stateful TBPTT-16` collapses to **`96.94%` relative error (`cosine = 0.2656`)**.
+   - **Theorem R23-2 (`WY Gate Forward RTRL`)**: Reusing cached $(I_C + L_S)^{-1}$ updates cross-chunk gate sensitivity $E_\beta = \partial S / \partial b_\beta$ with **zero extra triangular solves** (`3.95e-11` FD error vs `0.0562` for `Stateful TBPTT-16`).
+   - **Theorem R23-3 (`Dual-Objective Stagewise Boosting`)**: Combining direct $E_{\text{out}}$ and orthogonal $E_{\text{out}} Q_\ell$ losses doubles per-layer active rank (`256 → 512`) and reaches full `896 / 896` rank in 3 layers with **`+0` extra trainable parameters**.
+
+2. **Locked `L = 836` Unhinted Overloaded Recall (`7` Arms × `5` Seeds = `1,920` Episodes, `0` Architectural Changes)**:
+   Without modifying a single byte of Zenodo-locked `round9_why_locked.py` (`SHA-256: 31d97e45...`) or `solver_round9.py` (`SHA-256: 82440462...`), factoring constant gate scalars $W_\eta, W_\gamma$ outside the linear right-erasure operator (`cuBLAS baddbmm_`) tracks all **`1,820` context-gate parameters unsketched (`U = I_16`, `5.824e-16` FP64 relative error)**:
+
+| Training Regime (Identical `Round9RecallSolver`) | Autograd | Sequence Memory (`L = 64 → 2,048`) | 5-Seed Mean Accuracy (`1,920` ep.) | Overwrite Accuracy | Per-Seed Accuracy (`Seeds 7..11`, %) |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| `Windowed BP (W=64, stateless)` | `100%` | `O(W)` | `6.82% ± 0.93%` | `9.26%` | `6.51, 8.33, 7.03, 6.25, 5.99` |
+| `Stateful TBPTT (W=16, state carry)` | `100%` | `O(W)` | `46.56% ± 6.91%` | `61.86%` | `45.05, 52.60, 37.76, 42.97, 54.43` |
+| `Stateful TBPTT (W=32, state carry)` | `100%` | `O(W)` | `39.01% ± 5.36%` | `51.55%` | `30.21, 44.27, 38.28, 41.15, 41.15` |
+| `Stateful TBPTT (W=64, state carry)` | `100%` | `O(W)` | `65.83% ± 5.55%` | `86.71%` | `63.28, 73.70, 66.41, 67.19, 58.59` |
+| `SongRyeon R19A (39K 4-row sketch)` | **`0%`** | **`O(1)`** | `76.04% ± 16.17%` | `85.93%` | `82.03, 51.82, 86.72, 67.97, 91.67` |
+| `Full BPTT Oracle (untruncated 836-step)` | `100%` | `3.21 → 99.75 MB` (`O(L)`) | `82.55% ± 2.72%` | `94.13%` | `81.51, 85.42, 84.11, 78.39, 83.33` |
+| **`SongRyeon R23 (Exact O(1) Unsketched RTRL)`** | **`0%`** | **`62.799 → 62.799 MB` (`+0.000 KB`)** | **`95.52% ± 1.15%`** | **`99.04%`** | **`94.27, 96.61, 94.27, 96.35, 96.09`** |
+
+![Figure 6: Locked L=836 5-Seed Credit Showdown & R23-B1 Short-Context Intercept Gap Compression](assets/fig6_r23_long_horizon_and_intercept.png)
+
+3. **Full `90,000,000`-Byte Hutter Prize `enwik8` Single-Pass Marathon & Official `5,000,000`-Byte Test Split Evaluation (`23,423,616` Parameters, 8 Layers)**:
+   Across `B = 48` parallel `lcm(256, 96) = 768`-aligned Wikipedia streams (`89,985,024` identical training bytes; `4,976,640` identical held-out official `raw[95M:100M]` test bytes, including `2,039,057` long-range `>128..4,096B` recurring-bigram bytes):
+
+| Paradigm (`23.42M`, 8 Layers + `conv4`, Identical Init) | Autograd | Peak Train VRAM | 90MB Train Time | 90MB Quick-Val (`221KB`) | Official `5MB` Test **Frozen Overall** | `5MB` Test **Frozen Long-Range** | Official `5MB` Test **Prequential Online** | `5MB` Test **Online Long-Range** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`SongRyeon R23 (O(1) Infinite Stream)`** | **`0%`** | **`3,868.83 MB` (`3.78 GB`)** | **`2,525.86s` (`42.1m`)** | `1.8238` | **`1.8140 BPB`** | `2.0739 BPB` | **`1.7311 BPB`** | `2.0095 BPB` |
+| `Iso-VRAM Windowed BP (W=96, stateless)` | `100%` | `4,283.70 MB` (`4.18 GB`) | `3,427.39s` (`57.1m`) | `1.6546` | `1.6501 BPB` | `1.8794 BPB` | `1.5473 BPB` | `1.7900 BPB` |
+| `Unconstrained TBPTT (W=256, state carry)` | `100%` | `11,258.08 MB` (`10.99 GB`) | `1,778.35s` (`29.6m`) | `1.4591` | `1.4265 BPB` | `1.7113 BPB` | `1.3600 BPB` | `1.6409 BPB` |
+
+![Figure 7: Full 90MB Hutter Prize enwik8 Learning Trajectory & Official 5MB Test Split Evaluation](assets/fig7_r23_enwik8_90mb_marathon.png)
+
+> **Honest Scope & Mechanistic Disclosures:** (1) In `R23-B1` (`640` steps, `2.62M` bytes), `r23_noconv` alone did not lower short-window BPB (`2.6637 → 2.6877` at `23.41M`, due to removing left-side `V_cp` phase rotation for exact $S_t = W_v Z_t$); adding the 4-tap causal `conv4` (`+0.07%` params) drove the short-window improvement to `2.6173 BPB` (`Exact Backprop +conv4`: `2.3743 BPB`). Also, `R23-B` uses exact cross-chunk RTRL for $W_v, b_\beta$ and a rank-1 $E_\beta \otimes X_\beta$ trace approximation for $W_\beta$, whereas `R23-A` tracks all `1,820` context-gate matrices unsketched (`~3.1×` fixed per-step compute at `L<=836` in exchange for `O(1)` memory as $L \to \infty$ and `+29.69%p` over `TBPTT-64`). (2) On `enwik8` `90MB`, `SongRyeon R23 (0% Autograd)` breaks the `2.0 BPB` barrier (`1.8140` Frozen / `1.7311` Strictly Causal Prequential Online) while using `10.7%` less VRAM and training **`1.36×` faster** than `Iso-VRAM Windowed BP (W=96)`, yet still trails `Windowed BP (W=96)` by `0.164–0.184 BPB` and `2.91×`-VRAM `Unconstrained TBPTT-256` by `0.371–0.388 BPB` because stagewise local losses lack top-down inter-layer feature sculpting across the 8 layers—isolating **tape-free inter-layer credit sculpting** as the exact frontier for future work.
+
+### Verify All v3.1 Infinite-Horizon RTRL Proofs, Locked `L=836` 5-Seed Results & 90MB `enwik8` Audits in 5 Seconds (No GPU Needed!)
+
+```bash
+python round23/verify_v3_1_cpu_30s.py
+```
 
 ---
 
@@ -361,9 +409,9 @@ Junghoo Huh directed problem formulation, hardware constraints, benchmark auditi
 ```bibtex
 @misc{huh2026complex_scaling,
   author       = {Junghoo Huh},
-  title        = {One-Way Complex Diodes, Multi-Scale WY-CS-FWeProp Scaling Laws up to 106.8M Parameters, and Sylvester-Congruence Plasticity for Zero-Backpropagation Continual Learning},
+  title        = {Exact O(1) Infinite-Horizon Forward RTRL, 90MB Zero-Autograd enwik8 Continual Compression, One-Way Complex Diodes, and 106.8M WY-CS-FWeProp Scaling Laws},
   year         = {2026},
-  version      = {3.0.0},
+  version      = {3.1.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25549123},
   url          = {https://doi.org/10.5281/zenodo.25549123},

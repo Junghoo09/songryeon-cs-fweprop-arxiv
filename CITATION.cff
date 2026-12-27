@@ -3,10 +3,10 @@ message: "If you use this software, locked benchmark suite, or manuscript, pleas
 authors:
   - family-names: "Huh"
     given-names: "Junghoo"
-title: "One-Way Complex Diodes, Multi-Scale WY-CS-FWeProp Scaling Laws up to 106.8M Parameters, and Sylvester-Congruence Plasticity for Zero-Backpropagation Continual Learning"
-version: 3.0.0
+title: "Exact O(1) Infinite-Horizon Forward RTRL, 90MB Zero-Autograd enwik8 Continual Compression, One-Way Complex Diodes, and 106.8M WY-CS-FWeProp Scaling Laws"
+version: 3.1.0
 doi: 10.5281/zenodo.25549123
-date-released: 2026-12-27
+date-released: 2026-12-28
 url: "https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv"
 repository-code: "https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv"
 license: MIT

@@ -1,0 +1,31 @@
+{
+  "suite": "SongRyeon Round 23 \u2014 FP64 Cross-Chunk Infinite-Horizon Forward RTRL & Dual-Boost Proofs",
+  "autograd_enabled": false,
+  "theorem_r23_1_infinite_value_rtrl": {
+    "passed": true,
+    "factorization_S_eq_Wv_Z_max_err_fp64": 9.437916079723831e-16,
+    "r23_cross_chunk_rtrl_max_fd_err_fp64": 6.920081174754955e-11,
+    "r23_cross_chunk_rtrl_rel_err_fp64": 3.913293143013501e-11,
+    "r23_gradient_cosine_with_true_full_horizon": 1.0,
+    "stateful_tbptt16_rel_err_on_distant_writes": 0.969409,
+    "stateful_tbptt16_cosine_with_true_full_horizon": 0.265634
+  },
+  "theorem_r23_2_infinite_gate_rtrl": {
+    "passed": true,
+    "true_full_horizon_gate_grad_fp64": 0.7126796468,
+    "r23_forward_gate_rtrl_grad_fp64": 0.7126796468,
+    "r23_forward_gate_rtrl_abs_err_fp64": 3.951772242771767e-11,
+    "stateful_tbptt16_gate_grad_fp64": 0.6564485916,
+    "stateful_tbptt16_gate_abs_err_fp64": 0.05623106
+  },
+  "theorem_r23_3_dual_boosting_full_rank": {
+    "passed": true,
+    "vocab_size": 256,
+    "hidden_width_d": 896,
+    "naive_shared_readout_total_rank": 256,
+    "single_rotated_per_layer_rank": 256,
+    "r23_dual_boost_per_layer_rank": 512,
+    "r23_dual_boost_cumulative_rank_after_3_layers": 896,
+    "min_singular_value_at_dim_896": 0.07424
+  }
+}

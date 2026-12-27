@@ -1,0 +1,52 @@
+[R23-B1 | S2_6.9M | r22] params=6,946,620 | val_BPB=2.7046 | LR_BPB=2.9903 | VRAM=666.24MB | 108.97s
+[R23-B1 | S2_6.9M | r23_noconv] params=6,946,620 | val_BPB=2.7148 | LR_BPB=3.0068 | VRAM=739.32MB | 170.44s
+[R23-B1 | S2_6.9M | exact_backprop_noconv] params=6,946,620 | val_BPB=2.4583 | LR_BPB=2.7313 | VRAM=1687.41MB | 130.06s
+[R23-B1 | S2_6.9M | r23_full] params=6,954,300 | val_BPB=2.6515 | LR_BPB=2.9298 | VRAM=845.26MB | 173.99s
+[R23-B1 | S2_6.9M | exact_backprop_conv4] params=6,954,300 | val_BPB=2.4172 | LR_BPB=2.6900 | VRAM=1753.19MB | 134.15s
+[R23-B1 | S3_23.4M | r22] params=23,407,232 | val_BPB=2.6637 | LR_BPB=2.9275 | VRAM=1310.31MB | 145.07s
+[R23-B1 | S3_23.4M | r23_noconv] params=23,407,232 | val_BPB=2.6877 | LR_BPB=2.9855 | VRAM=1539.93MB | 228.02s
+[R23-B1 | S3_23.4M | exact_backprop_noconv] params=23,407,232 | val_BPB=2.4018 | LR_BPB=2.6818 | VRAM=3557.64MB | 172.49s
+[R23-B1 | S3_23.4M | r23_full] params=23,423,616 | val_BPB=2.6173 | LR_BPB=2.8908 | VRAM=1703.16MB | 232.67s
+[R23-B1 | S3_23.4M | exact_backprop_conv4] params=23,423,616 | val_BPB=2.3743 | LR_BPB=2.6516 | VRAM=3700.8MB | 179.01s
+[Precomputing Long-Range (>128..4096 byte) Entity Recurrence Masks on 5MB Val & 5MB Test...]
+
+[Precomputing Long-Range (>128..4096 byte) Entity Recurrence Masks on 5MB Val & 5MB Test...]
+  [songryeon_r23_0pct | 732/7323 (9.0MB)] val_BPB=2.4438 | LR_BPB=2.6361 | 253.2s
+  [songryeon_r23_0pct | 1464/7323 (18.0MB)] val_BPB=2.3059 | LR_BPB=2.5039 | 505.3s
+  [songryeon_r23_0pct | 2196/7323 (27.0MB)] val_BPB=2.1851 | LR_BPB=2.4090 | 757.3s
+  [songryeon_r23_0pct | 2928/7323 (36.0MB)] val_BPB=2.0549 | LR_BPB=2.2576 | 1009.5s
+  [songryeon_r23_0pct | 3660/7323 (45.0MB)] val_BPB=2.0100 | LR_BPB=2.2227 | 1261.7s
+  [songryeon_r23_0pct | 4392/7323 (54.0MB)] val_BPB=1.9473 | LR_BPB=2.1681 | 1513.9s
+  [songryeon_r23_0pct | 5124/7323 (63.0MB)] val_BPB=1.9105 | LR_BPB=2.1206 | 1766.1s
+  [songryeon_r23_0pct | 5856/7323 (72.0MB)] val_BPB=1.8674 | LR_BPB=2.0828 | 2018.3s
+  [songryeon_r23_0pct | 6588/7323 (81.0MB)] val_BPB=1.8337 | LR_BPB=2.0491 | 2270.7s
+  [songryeon_r23_0pct | 7320/7323 (89.9MB)] val_BPB=1.8235 | LR_BPB=2.0411 | 2523.1s
+  [songryeon_r23_0pct | 7323/7323 (90.0MB)] val_BPB=1.8238 | LR_BPB=2.0384 | 2525.9s
+=== [R23-B2 DONE | songryeon_r23_0pct] Frozen_Test_BPB=1.8140 (LongRange=2.0739) | Prequential_Online_BPB=1.7311 (LongRange=2.0095) | VRAM=3868.83MB | 2525.86s ===
+[Precomputing Long-Range (>128..4096 byte) Entity Recurrence Masks on 5MB Val & 5MB Test...]
+[RESUME] Skipping already-completed songryeon_r23_0pct from checkpoint.
+  [unconstrained_tbptt_w256 | 732/7323 (9.0MB)] val_BPB=2.0748 | LR_BPB=2.2656 | 178.3s
+  [unconstrained_tbptt_w256 | 1464/7323 (18.0MB)] val_BPB=1.8954 | LR_BPB=2.1089 | 355.7s
+  [unconstrained_tbptt_w256 | 2196/7323 (27.0MB)] val_BPB=1.7787 | LR_BPB=2.0229 | 533.4s
+  [unconstrained_tbptt_w256 | 2928/7323 (36.0MB)] val_BPB=1.6962 | LR_BPB=1.9254 | 711.1s
+  [unconstrained_tbptt_w256 | 3660/7323 (45.0MB)] val_BPB=1.6375 | LR_BPB=1.8767 | 888.8s
+  [unconstrained_tbptt_w256 | 4392/7323 (54.0MB)] val_BPB=1.5800 | LR_BPB=1.8089 | 1066.7s
+  [unconstrained_tbptt_w256 | 5124/7323 (63.0MB)] val_BPB=1.5372 | LR_BPB=1.7636 | 1244.0s
+  [unconstrained_tbptt_w256 | 5856/7323 (72.0MB)] val_BPB=1.5019 | LR_BPB=1.7260 | 1421.2s
+  [unconstrained_tbptt_w256 | 6588/7323 (81.0MB)] val_BPB=1.4712 | LR_BPB=1.6932 | 1598.9s
+  [unconstrained_tbptt_w256 | 7320/7323 (89.9MB)] val_BPB=1.4587 | LR_BPB=1.6764 | 1776.3s
+  [unconstrained_tbptt_w256 | 7323/7323 (90.0MB)] val_BPB=1.4591 | LR_BPB=1.6773 | 1778.3s
+=== [R23-B2 DONE | unconstrained_tbptt_w256] Frozen_Test_BPB=1.4265 (LongRange=1.7113) | Prequential_Online_BPB=1.3600 (LongRange=1.6409) | VRAM=11258.08MB | 1778.35s ===
+  [isovram_windowed_bp_w96 | 1952/19528 (9.0MB)] val_BPB=2.1409 | LR_BPB=2.3270 | 337.9s
+  [isovram_windowed_bp_w96 | 3904/19528 (18.0MB)] val_BPB=2.0035 | LR_BPB=2.2015 | 670.5s
+  [isovram_windowed_bp_w96 | 5856/19528 (27.0MB)] val_BPB=1.9113 | LR_BPB=2.1098 | 1032.7s
+  [isovram_windowed_bp_w96 | 7808/19528 (36.0MB)] val_BPB=1.8456 | LR_BPB=2.0397 | 1366.7s
+  [isovram_windowed_bp_w96 | 9760/19528 (45.0MB)] val_BPB=1.8064 | LR_BPB=2.0002 | 1757.5s
+  [isovram_windowed_bp_w96 | 11712/19528 (54.0MB)] val_BPB=1.7530 | LR_BPB=1.9547 | 2092.3s
+  [isovram_windowed_bp_w96 | 13664/19528 (63.0MB)] val_BPB=1.7195 | LR_BPB=1.9167 | 2424.7s
+  [isovram_windowed_bp_w96 | 15616/19528 (72.0MB)] val_BPB=1.6917 | LR_BPB=1.8872 | 2757.7s
+  [isovram_windowed_bp_w96 | 17568/19528 (81.0MB)] val_BPB=1.6637 | LR_BPB=1.8603 | 3090.2s
+  [isovram_windowed_bp_w96 | 19520/19528 (89.9MB)] val_BPB=1.6540 | LR_BPB=1.8488 | 3423.3s
+  [isovram_windowed_bp_w96 | 19528/19528 (90.0MB)] val_BPB=1.6546 | LR_BPB=1.8488 | 3427.4s
+=== [R23-B2 DONE | isovram_windowed_bp_w96] Frozen_Test_BPB=1.6501 (LongRange=1.8794) | Prequential_Online_BPB=1.5473 (LongRange=1.7900) | VRAM=4283.7MB | 3427.39s ===
+=== ROUND 23 OVERNIGHT ENWIK8 CAMPAIGN COMPLETE ===

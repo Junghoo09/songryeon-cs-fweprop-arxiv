@@ -1,0 +1,177 @@
+[LOCKED REFEREE SHA-256 VERIFIED] round9_why_locked.py & solver_round9.py 100% intact.
+[R23 EXACT O(1) RTRL UNIT TEST PASSED] Fast-Weight 1,820-param RelErr=5.824e-16 | Full Spatial-PC Cosine=0.985057
+[songryeon_r23_exact_o1 | seed=8] 371/384 (96.61%) | ow=100.00% | gates={'eta_on_STORE_val': 0.8763, 'eta_on_NOISE_val': 0.0147, 'gam_on_NOISE_val': 0.9926} | 2065.4s
+[songryeon_r23_exact_o1 | seed=9] 362/384 (94.27%) | ow=98.39% | gates={'eta_on_STORE_val': 0.8862, 'eta_on_NOISE_val': 0.0217, 'gam_on_NOISE_val': 0.9929} | 2066.97s
+[songryeon_r23_exact_o1 | seed=10] 370/384 (96.35%) | ow=100.00% | gates={'eta_on_STORE_val': 0.9085, 'eta_on_NOISE_val': 0.0132, 'gam_on_NOISE_val': 0.9933} | 2076.72s
+[songryeon_r23_exact_o1 | seed=11] 369/384 (96.09%) | ow=100.00% | gates={'eta_on_STORE_val': 0.8797, 'eta_on_NOISE_val': 0.0184, 'gam_on_NOISE_val': 0.9912} | 2077.81s
+[songryeon_r23_exact_o1 | seed=7] 362/384 (94.27%) | ow=96.83% | gates={'eta_on_STORE_val': 0.9213, 'eta_on_NOISE_val': 0.0151, 'gam_on_NOISE_val': 0.9919} | 2083.17s
+[songryeon_r19a_locked39k | seed=8] 199/384 (51.82%) | ow=65.71% | gates={'eta_on_STORE_val': 0.5662, 'eta_on_NOISE_val': 0.079, 'gam_on_NOISE_val': 0.9922} | 831.82s
+[songryeon_r19a_locked39k | seed=9] 333/384 (86.72%) | ow=88.71% | gates={'eta_on_STORE_val': 0.653, 'eta_on_NOISE_val': 0.0612, 'gam_on_NOISE_val': 0.9905} | 834.0s
+[songryeon_r19a_locked39k | seed=7] 315/384 (82.03%) | ow=88.89% | gates={'eta_on_STORE_val': 0.7361, 'eta_on_NOISE_val': 0.0657, 'gam_on_NOISE_val': 0.9922} | 853.65s
+[songryeon_r19a_locked39k | seed=11] 352/384 (91.67%) | ow=98.36% | gates={'eta_on_STORE_val': 0.6074, 'eta_on_NOISE_val': 0.0657, 'gam_on_NOISE_val': 0.9888} | 839.76s
+[songryeon_r19a_locked39k | seed=10] 261/384 (67.97%) | ow=88.00% | gates={'eta_on_STORE_val': 0.647, 'eta_on_NOISE_val': 0.0823, 'gam_on_NOISE_val': 0.9883} | 848.29s
+[full_bptt_oracle | seed=8] 328/384 (85.42%) | ow=100.00% | gates={'eta_on_STORE_val': 0.8834, 'eta_on_NOISE_val': 0.0178, 'gam_on_NOISE_val': 0.9913} | 650.61s
+[full_bptt_oracle | seed=9] 323/384 (84.11%) | ow=95.16% | gates={'eta_on_STORE_val': 0.8283, 'eta_on_NOISE_val': 0.0303, 'gam_on_NOISE_val': 0.9904} | 654.66s
+[full_bptt_oracle | seed=7] 313/384 (81.51%) | ow=92.06% | gates={'eta_on_STORE_val': 0.9016, 'eta_on_NOISE_val': 0.0144, 'gam_on_NOISE_val': 0.9912} | 675.8s
+[full_bptt_oracle | seed=10] 301/384 (78.39%) | ow=90.00% | gates={'eta_on_STORE_val': 0.8501, 'eta_on_NOISE_val': 0.0147, 'gam_on_NOISE_val': 0.9933} | 664.89s
+[full_bptt_oracle | seed=11] 320/384 (83.33%) | ow=93.44% | gates={'eta_on_STORE_val': 0.8609, 'eta_on_NOISE_val': 0.0253, 'gam_on_NOISE_val': 0.9872} | 666.98s
+[stateful_tbptt_64 | seed=7] 243/384 (63.28%) | ow=84.13% | gates={'eta_on_STORE_val': 0.8511, 'eta_on_NOISE_val': 0.0143, 'gam_on_NOISE_val': 0.9878} | 380.17s
+[stateful_tbptt_64 | seed=9] 255/384 (66.41%) | ow=88.71% | gates={'eta_on_STORE_val': 0.8142, 'eta_on_NOISE_val': 0.0252, 'gam_on_NOISE_val': 0.9903} | 374.05s
+[stateful_tbptt_64 | seed=8] 283/384 (73.70%) | ow=90.00% | gates={'eta_on_STORE_val': 0.8476, 'eta_on_NOISE_val': 0.0189, 'gam_on_NOISE_val': 0.9898} | 375.12s
+[stateful_tbptt_64 | seed=10] 258/384 (67.19%) | ow=92.00% | gates={'eta_on_STORE_val': 0.8081, 'eta_on_NOISE_val': 0.0181, 'gam_on_NOISE_val': 0.9911} | 377.89s
+[stateful_tbptt_64 | seed=11] 225/384 (58.59%) | ow=78.69% | gates={'eta_on_STORE_val': 0.8317, 'eta_on_NOISE_val': 0.0218, 'gam_on_NOISE_val': 0.9894} | 378.34s
+[stateful_tbptt_32 | seed=8] 170/384 (44.27%) | ow=61.43% | gates={'eta_on_STORE_val': 0.6675, 'eta_on_NOISE_val': 0.0217, 'gam_on_NOISE_val': 0.9937} | 301.26s
+[stateful_tbptt_32 | seed=7] 116/384 (30.21%) | ow=31.75% | gates={'eta_on_STORE_val': 0.3825, 'eta_on_NOISE_val': 0.0151, 'gam_on_NOISE_val': 0.9934} | 309.88s
+[stateful_tbptt_32 | seed=9] 147/384 (38.28%) | ow=43.55% | gates={'eta_on_STORE_val': 0.6248, 'eta_on_NOISE_val': 0.025, 'gam_on_NOISE_val': 0.9942} | 303.88s
+[stateful_tbptt_32 | seed=10] 158/384 (41.15%) | ow=62.00% | gates={'eta_on_STORE_val': 0.6563, 'eta_on_NOISE_val': 0.0219, 'gam_on_NOISE_val': 0.9936} | 305.72s
+[stateful_tbptt_32 | seed=11] 158/384 (41.15%) | ow=59.02% | gates={'eta_on_STORE_val': 0.4935, 'eta_on_NOISE_val': 0.0219, 'gam_on_NOISE_val': 0.9935} | 307.89s
+[stateful_tbptt_16 | seed=8] 202/384 (52.60%) | ow=75.71% | gates={'eta_on_STORE_val': 0.5444, 'eta_on_NOISE_val': 0.0196, 'gam_on_NOISE_val': 0.9937} | 280.92s
+[stateful_tbptt_16 | seed=9] 145/384 (37.76%) | ow=43.55% | gates={'eta_on_STORE_val': 0.4414, 'eta_on_NOISE_val': 0.0227, 'gam_on_NOISE_val': 0.9926} | 282.97s
+[stateful_tbptt_16 | seed=7] 173/384 (45.05%) | ow=61.90% | gates={'eta_on_STORE_val': 0.5941, 'eta_on_NOISE_val': 0.0219, 'gam_on_NOISE_val': 0.9927} | 289.27s
+[stateful_tbptt_16 | seed=10] 165/384 (42.97%) | ow=56.00% | gates={'eta_on_STORE_val': 0.519, 'eta_on_NOISE_val': 0.0233, 'gam_on_NOISE_val': 0.9935} | 286.28s
+[stateful_tbptt_16 | seed=11] 209/384 (54.43%) | ow=72.13% | gates={'eta_on_STORE_val': 0.5921, 'eta_on_NOISE_val': 0.023, 'gam_on_NOISE_val': 0.9924} | 286.78s
+[windowed_bp_64 | seed=8] 32/384 (8.33%) | ow=11.43% | gates={'eta_on_STORE_val': 0.899, 'eta_on_NOISE_val': 0.0037, 'gam_on_NOISE_val': 0.9911} | 373.82s
+[windowed_bp_64 | seed=7] 25/384 (6.51%) | ow=12.70% | gates={'eta_on_STORE_val': 0.9122, 'eta_on_NOISE_val': 0.0052, 'gam_on_NOISE_val': 0.988} | 378.63s
+[windowed_bp_64 | seed=9] 27/384 (7.03%) | ow=12.90% | gates={'eta_on_STORE_val': 0.9037, 'eta_on_NOISE_val': 0.0055, 'gam_on_NOISE_val': 0.9852} | 372.13s
+[windowed_bp_64 | seed=10] 24/384 (6.25%) | ow=6.00% | gates={'eta_on_STORE_val': 0.9096, 'eta_on_NOISE_val': 0.0046, 'gam_on_NOISE_val': 0.9893} | 368.48s
+[windowed_bp_64 | seed=11] 23/384 (5.99%) | ow=3.28% | gates={'eta_on_STORE_val': 0.8761, 'eta_on_NOISE_val': 0.0038, 'gam_on_NOISE_val': 0.9907} | 366.07s
+C:\actions-runner\_work\pytorch\pytorch\aten\src\
+
+[LOCKED REFEREE SHA-256 VERIFIED] round9_why_locked.py & solver_round9.py 100% intact.
+[R23 EXACT O(1) RTRL UNIT TEST PASSED] Fast-Weight 1,820-param RelErr=5.824e-16 | Full Spatial-PC Cosine=0.985057
+=== LOCKED L=836 5-SEED SUMMARY ===
+{
+  "windowed_bp_64": {
+    "total_correct": 131,
+    "total_episodes": 1920,
+    "mean_acc_pct": 6.82,
+    "median_acc_pct": 6.51,
+    "std_acc_pct": 0.93,
+    "best_seed_acc_pct": 8.33,
+    "mean_overwrite_acc_pct": 9.26,
+    "per_seed_acc_pct": [
+      6.51,
+      8.33,
+      7.03,
+      6.25,
+      5.99
+    ],
+    "autograd_used": true,
+    "window": 64,
+    "carry_state": false
+  },
+  "stateful_tbptt_16": {
+    "total_correct": 894,
+    "total_episodes": 1920,
+    "mean_acc_pct": 46.56,
+    "median_acc_pct": 45.05,
+    "std_acc_pct": 6.91,
+    "best_seed_acc_pct": 54.43,
+    "mean_overwrite_acc_pct": 61.86,
+    "per_seed_acc_pct": [
+      45.05,
+      52.6,
+      37.76,
+      42.97,
+      54.43
+    ],
+    "autograd_used": true,
+    "window": 16,
+    "carry_state": true
+  },
+  "stateful_tbptt_32": {
+    "total_correct": 749,
+    "total_episodes": 1920,
+    "mean_acc_pct": 39.01,
+    "median_acc_pct": 41.15,
+    "std_acc_pct": 5.36,
+    "best_seed_acc_pct": 44.27,
+    "mean_overwrite_acc_pct": 51.55,
+    "per_seed_acc_pct": [
+      30.21,
+      44.27,
+      38.28,
+      41.15,
+      41.15
+    ],
+    "autograd_used": true,
+    "window": 32,
+    "carry_state": true
+  },
+  "stateful_tbptt_64": {
+    "total_correct": 1264,
+    "total_episodes": 1920,
+    "mean_acc_pct": 65.83,
+    "median_acc_pct": 66.41,
+    "std_acc_pct": 5.55,
+    "best_seed_acc_pct": 73.7,
+    "mean_overwrite_acc_pct": 86.71,
+    "per_seed_acc_pct": [
+      63.28,
+      73.7,
+      66.41,
+      67.19,
+      58.59
+    ],
+    "autograd_used": true,
+    "window": 64,
+    "carry_state": true
+  },
+  "songryeon_r19a_locked39k": {
+    "total_correct": 1460,
+    "total_episodes": 1920,
+    "mean_acc_pct": 76.04,
+    "median_acc_pct": 82.03,
+    "std_acc_pct": 16.17,
+    "best_seed_acc_pct": 91.67,
+    "mean_overwrite_acc_pct": 85.93,
+    "per_seed_acc_pct": [
+      82.03,
+      51.82,
+      86.72,
+      67.97,
+      91.67
+    ],
+    "autograd_used": false,
+    "window": "full_untruncated",
+    "carry_state": true
+  },
+  "songryeon_r23_exact_o1": {
+    "total_correct": 1834,
+    "total_episodes": 1920,
+    "mean_acc_pct": 95.52,
+    "median_acc_pct": 96.09,
+    "std_acc_pct": 1.15,
+    "best_seed_acc_pct": 96.61,
+    "mean_overwrite_acc_pct": 99.04,
+    "per_seed_acc_pct": [
+      94.27,
+      96.61,
+      94.27,
+      96.35,
+      96.09
+    ],
+    "autograd_used": false,
+    "window": "full_untruncated",
+    "carry_state": true
+  },
+  "full_bptt_oracle": {
+    "total_correct": 1585,
+    "total_episodes": 1920,
+    "mean_acc_pct": 82.55,
+    "median_acc_pct": 83.33,
+    "std_acc_pct": 2.72,
+    "best_seed_acc_pct": 85.42,
+    "mean_overwrite_acc_pct": 94.13,
+    "per_seed_acc_pct": [
+      81.51,
+      85.42,
+      84.11,
+      78.39,
+      83.33
+    ],
+    "autograd_used": true,
+    "window": "full_untruncated",
+    "carry_state": true
+  }
+}
