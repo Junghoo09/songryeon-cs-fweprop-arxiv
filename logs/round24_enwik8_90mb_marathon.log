@@ -1,0 +1,13 @@
+[CAMP 3 STARTUP SELF-AUDIT PASSED] 4-Tile WY max_err=6.20e-06 | L1->L0=1.817e-02 | L2..D->L0 leak=0.0e+00
+  [songryeon_r24_camp3_0pct | 732/7323 (9.0MB)] val_BPB=2.1766 | LR_BPB=2.3616 | 312.7s
+  [songryeon_r24_camp3_0pct | 1464/7323 (18.0MB)] val_BPB=2.0194 | LR_BPB=2.2031 | 625.0s
+  [songryeon_r24_camp3_0pct | 2196/7323 (27.0MB)] val_BPB=1.9268 | LR_BPB=2.1266 | 937.1s
+  [songryeon_r24_camp3_0pct | 2928/7323 (36.0MB)] val_BPB=1.8352 | LR_BPB=2.0316 | 1249.2s
+  [songryeon_r24_camp3_0pct | 3660/7323 (45.0MB)] val_BPB=1.7983 | LR_BPB=2.0061 | 1561.5s
+  [songryeon_r24_camp3_0pct | 4392/7323 (54.0MB)] val_BPB=1.7430 | LR_BPB=1.9542 | 1873.7s
+  [songryeon_r24_camp3_0pct | 5124/7323 (63.0MB)] val_BPB=1.7041 | LR_BPB=1.9200 | 2185.9s
+  [songryeon_r24_camp3_0pct | 5856/7323 (72.0MB)] val_BPB=1.6728 | LR_BPB=1.8914 | 2498.4s
+  [songryeon_r24_camp3_0pct | 6588/7323 (81.0MB)] val_BPB=1.6462 | LR_BPB=1.8645 | 2810.8s
+  [songryeon_r24_camp3_0pct | 7320/7323 (89.9MB)] val_BPB=1.6351 | LR_BPB=1.8534 | 3123.0s
+  [songryeon_r24_camp3_0pct | 7323/7323 (90.0MB)] val_BPB=1.6354 | LR_BPB=1.8523 | 3126.0s
+=== [R24 CAMP 3 DONE | songryeon_r24_camp3_0pct] Frozen_Test_BPB=1.6215 (LongRange=1.8900) | Prequential_Online_BPB=1.5352 (LongRange=1.8130) | VRAM=4293.92MB | 3126.02s ===

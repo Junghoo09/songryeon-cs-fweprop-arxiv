@@ -1,0 +1,42 @@
+{
+  "suite": "SongRyeon Round 24 (Camp 3) \u2014 FP64 1-Hop Nearest-Neighbor Cortical Stencil Proofs",
+  "autograd_enabled": false,
+  "theorem_r24_1_two_layer_induction": {
+    "passed": true,
+    "one_hop_vs_fd_rel_err_fp64": 1.5910667468153145e-09,
+    "one_hop_vs_fd_cosine_fp64": 1.0,
+    "zero_hop_nullspace_induction_grad_norm": 1.0602419645943918e-16,
+    "one_hop_nullspace_induction_grad_norm": 0.870161,
+    "base_2layer_loss": 2.580924,
+    "loss_after_0hop_step": 2.330419,
+    "loss_after_1hop_step": 1.853809
+  },
+  "theorem_r24_2_strict_radius1_locality": {
+    "passed": true,
+    "stencil_radius_in_depth": 1,
+    "sensitivities_from_upper_layers": {
+      "L0_grad_sensitivity_to_L1": 0.056189261733502846,
+      "L0_grad_sensitivity_to_L2": 0.0,
+      "L0_grad_sensitivity_to_L3": 0.0,
+      "L0_grad_sensitivity_to_L4": 0.0,
+      "L0_grad_sensitivity_to_L5": 0.0
+    }
+  },
+  "theorem_r24_3_depth_o1_sliding_cache": {
+    "passed": true,
+    "r24_1hop_peak_live_layer_caches_by_depth": {
+      "4": 2,
+      "8": 2,
+      "16": 2,
+      "32": 2,
+      "64": 2
+    },
+    "global_backprop_peak_live_layer_caches_by_depth": {
+      "4": 4,
+      "8": 8,
+      "16": 16,
+      "32": 32,
+      "64": 64
+    }
+  }
+}

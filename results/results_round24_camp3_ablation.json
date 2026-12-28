@@ -1,0 +1,87 @@
+{
+  "audit": {
+    "multitile_256_wy_max_err_dK_dV_dQ_dB": [
+      6.2e-06,
+      1.2e-06,
+      2.4e-06,
+      4.8e-06
+    ],
+    "one_hop_L1_to_L0_coupling": 0.018172,
+    "two_plus_hop_L2_to_LD_into_L0_max_leak": 0.0
+  },
+  "test_split_sealed": true,
+  "ablation_23_4m_640steps": {
+    "r23_baseline_0hop": {
+      "num_parameters": 23423616,
+      "autograd_used": false,
+      "multitile_wy": false,
+      "one_hop_stencil": false,
+      "peak_vram_mb": 1365.48,
+      "train_elapsed_sec": 174.22,
+      "val_98kb_bpb": 2.6187,
+      "val_98kb_lr_bpb": 2.8869,
+      "val_full_5mb_bpb": 2.5302,
+      "val_full_5mb_lr_bpb": 2.7762
+    },
+    "r24a_multitile_wy_only": {
+      "num_parameters": 23423616,
+      "autograd_used": false,
+      "multitile_wy": true,
+      "one_hop_stencil": false,
+      "peak_vram_mb": 1417.73,
+      "train_elapsed_sec": 182.97,
+      "val_98kb_bpb": 2.6467,
+      "val_98kb_lr_bpb": 2.9297,
+      "val_full_5mb_bpb": 2.5713,
+      "val_full_5mb_lr_bpb": 2.8143
+    },
+    "r24b_1hop_stencil_only": {
+      "num_parameters": 23423616,
+      "autograd_used": false,
+      "multitile_wy": false,
+      "one_hop_stencil": true,
+      "peak_vram_mb": 1668.08,
+      "train_elapsed_sec": 197.54,
+      "val_98kb_bpb": 2.511,
+      "val_98kb_lr_bpb": 2.7981,
+      "val_full_5mb_bpb": 2.428,
+      "val_full_5mb_lr_bpb": 2.6785
+    },
+    "r24_full_camp3_b065_k100": {
+      "num_parameters": 23423616,
+      "autograd_used": false,
+      "multitile_wy": true,
+      "one_hop_stencil": true,
+      "peak_vram_mb": 1720.33,
+      "train_elapsed_sec": 223.34,
+      "val_98kb_bpb": 2.4951,
+      "val_98kb_lr_bpb": 2.7779,
+      "val_full_5mb_bpb": 2.4203,
+      "val_full_5mb_lr_bpb": 2.6685
+    },
+    "r24_full_camp3_b050_k125": {
+      "num_parameters": 23423616,
+      "autograd_used": false,
+      "multitile_wy": true,
+      "one_hop_stencil": true,
+      "peak_vram_mb": 1720.33,
+      "train_elapsed_sec": 223.62,
+      "val_98kb_bpb": 2.4915,
+      "val_98kb_lr_bpb": 2.7765,
+      "val_full_5mb_bpb": 2.4136,
+      "val_full_5mb_lr_bpb": 2.6612
+    },
+    "exact_8layer_backprop_ref": {
+      "num_parameters": 23423616,
+      "autograd_used": true,
+      "multitile_wy": false,
+      "one_hop_stencil": false,
+      "peak_vram_mb": 3975.57,
+      "train_elapsed_sec": 152.09,
+      "val_98kb_bpb": 2.3809,
+      "val_98kb_lr_bpb": 2.6466,
+      "val_full_5mb_bpb": 2.2937,
+      "val_full_5mb_lr_bpb": 2.5304
+    }
+  }
+}

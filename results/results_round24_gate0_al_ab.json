@@ -1,0 +1,81 @@
+{
+  "experiment": "SongRyeon Round 24 Gate-0 \u2014 Single-Variable al_slope (0.36 vs 0.50) Controlled A-B Test",
+  "protocol_source": "SONGRYEON_TO_MEOKBIT_CAMP3_REVIEW.md",
+  "test_split_sealed": true,
+  "max_byte_offset_read": 95000000,
+  "baseline_A_c036": {
+    "arm": "Baseline_A",
+    "c_slope": 0.36,
+    "boost_shrink_exponent": 0.2,
+    "boost_shrink_factor": 0.870551,
+    "intermediate_al_schedule_L0_to_L6": [
+      0.52,
+      0.571429,
+      0.622857,
+      0.674286,
+      0.725714,
+      0.777143,
+      0.828571
+    ],
+    "num_parameters": 23423616,
+    "seed": 2027,
+    "steps": 640,
+    "autograd_enabled": false,
+    "peak_vram_mb": 1555.75,
+    "train_elapsed_sec": 176.75,
+    "last_train_bpb": 2.4642,
+    "frozen_val_b1_slice_98kb": {
+      "overall_bpb": 2.6299,
+      "long_range_entity_bpb": 2.9045,
+      "evaluated_bytes": 98304,
+      "long_range_entity_bytes": 37019
+    },
+    "frozen_val_full_5mb": {
+      "overall_bpb": 2.5383,
+      "long_range_entity_bpb": 2.7831,
+      "evaluated_bytes": 4997120,
+      "long_range_entity_bytes": 2127486
+    }
+  },
+  "experiment_B_c050": {
+    "arm": "Experiment_B",
+    "c_slope": 0.5,
+    "boost_shrink_exponent": 0.2,
+    "boost_shrink_factor": 0.870551,
+    "intermediate_al_schedule_L0_to_L6": [
+      0.52,
+      0.591429,
+      0.662857,
+      0.734286,
+      0.805714,
+      0.877143,
+      0.948571
+    ],
+    "num_parameters": 23423616,
+    "seed": 2027,
+    "steps": 640,
+    "autograd_enabled": false,
+    "peak_vram_mb": 1555.75,
+    "train_elapsed_sec": 175.58,
+    "last_train_bpb": 2.4715,
+    "frozen_val_b1_slice_98kb": {
+      "overall_bpb": 2.6163,
+      "long_range_entity_bpb": 2.8932,
+      "evaluated_bytes": 98304,
+      "long_range_entity_bytes": 37019
+    },
+    "frozen_val_full_5mb": {
+      "overall_bpb": 2.5368,
+      "long_range_entity_bpb": 2.7739,
+      "evaluated_bytes": 4997120,
+      "long_range_entity_bytes": 2127486
+    }
+  },
+  "comparison": {
+    "delta_bpb_b1_98kb_A_minus_B": 0.0136,
+    "delta_bpb_full_5mb_val_A_minus_B": 0.0015,
+    "delta_long_range_5mb_val_A_minus_B": 0.0092,
+    "verdict_b1_98kb": "ADOPT_GE_0.010",
+    "verdict_full_5mb_val": "REJECT_LT_0.005"
+  }
+}

@@ -1,12 +1,13 @@
-# Exact `O(1)` Infinite-Horizon Forward RTRL, 90MB `enwik8` Zero-Autograd Continual Compression, One-Way Complex Diodes, and 106.8M Scaling Laws (v3.1)
+# Depth- & Length-`O(1)` 1-Hop Cortical Stencils Overtaking Iso-VRAM Backprop on 90MB `enwik8`, Infinite-Horizon Forward RTRL, and 106.8M Scaling Laws (v3.2)
 
-*(Includes v3.1 Camp-2 90MB Marathon & Locked `L=836` TBPTT Reversal, v3.0 106.8M Scaling Law, v2 Sylvester/RTRL/Vessel Breakthroughs & v1 Mixed-Signal Archive)*
+*(Includes v3.2 Camp-3 `enwik8` 90MB Iso-VRAM Backprop Overtake [`1.5352 BPB` Online], v3.1 Locked `L=836` TBPTT Reversal [`95.52%`], v3.0 106.8M Scaling Law, v2 Sylvester/RTRL/Vessel & v1 Mixed-Signal Archive)*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549123.svg)](https://doi.org/10.5281/zenodo.25549123)
 [![v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
 [![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
 
 **Author:** Junghoo Huh (Independent Researcher)  
+**v3.2 Monograph (Dec 28, 2026):** [`paper/technical_report_r24_ko.pdf`](paper/technical_report_r24_ko.pdf) (Korean R24 Monograph: `O(1)` 1-Hop Cortical Stencil & 90MB `enwik8` Iso-VRAM Backprop Overtake)  
 **v3.1 Monograph (Dec 28, 2026):** [`paper/technical_report_r23_ko.pdf`](paper/technical_report_r23_ko.pdf) (Korean R23 Monograph: `O(1)` Forward RTRL TBPTT Reversal & 90MB `enwik8` Marathon)  
 **v3.0 Monograph (Dec 27, 2026):** [`paper/technical_report_r21_r22_ko.pdf`](paper/technical_report_r21_r22_ko.pdf) (Korean R21–R22 Monograph: Complex Diode & 106.8M Scaling Law)  
 **v2 Preprints (Dec 26, 2026):** [`paper/paper_v2_en.pdf`](paper/paper_v2_en.pdf) (English v2 Preprint) · [`paper/technical_report_r20_ko.pdf`](paper/technical_report_r20_ko.pdf) (Korean R20 Report)  
@@ -14,6 +15,41 @@
 **Permanent DOI (Zenodo / CERN):** Concept DOI [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123) (v1 DOI: [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124))
 
 ![Continuity Intelligence Architecture & Mixed-Signal Physical Boundary](assets/hero_continuity_intelligence.png)
+
+---
+
+## What's New in v3.2 (2026-12-28) — `O(1)` 1-Hop Nearest-Neighbor Cortical Stencils (`radius = 1`, `>=2-hop = 0.0`) Overtake `100%`-Autograd Iso-VRAM Backpropagation on 90MB `enwik8` (`1.6215` Frozen / `1.5352 BPB` Online, `+0` Extra Parameters)
+
+In **v3.1 (`Round 23`)**, our `0%`-Autograd `23.42M` 8-layer model completed the `90,000,000`-byte Hutter Prize `enwik8` marathon (`1.8140` Frozen / `1.7311` Online BPB), yet honestly exposed a **`0.1639–0.1838 BPB` 8-layer inter-layer representation-sculpting gap** against `100%`-Autograd `Iso-VRAM Windowed Backprop (W=96)` (`1.6501` Frozen / `1.5473` Online BPB).
+
+**v3.2 (`Round 24 / Camp 3`)** closes and **reverses** that gap using **100% pure learning-rule upgrades (`+0` extra parameters = exact `23,423,616` parameter parity, `0.00%` Autograd, `O(1)` memory in BOTH sequence length $L$ and network depth $D$, and strict `stencil radius = 1` with identically `0.0` `>=2-hop` global backprop leakage)**:
+
+1. **Pre-Registered `Gate-0` Sealed-Test Rejection (`round24/r24_gate0_songryeon_al_ab.py`)**: With the official `enwik8` Test Split (`95M..100M`) physically sealed (`count = 95,000,000`), varying 0-hop head slope `al_slope` (`0.36 → 0.50`) yielded only **`+0.0015 BPB`** across the full `5,000,000`-byte Validation split (`2.5383 → 2.5368`, rejected `< 0.005`), confirming 0-hop scalar reweighting cannot populate the `256`-dim `ker(E_out)` induction nullspace.
+2. **`FP64` 1-Hop Nearest-Neighbor Cortical Stencil & 4-Tile Complex WY Adjoints (`round24/verify_r24_1hop_cortical_stencil_fp64.py`, `round24/r24_camp3_ablation.py`)**:
+   - **Theorem R24-1 (`ker(E_out)` Induction Recovery & Complete Removal of Random `Q_l` Surrogates)**: Pulling Layer $\ell+1$'s own 0-hop direct readout residual $g_{\ell+1}^{\text{dir}}$ back **1 hop** through Layer $\ell+1$'s nonlinear FFN + Fast-Weight Jacobian $J_{\text{block}, \ell+1}^\top g_{\ell+1}^{\text{dir}}$ matches `FP64` FD to **`1.591e-9` (`cosine = 1.0`)**, drops 2-layer induction loss **`2.90×` further**, and allows **completely discarding R23's random static QR surrogates $Q_\ell$ (`orth_scale = 0.0`)**—cutting **`49.30%`** of the 8-layer Global Backprop gap on the sealed `5MB` Validation split (`2.5302 → 2.4136 BPB` vs `2.2937` ceiling, at **`2.31×` lower VRAM** `1,720.3` vs `3,975.6 MiB`), synergizing with closed-form `256`-byte 4-tile complex Wirtinger WY adjoints (`FP64` error `8.88e-15`, IEEE `FP32` `6.20e-6`, `0` extra triangular solves).
+   - **Theorems R24-2 & R24-3 (Strict `Radius-1` Locality & Depth-`O(1)` 2-Layer Sliding Cache)**: Because Layer $\ell+1$ emits its 1-hop demand from $g_{\ell+1}^{\text{dir}}$ *before* Layers $\ell+2 \dots D-1$ execute forward and immediately frees Layer $\ell$'s cache, perturbation leakage from any layer $|\ell' - \ell| \ge 2$ is **identically `0.0000000000000000`**, and live activation caches remain constant at **`2` layers** across arbitrary depth $D = 4 \dots 64$.
+
+![Figure 8: 23.42M (8-Layer) Full 5MB Sealed-Validation Factorial Ablation & Depth-O(1) 2-Layer Cache VRAM](assets/fig8_r24_cortical_stencil_ablation.png)
+
+3. **Full `90,000,000`-Byte Hutter Prize `enwik8` Single-Pass Overtake (`23,423,616` Parameters, 8 Layers, `B = 48`)**:
+   Overtaking `100%`-Autograd `Iso-VRAM Windowed BP (W=96)` at the **`36MB` mark (`1.8352 < 1.8456`)** and widening the lead through `90MB` while finishing **`5.0` minutes faster**:
+
+| Paradigm (`23,423,616` Params, 8L, `89,985,024` Train B) | Autograd | Peak Train VRAM | 90MB Train Time | 90MB Quick-Val (`221KB`) | Official `5MB` Test **Frozen Overall** | `5MB` Test **Frozen Long-Range** | Official `5MB` Test **Prequential Online** | `5MB` Test **Online Long-Range** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `SongRyeon R23 (0-Hop + RTRL)` | `0%` | `3,868.83 MiB` (`3.78 GiB`) | `2,525.86s` (`42.1m`) | `1.8238` | `1.8140 BPB` | `2.0739 BPB` | `1.7311 BPB` | `2.0095 BPB` |
+| `Iso-VRAM Windowed BP (W=96, stateless)` | `100%` | `4,283.70 MiB` (`4.18 GiB`) | `3,427.39s` (`57.1m`) | `1.6546` | `1.6501 BPB` | `1.8794 BPB` | `1.5473 BPB` | `1.7900 BPB` |
+| **`SongRyeon R24 (1-Hop Cortical Stencil)`** | **`0%`** | **`4,293.92 MiB` (`4.19 GiB`)** | **`3,126.02s` (`52.1m`)** | **`1.6354`** | **`1.6215 BPB`** | **`1.8900 BPB`** | **`1.5352 BPB`** | **`1.8130 BPB`** |
+| `Unconstrained TBPTT (W=256, state carry)` | `100%` | `11,258.08 MiB` (`10.99 GiB`) | `1,778.35s` (`29.6m`) | `1.4591` | `1.4265 BPB` | `1.7113 BPB` | `1.3600 BPB` | `1.6409 BPB` |
+
+![Figure 9: 90MB enwik8 Single-Pass Overtake Trajectory & Official 5MB Test Split Final Comparison](assets/fig9_r24_enwik8_90mb_overtake.png)
+
+> **Honest Scope & Remaining Boundaries:** Across all `4,976,640` official held-out Test bytes, `SongRyeon R24 (0% Autograd)` beats `100%`-Autograd `Iso-VRAM Windowed BP (W=96)` (`0.24%` VRAM parity) in both Frozen (`1.6215 < 1.6501`, **`-0.0286 BPB`**) and Strictly Causal Prequential Online (`1.5352 < 1.5473`, **`-0.0121 BPB`**) compression while running `5.0` minutes faster (`-0.1925 / -0.1959 BPB` gain over R23). On the isolated `129..4,096B` recurring-bigram subset (`2,039,057 B`), R24 slashes R23's BPB by `-0.1839 / -0.1965` (`1.8900 / 1.8130`) yet remains `+0.0106 / +0.0230 BPB` behind `Windowed BP` (`1.8794 / 1.7900`), whose 8-hop backprop within `96` bytes sharpens rare proper-noun spelling slightly faster; and at fixed `23.42M` parameters, `2.62×`-VRAM `Unconstrained TBPTT-256` (`10.99 GiB`, `1.4265 / 1.3600 BPB`, `29.6m`) still leads by `0.175–0.195 BPB`—motivating high-memory `11 GiB Iso-VRAM` scale-up (`70M–100M`) and fused `Triton/CUDA` kernels next.
+
+### Verify All v3.2 1-Hop Cortical Stencil Proofs, Sealed-Val Ablations & 90MB Backprop Overtake Audits in 5 Seconds (No GPU Needed!)
+
+```bash
+python round24/verify_v3_2_cpu_30s.py
+```
 
 ---
 

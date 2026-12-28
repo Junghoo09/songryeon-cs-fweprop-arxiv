@@ -1,0 +1,10 @@
+[CAMP 3 STARTUP SELF-AUDIT PASSED] 4-Tile WY max_err=6.20e-06 | L1->L0=1.817e-02 | L2..D->L0 leak=0.0e+00
+[SEALED-TEST VERIFIED] Ablation loaded bytes 0..95,000,000 only; Test split (95M..100M) 100% untouched.
+[R24-ABLATION | r23_baseline_0hop] params=23,423,616 | Val_5MB=2.5302 (LR=2.7762) | Val_98KB=2.6187 | VRAM=1365.48MB | 174.22s
+[R24-ABLATION | r24a_multitile_wy_only] params=23,423,616 | Val_5MB=2.5713 (LR=2.8143) | Val_98KB=2.6467 | VRAM=1417.73MB | 182.97s
+[R24-ABLATION | r24b_1hop_stencil_only] params=23,423,616 | Val_5MB=2.4280 (LR=2.6785) | Val_98KB=2.5110 | VRAM=1668.08MB | 197.54s
+[R24-ABLATION | r24_full_camp3_b065_k100] params=23,423,616 | Val_5MB=2.4203 (LR=2.6685) | Val_98KB=2.4951 | VRAM=1720.33MB | 223.34s
+[R24-ABLATION | r24_full_camp3_b050_k125] params=23,423,616 | Val_5MB=2.4136 (LR=2.6612) | Val_98KB=2.4915 | VRAM=1720.33MB | 223.62s
+C:\Users\peter\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\triton\windows_utils.py:465: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+[R24-ABLATION | exact_8layer_backprop_ref] params=23,423,616 | Val_5MB=2.2937 (LR=2.5304) | Val_98KB=2.3809 | VRAM=3975.57MB | 152.09s
