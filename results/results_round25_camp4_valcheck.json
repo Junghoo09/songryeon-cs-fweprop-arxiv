@@ -1,0 +1,86 @@
+{
+  "test_split_sealed": true,
+  "audit": {
+    "multitile_256_wy_max_err_dK_dV_dQ_dB": [
+      6.2e-06,
+      1.2e-06,
+      2.4e-06,
+      4.8e-06
+    ],
+    "one_hop_L1_to_L0_coupling": 0.018172,
+    "two_plus_hop_L2_to_LD_into_L0_max_leak": 0.0,
+    "theorem_r25_1_window_fused_rtrl_Z_err_fp64": 1.3414875847488985e-15,
+    "theorem_r25_1_window_fused_rtrl_gWv_err_fp64": 7.105427357601002e-15,
+    "r25_10layer_dk64_L1_to_L0_coupling": 0.017632,
+    "r25_10layer_dk64_L2_to_L9_max_leak": 0.0
+  },
+  "b48_isovram_verification": {
+    "S9_92.7M_8L_d1024": {
+      "num_parameters": 92984448,
+      "r25_peak_vram_mib_B48_W256": 8439.65,
+      "under_11258_mib_budget": true,
+      "r25_est_90mb_min": 85.1,
+      "autograd_tbptt256_B48_W256": {
+        "peak_vram_mib": 19577.9,
+        "exceeds_16gb_physical_vram": true
+      }
+    },
+    "S8_111.3M_dk64": {
+      "num_parameters": 106651944,
+      "r25_peak_vram_mib_B48_W256": 8551.65,
+      "under_11258_mib_budget": true,
+      "r25_est_90mb_min": 105.9,
+      "autograd_tbptt256_B48_W256": {
+        "peak_vram_mib": 25444.37,
+        "exceeds_16gb_physical_vram": true
+      }
+    }
+  },
+  "valcheck_640steps": {
+    "r25_fused_bf16_23.4m_8L_d512": {
+      "spec": {
+        "name": "S3_23.4M_dk32",
+        "n_layers": 8,
+        "d_model": 512,
+        "n_heads": 16,
+        "d_ffn": 1536
+      },
+      "num_parameters": 23423616,
+      "autograd_used": false,
+      "peak_vram_mib_B16": 1480.67,
+      "train_elapsed_sec": 229.9,
+      "val_full_5mb_bpb": 2.4171,
+      "val_full_5mb_lr_bpb": 2.6603
+    },
+    "r25_fused_bf16_92.7m_8L_d1024": {
+      "spec": {
+        "name": "S9_92.7M_8L_d1024",
+        "n_layers": 8,
+        "d_model": 1024,
+        "n_heads": 16,
+        "d_ffn": 3072
+      },
+      "num_parameters": 92984448,
+      "autograd_used": false,
+      "peak_vram_mib_B16": 3778.77,
+      "train_elapsed_sec": 230.91,
+      "val_full_5mb_bpb": 2.401,
+      "val_full_5mb_lr_bpb": 2.6407
+    },
+    "r25_fused_bf16_106.7m_12L_d896": {
+      "spec": {
+        "name": "S8_111.3M_dk64",
+        "n_layers": 12,
+        "d_model": 896,
+        "n_heads": 14,
+        "d_ffn": 2688
+      },
+      "num_parameters": 106651944,
+      "autograd_used": false,
+      "peak_vram_mib_B16": 4002.72,
+      "train_elapsed_sec": 350.04,
+      "val_full_5mb_bpb": 2.4121,
+      "val_full_5mb_lr_bpb": 2.6561
+    }
+  }
+}

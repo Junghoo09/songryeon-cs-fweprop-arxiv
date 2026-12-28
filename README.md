@@ -1,13 +1,14 @@
-# Depth- & Length-`O(1)` 1-Hop Cortical Stencils Overtaking Iso-VRAM Backprop on 90MB `enwik8`, Infinite-Horizon Forward RTRL, and 106.8M Scaling Laws (v3.2)
+# Global-Tape-Free Dual-`O(1)` Radius-1 Cortical Stencils & Window-Fused Forward RTRL: `93.0M` `90MB enwik8` Continual Compression (`1.4507 BPB`) & Unconfounded Causal Decomposition (v3.3)
 
-*(Includes v3.2 Camp-3 `enwik8` 90MB Iso-VRAM Backprop Overtake [`1.5352 BPB` Online], v3.1 Locked `L=836` TBPTT Reversal [`95.52%`], v3.0 106.8M Scaling Law, v2 Sylvester/RTRL/Vessel & v1 Mixed-Signal Archive)*
+*(Includes v3.3 `93.0M` Dual-`O(1)` Scale-Up [`1.4507 BPB` Online @ `8.24 GiB`] & `Control B: Stateful TBPTT-96` Causal Separation, v3.2 `1-Hop` Cortical Stencil, v3.1 Locked `L=836` TBPTT Reversal [`95.52%`], v3.0 `106.8M` Scaling Law, v2 & v1 Archive)*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549123.svg)](https://doi.org/10.5281/zenodo.25549123)
 [![v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
 [![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
 
 **Author:** Junghoo Huh (Independent Researcher)  
-**v3.2 Monograph (Dec 28, 2026):** [`paper/technical_report_r24_ko.pdf`](paper/technical_report_r24_ko.pdf) (Korean R24 Monograph: `O(1)` 1-Hop Cortical Stencil & 90MB `enwik8` Iso-VRAM Backprop Overtake)  
+**v3.3 Monograph (Dec 28, 2026):** [`paper/technical_report_r25_ko.pdf`](paper/technical_report_r25_ko.pdf) (Korean R25 & Control-B Monograph: `93.0M` Dual-`O(1)` `1.4507 BPB` & `Stateful TBPTT-96` Causal Decomposition)  
+**v3.2 Monograph (Dec 28, 2026):** [`paper/technical_report_r24_ko.pdf`](paper/technical_report_r24_ko.pdf) (Korean R24 Monograph: `O(1)` 1-Hop Cortical Stencil & 90MB `enwik8` Stateless `BP-96` Overtake)  
 **v3.1 Monograph (Dec 28, 2026):** [`paper/technical_report_r23_ko.pdf`](paper/technical_report_r23_ko.pdf) (Korean R23 Monograph: `O(1)` Forward RTRL TBPTT Reversal & 90MB `enwik8` Marathon)  
 **v3.0 Monograph (Dec 27, 2026):** [`paper/technical_report_r21_r22_ko.pdf`](paper/technical_report_r21_r22_ko.pdf) (Korean R21–R22 Monograph: Complex Diode & 106.8M Scaling Law)  
 **v2 Preprints (Dec 26, 2026):** [`paper/paper_v2_en.pdf`](paper/paper_v2_en.pdf) (English v2 Preprint) · [`paper/technical_report_r20_ko.pdf`](paper/technical_report_r20_ko.pdf) (Korean R20 Report)  
@@ -18,7 +19,44 @@
 
 ---
 
-## What's New in v3.2 (2026-12-28) — `O(1)` 1-Hop Nearest-Neighbor Cortical Stencils (`radius = 1`, `>=2-hop = 0.0`) Overtake `100%`-Autograd Iso-VRAM Backpropagation on 90MB `enwik8` (`1.6215` Frozen / `1.5352 BPB` Online, `+0` Extra Parameters)
+## What's New in v3.3 (2026-12-28) — `93.0M` Dual-`O(1)` Scale-Up (`1.4507 BPB` Online @ Byte-Constant `8.24 GiB`, `Theorem R25-1` `3.61×` Fused RTRL) & Unconfounded `Control B (Stateful TBPTT-96)` Causal Audit
+
+Following **v3.2 (`Round 24`)**, external peer review raised two rigorous questions:
+1. **High-Memory `Iso-VRAM` Scaling (`<= 11 GiB`)**: Given that `23.42M` `Unconstrained TBPTT-256` required **`11,258.08 MiB` (`10.99 GiB`)** at `B = 48, W = 256` (whereas `92.98M` and `106.65M` `TBPTT-256` explode to **`19,577.9 MiB` and `25,444.4 MiB`**, exceeding `16 GiB` physical GPU VRAM), how far does **Global-Tape-Free Dual-`O(1)` SongRyeon** (`0%` PyTorch Autograd, `<= 2` live layer caches in depth $D$, `stencil radius = 1` with `>=2-hop == 0.0`, `O(1)` forward RTRL across windows; closed-form manual adjoints `T_inv^H, W^T` strictly inside each chunk/1-hop block) advance when scaled up inside that `<= 11 GiB` budget? *(Note: prior RTRL language-modeling benchmarks such as `KF-RTRL` [NeurIPS 2018], `OK-RTRL` [`133K` params, ICML 2019], and `tPC-RTRL` [`1.31M` params, 2026] operated at `0.13M–1.31M` parameters; v3.2–v3.3 scales `70×–700×` larger to `23.42M–92.98M` across `90,000,000` UTF-8 Wikipedia bytes.)*
+2. **Reviewer `Control B` (`Stateful TBPTT-96, carry_state = True`)**: In v3.2, `Control A` (`BP-96`, `1.6501 / 1.5473 BPB`) reset fast-weight state every `96` bytes (`carry_state = False`), whereas `R24` (`1.6215 / 1.5352 BPB`) carried state continuously (`carry_state = True`). What happens when we run **`Control B: Stateful TBPTT-96` (`W = 96, carry_state = True`, `100%` Autograd)** to separate **temporal state carry** from **pure multi-layer depth credit (`1-Hop` vs `8-Hop`)**?
+
+**v3.3 (`Round 25` & `Control B`)** executes both experiments in full across all `89,985,024` training bytes and `4,976,640` held-out Official Test bytes (`seed = 2028`, `B = 48`):
+
+1. **Theorem R25-1 (`Window-Fused Associative Forward RTRL`, `round25/r25_camp4_11gib_engine.py`)**: Re-parenthesizing $U_Z^\top \operatorname{diag}(\lambda_{\text{end}}\odot\beta)\overline{K}$ via the $(64 \times 64)$ effective write kernel $W_{\text{eff}} = T_{\text{inv}}^\top (\lambda_{\text{end}}\odot\beta\odot\overline{K})$ (`16×` smaller than $(64 \times 1024)$ at $d = 1024, d_k = 64$) and folding all `4` tile propagators $A_c = \lambda_C I_{64} - (\lambda_{\text{pow1}}\odot K_c)^\top W_{\text{eff}, c}$ collapses 12 large complex `cgemm` calls into **1 single real Tensor-Core `bmm`** (`FP64` equivalence `Z: 1.3415e-15`, `gWv: 7.1054e-15`; `3.61×` faster `Z` advance `17.06ms → 4.73ms`). Combined with `BF16` Tensor-Core 2D projections (`FP32` master weights/eval) and zero-sync GPU norm clipping, **`SongRyeon R25` (`92,984,448` params, `8L, d=1024, H=16, dk=64`)** trains across all `90MB` at a **byte-constant `8,441.31 MiB` (`8.24 GiB` — `25.0%` LESS VRAM than `23.42M` `TBPTT-256`)**, reaching **Official `5MB` Test Frozen `1.5322 BPB` / Strictly Causal Prequential Online `1.4507 BPB`**.
+2. **Complete 6-Arm Causal Matrix & Transparent Confound Resolution (`round25/r24b_stateful_tbptt96_control.py`)**:
+
+| Arm (`89,985,024` Train B → `4,976,640` Official Test B) | Params | `W` / Carry | Depth Credit / Autograd | Peak Train VRAM | 90MB Time | `5MB` Test **Frozen** | `5MB` Test **Frozen LR** | `5MB` Test **Online** | `5MB` Test **Online LR** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `SongRyeon R23` | `23.42M` | `256` / **`True`** | **`0-Hop` (`O(1)`) / `0%`** | `3,868.83 MiB` | `42.1m` | `1.8140` | `2.0739` | `1.7311` | `2.0095` |
+| `Control A: Stateless BP-96` | `23.42M` | `96` / `False` | `8-Hop` (`O(D)`) / `100%` | `4,283.70 MiB` | `57.1m` | `1.6501` | `1.8794` | `1.5473` | `1.7900` |
+| **`Method C: SongRyeon R24`** | `23.42M` | `256` / **`True`** | **`1-Hop` (`O(1)`) / `0%`** | `4,293.92 MiB` | `52.1m` | **`1.6215`** | `1.8900` | **`1.5352`** | `1.8130` |
+| **`Method R25: SongRyeon 93M`** | **`92.98M`** | `256` / **`True`** | **`1-Hop` (`O(1)`) / `0%`** | **`8,441.31 MiB`** | `85.9m` | **`1.5322`** | **`1.8187`** | **`1.4507`** | **`1.7408`** |
+| **`Control B: Stateful TBPTT-96`** | `23.42M` | `96` / **`True`** | `8-Hop` (`O(D)`) / `100%` | **`4,168.64 MiB`** | `55.2m` | **`1.4563`** | **`1.7195`** | **`1.3642`** | **`1.6281`** |
+| `Control D: Stateful TBPTT-256` | `23.42M` | `256` / **`True`** | `8-Hop` (`O(D)`) / `100%` | `11,258.08 MiB` | `29.6m` | `1.4265` | `1.7113` | `1.3600` | `1.6409` |
+
+![Figure 10: Complete 6-Arm 90MB enwik8 Trajectory & Official 5MB Test Split Causal Matrix](assets/fig10_r25_6arm_causal_matrix.png)
+
+![Figure 11: Unconfounded Depth-Credit Closure (carry_state=True) & High-Scale Streaming VRAM](assets/fig11_r25_depth_closure_and_vram.png)
+
+> **Unfiltered Scientific Verdict (`Player ≠ Referee` Discipline):**
+> 1. **State-Carry Confound Confirmed (`Control A` vs `Control B`)**: Enabling `carry_state = True` in `BP-96` (`Control B`) drops Test BPB from `1.6501 / 1.5473` to **`1.4563 / 1.3642`** (`4,168.64 MiB`), nearly matching `TBPTT-256` (`1.4265 / 1.3600`). Thus `R24`'s win over `Control A` (`Stateless BP-96`) was aided by state carry, whereas when `8-Hop` spatial backprop (`19,528` updates) is also granted state carry on short-syntax-dense `enwik8`, `Control B` leads `23.42M R24` by `0.165–0.171 BPB` and `92.98M R25` by `0.076–0.087 BPB`.
+> 2. **Unconfounded Depth-Local Progress (`carry_state = True` Held Constant)**: Across the four `carry_state = True` arms (`0` state-carry confound), upgrading `0-Hop` (`R23`: `1.8140 / 1.7311`) to **`1-Hop` Radius-1 Stencil (`R24`: `1.6215 / 1.5352`)** closes **`53.8%` (Frozen) / `53.4%` (Online)** of the entire `8-Hop` global depth-backprop gap with **`+0` extra parameters and `<= 2` cached layers**, and scaling width `2×` inside `< 8.5 GiB` (**`R25`: `1.5322 / 1.4507`**) closes **`78.8%` (Frozen) / `76.4%` (Online)**.
+> 3. **Task-Structure Dichotomy (`L = 836` Long-Horizon Credit vs `enwik8` Local Syntax)**: Where credit genuinely spans beyond the truncation horizon (`Locked L = 836` unhinted recall, `v3.1`), `Stateful TBPTT-64` (`carry_state = True`) collapses to **`65.83%`** while SongRyeon's `O(1)` Forward RTRL achieves **`95.52%` (`+29.69%p`)**; where dependencies concentrate inside `< 96` bytes (`enwik8`), `8-Hop` `Stateful TBPTT-96` excels on GPUs, while Dual-`O(1)` SongRyeon recovers `76–79%` of `8-Hop` accuracy without global depth tapes or temporal replay—targeting continuous streaming & on-chip/mixed-signal hardware where activation checkpointing/rewinding is physically impossible.
+
+### Verify All v3.3 `93.0M` Dual-`O(1)` Proofs & 6-Arm `Control B` Causal Decomposition Audits in 5 Seconds (No GPU Needed!)
+
+```bash
+python round25/verify_v3_3_cpu_30s.py
+```
+
+---
+
+## What's New in v3.2 (2026-12-28) — `O(1)` 1-Hop Nearest-Neighbor Cortical Stencils (`radius = 1`, `>=2-hop = 0.0`) Overtake `100%`-Autograd Stateless Iso-VRAM `BP-96` on 90MB `enwik8` (`1.6215` Frozen / `1.5352 BPB` Online, `+0` Extra Parameters)
 
 In **v3.1 (`Round 23`)**, our `0%`-Autograd `23.42M` 8-layer model completed the `90,000,000`-byte Hutter Prize `enwik8` marathon (`1.8140` Frozen / `1.7311` Online BPB), yet honestly exposed a **`0.1639–0.1838 BPB` 8-layer inter-layer representation-sculpting gap** against `100%`-Autograd `Iso-VRAM Windowed Backprop (W=96)` (`1.6501` Frozen / `1.5473` Online BPB).
 

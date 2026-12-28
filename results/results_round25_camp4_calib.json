@@ -1,0 +1,104 @@
+{
+  "tbptt256_23_4m_vram_ceiling_mib": 11258.08,
+  "candidates": {
+    "R24_FP32_23.4M": {
+      "num_parameters": 23423616,
+      "peak_vram_mib": 4291.86,
+      "est_90mb_min": 51.9
+    },
+    "R25_FusedBF16_23.4M": {
+      "num_parameters": 23423616,
+      "peak_vram_mib": 3581.23,
+      "est_90mb_min": 43.3
+    },
+    "S4_69.9M_dk64": {
+      "spec": {
+        "name": "S4_69.9M_dk64",
+        "n_layers": 10,
+        "d_model": 768,
+        "n_heads": 12,
+        "d_ffn": 2304
+      },
+      "num_parameters": 65416824,
+      "dk_head": 64,
+      "peak_vram_mib_B48_W256": 6196.87,
+      "under_11258_mib_budget": true,
+      "est_90mb_train_min": 72.4
+    },
+    "S5_83.8M_dk64": {
+      "spec": {
+        "name": "S5_83.8M_dk64",
+        "n_layers": 12,
+        "d_model": 768,
+        "n_heads": 12,
+        "d_ffn": 2304
+      },
+      "num_parameters": 78421392,
+      "dk_head": 64,
+      "peak_vram_mib_B48_W256": 6787.42,
+      "under_11258_mib_budget": true,
+      "est_90mb_train_min": 87.8
+    },
+    "S6_92.8M_dk64": {
+      "spec": {
+        "name": "S6_92.8M_dk64",
+        "n_layers": 10,
+        "d_model": 896,
+        "n_heads": 14,
+        "d_ffn": 2688
+      },
+      "num_parameters": 88953228,
+      "dk_head": 64,
+      "peak_vram_mib_B48_W256": 7759.24,
+      "under_11258_mib_budget": true,
+      "est_90mb_train_min": 87.6
+    },
+    "S7_102.0M_dk64": {
+      "spec": {
+        "name": "S7_102.0M_dk64",
+        "n_layers": 11,
+        "d_model": 896,
+        "n_heads": 14,
+        "d_ffn": 2688
+      },
+      "num_parameters": 97802586,
+      "dk_head": 64,
+      "peak_vram_mib_B48_W256": 8158.2,
+      "under_11258_mib_budget": true,
+      "est_90mb_train_min": 97.1
+    },
+    "S8_111.3M_dk64": {
+      "spec": {
+        "name": "S8_111.3M_dk64",
+        "n_layers": 12,
+        "d_model": 896,
+        "n_heads": 14,
+        "d_ffn": 2688
+      },
+      "num_parameters": 106651944,
+      "dk_head": 64,
+      "peak_vram_mib_B48_W256": 8551.65,
+      "under_11258_mib_budget": true,
+      "est_90mb_train_min": 106.3
+    }
+  },
+  "selected_11gib_isovram_spec": "S8_111.3M_dk64",
+  "autograd_tbptt256_at_selected_spec_B48_W256": {
+    "completed_step": true,
+    "peak_vram_mib": 25444.37
+  },
+  "audit": {
+    "multitile_256_wy_max_err_dK_dV_dQ_dB": [
+      6.2e-06,
+      1.2e-06,
+      2.4e-06,
+      4.8e-06
+    ],
+    "one_hop_L1_to_L0_coupling": 0.018172,
+    "two_plus_hop_L2_to_LD_into_L0_max_leak": 0.0,
+    "theorem_r25_1_window_fused_rtrl_Z_err_fp64": 1.3414875847488985e-15,
+    "theorem_r25_1_window_fused_rtrl_gWv_err_fp64": 7.105427357601002e-15,
+    "r25_10layer_dk64_L1_to_L0_coupling": 0.017632,
+    "r25_10layer_dk64_L2_to_L9_max_leak": 0.0
+  }
+}

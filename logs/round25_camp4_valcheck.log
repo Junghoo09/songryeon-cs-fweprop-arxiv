@@ -1,0 +1,10 @@
+[CAMP 3 STARTUP SELF-AUDIT PASSED] 4-Tile WY max_err=6.20e-06 | L1->L0=1.817e-02 | L2..D->L0 leak=0.0e+00
+[CAMP 4 R25 10-LAYER dk=64 AUDIT PASSED] L1->L0=1.763e-02 | L2..L9->L0 leak=0.0e+00
+C:\Users\peter\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\triton\windows_utils.py:465: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+[B48-ISOVRAM-CHECK | S9_92.7M_8L_d1024 ] params=92,984,448 | R25_VRAM=8439.65 MiB (<=11258: True) | 90MB_est=85.1 min | Autograd_TBPTT256={'peak_vram_mib': 19577.9, 'exceeds_16gb_physical_vram': True}
+[B48-ISOVRAM-CHECK | S8_111.3M_dk64    ] params=106,651,944 | R25_VRAM=8551.65 MiB (<=11258: True) | 90MB_est=105.9 min | Autograd_TBPTT256={'peak_vram_mib': 25444.37, 'exceeds_16gb_physical_vram': True}
+[SEALED-TEST VERIFIED] Camp 4 ValCheck loaded bytes 0..95,000,000 only; Test split untouched.
+[R25-VALCHECK | r25_fused_bf16_23.4m_8L_d512] params=23,423,616 | Val_5MB=2.4171 (LR=2.6603) | VRAM=1480.67 MiB | 229.9s
+[R25-VALCHECK | r25_fused_bf16_92.7m_8L_d1024] params=92,984,448 | Val_5MB=2.4010 (LR=2.6407) | VRAM=3778.77 MiB | 230.91s
+[R25-VALCHECK | r25_fused_bf16_106.7m_12L_d896] params=106,651,944 | Val_5MB=2.4121 (LR=2.6561) | VRAM=4002.72 MiB | 350.04s

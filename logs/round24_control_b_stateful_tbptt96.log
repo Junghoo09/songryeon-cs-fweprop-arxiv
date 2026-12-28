@@ -1,0 +1,14 @@
+C:\Users\peter\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\triton\windows_utils.py:465: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+  [isovram_stateful_tbptt_w96 | 1952/19528 (9.0MB)] val_BPB=2.0559 | LR_BPB=2.2583 | VRAM=4168.64MiB | 333.6s
+  [isovram_stateful_tbptt_w96 | 3904/19528 (18.0MB)] val_BPB=1.8917 | LR_BPB=2.0989 | VRAM=4168.64MiB | 664.5s
+  [isovram_stateful_tbptt_w96 | 5856/19528 (27.0MB)] val_BPB=1.7797 | LR_BPB=1.9924 | VRAM=4168.64MiB | 995.3s
+  [isovram_stateful_tbptt_w96 | 7808/19528 (36.0MB)] val_BPB=1.7057 | LR_BPB=1.9200 | VRAM=4168.64MiB | 1325.1s
+  [isovram_stateful_tbptt_w96 | 9760/19528 (45.0MB)] val_BPB=1.6568 | LR_BPB=1.8705 | VRAM=4168.64MiB | 1656.0s
+  [isovram_stateful_tbptt_w96 | 11712/19528 (54.0MB)] val_BPB=1.6001 | LR_BPB=1.8160 | VRAM=4168.64MiB | 1986.5s
+  [isovram_stateful_tbptt_w96 | 13664/19528 (63.0MB)] val_BPB=1.5591 | LR_BPB=1.7731 | VRAM=4168.64MiB | 2316.9s
+  [isovram_stateful_tbptt_w96 | 15616/19528 (72.0MB)] val_BPB=1.5248 | LR_BPB=1.7376 | VRAM=4168.64MiB | 2646.9s
+  [isovram_stateful_tbptt_w96 | 17568/19528 (81.0MB)] val_BPB=1.4915 | LR_BPB=1.6993 | VRAM=4168.64MiB | 2978.3s
+  [isovram_stateful_tbptt_w96 | 19520/19528 (89.9MB)] val_BPB=1.4815 | LR_BPB=1.6851 | VRAM=4168.64MiB | 3310.1s
+  [isovram_stateful_tbptt_w96 | 19528/19528 (90.0MB)] val_BPB=1.4820 | LR_BPB=1.6859 | VRAM=4168.64MiB | 3314.2s
+=== [CONTROL-B DONE | isovram_stateful_tbptt_w96] Frozen_Test_BPB=1.4563 (LR=1.7195) | Prequential_Online_BPB=1.3642 (LR=1.6281) | VRAM=4168.64MiB | 3314.15s ===
