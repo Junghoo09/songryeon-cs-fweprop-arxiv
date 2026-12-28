@@ -1,0 +1,36 @@
+[NVML READY] GPU=NVIDIA GeForce RTX 5080 | Idle=33.35 W | Backend=nvml_40hz
+<local_host>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\triton\windows_utils.py:465: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+[T1 23.42M_8L_d512 | Infer_BF16_FastWeight             ] VRAM=  84.12 MiB (1.00x BF16-inf) | 0.728 ms/tok (1.00x) | 49.9W -> 36.340 mJ/tok (1.00x)
+[T1 23.42M_8L_d512 | Infer_FP32_FastWeight             ] VRAM= 128.30 MiB (1.53x BF16-inf) | 0.739 ms/tok (1.01x) | 48.2W -> 35.601 mJ/tok (0.98x)
+[T1 23.42M_8L_d512 | SongRyeon_R26_UltraSlim_BF16SR    ] VRAM= 190.89 MiB (2.27x BF16-inf) | 4.811 ms/tok (6.60x) | 50.8W -> 244.541 mJ/tok (6.73x)
+[T1 23.42M_8L_d512 | SongRyeon_R26_Slim_FP32Master     ] VRAM= 235.56 MiB (2.80x BF16-inf) | 4.286 ms/tok (5.88x) | 51.1W -> 219.057 mJ/tok (6.03x)
+[T1 23.42M_8L_d512 | SongRyeon_R25_AdamW_B1            ] VRAM= 425.80 MiB (5.06x BF16-inf) | 3.616 ms/tok (4.96x) | 51.3W -> 185.370 mJ/tok (5.10x)
+[T1 23.42M_8L_d512 | Stateful_TBPTT64_MixedPrecision_B1] VRAM= 511.49 MiB (6.08x BF16-inf) | 2.122 ms/tok (2.91x) | 52.7W -> 111.889 mJ/tok (3.08x)
+[T1 92.98M_8L_d1024 | Infer_BF16_FastWeight             ] VRAM= 256.46 MiB (1.00x BF16-inf) | 0.713 ms/tok (1.00x) | 47.7W -> 34.000 mJ/tok (1.00x)
+[T1 92.98M_8L_d1024 | Infer_FP32_FastWeight             ] VRAM= 434.08 MiB (1.69x BF16-inf) | 0.729 ms/tok (1.02x) | 51.5W -> 37.510 mJ/tok (1.10x)
+[T1 92.98M_8L_d1024 | SongRyeon_R26_UltraSlim_BF16SR    ] VRAM= 663.83 MiB (2.59x BF16-inf) | 4.770 ms/tok (6.69x) | 58.3W -> 277.906 mJ/tok (8.17x)
+[T1 92.98M_8L_d1024 | SongRyeon_R26_Slim_FP32Master     ] VRAM= 836.98 MiB (3.26x BF16-inf) | 4.102 ms/tok (5.75x) | 58.2W -> 238.944 mJ/tok (7.03x)
+[T1 92.98M_8L_d1024 | SongRyeon_R25_AdamW_B1            ] VRAM=1605.95 MiB (6.26x BF16-inf) | 3.569 ms/tok (5.00x) | 58.0W -> 206.814 mJ/tok (6.08x)
+[T1 92.98M_8L_d1024 | Stateful_TBPTT64_MixedPrecision_B1] VRAM=1839.45 MiB (7.17x BF16-inf) | 2.148 ms/tok (3.01x) | 64.8W -> 139.283 mJ/tok (4.10x)
+[T2 SANITY | Frozen_FastWeight_InferOnly     ] BPB {'first_100steps_mean_bpb': 8.6463, 'last_100steps_mean_bpb': 8.7816, 'bpb_improvement': -0.1353}
+[T2 SANITY | SongRyeon_R26_UltraSlim_BF16SR  ] BPB {'first_100steps_mean_bpb': 4.2551, 'last_100steps_mean_bpb': 3.4052, 'bpb_improvement': 0.8499}
+[T2 SANITY | SongRyeon_R26_Slim_FP32Master   ] BPB {'first_100steps_mean_bpb': 4.2557, 'last_100steps_mean_bpb': 3.3922, 'bpb_improvement': 0.8635}
+[T2 SANITY | SongRyeon_R25_AdamW             ] BPB {'first_100steps_mean_bpb': 4.1392, 'last_100steps_mean_bpb': 3.4063, 'bpb_improvement': 0.7329}
+[T3 93M B=1 HORIZON L=   64] {'SongRyeon_R26_UltraSlim_NoReplay': {'peak_vram_mib': 663.9, 'ms_per_tok': 4.722, 'oom': False}, 'Checkpointing_BPTT_BF16_WithReplay': {'peak_vram_mib': 1839.51, 'oom': False, 'ms_per_tok': 3.171, 'gross_mj_per_tok': 167.2353}, 'MixedPrecision_Full_BPTT_WithReplay': {'peak_vram_mib': 1839.51, 'exceeds_16gb_physical_vram': False, 'oom': False}}
+[T3 93M B=1 HORIZON L=  256] {'SongRyeon_R26_UltraSlim_NoReplay': {'peak_vram_mib': 663.9, 'ms_per_tok': 4.7136, 'oom': False}, 'Checkpointing_BPTT_BF16_WithReplay': {'peak_vram_mib': 1839.51, 'oom': False, 'ms_per_tok': 3.9326, 'gross_mj_per_tok': 202.078}, 'MixedPrecision_Full_BPTT_WithReplay': {'peak_vram_mib': 1839.51, 'exceeds_16gb_physical_vram': False, 'oom': False}}
+[T3 93M B=1 HORIZON L= 1024] {'SongRyeon_R26_UltraSlim_NoReplay': {'peak_vram_mib': 663.9, 'ms_per_tok': 4.8155, 'oom': False}, 'Checkpointing_BPTT_BF16_WithReplay': {'peak_vram_mib': 1839.53, 'oom': False, 'ms_per_tok': 3.6632, 'gross_mj_per_tok': 190.8647}, 'MixedPrecision_Full_BPTT_WithReplay': {'peak_vram_mib': 4655.64, 'exceeds_16gb_physical_vram': False, 'oom': False}}
+[T3 93M B=1 HORIZON L= 4096] {'SongRyeon_R26_UltraSlim_NoReplay': {'peak_vram_mib': 663.9, 'ms_per_tok': 4.7574, 'oom': False}, 'Checkpointing_BPTT_BF16_WithReplay': {'peak_vram_mib': 1935.38, 'oom': False, 'ms_per_tok': 3.7673, 'gross_mj_per_tok': 190.6288}, 'MixedPrecision_Full_BPTT_WithReplay': {'peak_vram_mib': 16997.74, 'exceeds_16gb_physical_vram': True, 'oom': True}}
+[W1228 16:58:12.000000000 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 20971520 bytes (free: 0, total: 17066360832).
+[W1228 16:58:12.000000000 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 20971520 bytes (free: 0, total: 17066360832).
+[T3 93M B=1 HORIZON L=16384] {'SongRyeon_R26_UltraSlim_NoReplay': {'peak_vram_mib': 663.9, 'ms_per_tok': 4.8503, 'oom': False}, 'Checkpointing_BPTT_BF16_WithReplay': {'peak_vram_mib': 3141.75, 'oom': False, 'ms_per_tok': 3.814, 'gross_mj_per_tok': 191.6731}, 'MixedPrecision_Full_BPTT_WithReplay': {'oom': True, 'error': 'CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 15.89 GiB of which 0 bytes is free. Of the allocated memory 61.90 GiB is allocate'}}
+[T3 93M B=1 HORIZON L=65536] {'SongRyeon_R26_UltraSlim_NoReplay': {'peak_vram_mib': 1021.71, 'ms_per_tok': 5.2128, 'oom': False}, 'Checkpointing_BPTT_BF16_WithReplay': {'peak_vram_mib': 8325.07, 'oom': False, 'ms_per_tok': 3.8465, 'gross_mj_per_tok': 196.8075}, 'MixedPrecision_Full_BPTT_WithReplay': {'oom': True, 'error': 'Exceeds 16 GiB physical VRAM (>20 GiB at L>=16384)'}}
+[T4 SCALE LADDER | 23.4M_8L_d512     ] {'num_parameters': 23423616, 'Infer_BF16_mib': 868.8, 'SongRyeon_R26_UltraSlim_Online_mib': 868.8, 'SongRyeon_R26_Slim_FP32_Online_mib': 868.8, 'Checkpointing_BPTT_L8192_mib': 927.04, 'MixedPrecision_Full_BPTT_L8192_mib': 12692.87}
+[T4 SCALE LADDER | 93.0M_8L_d1024    ] {'num_parameters': 92984448, 'Infer_BF16_mib': 2195.57, 'SongRyeon_R26_UltraSlim_Online_mib': 2195.57, 'SongRyeon_R26_Slim_FP32_Online_mib': 2195.57, 'Checkpointing_BPTT_L8192_mib': 2197.45, 'MixedPrecision_Full_BPTT_L8192_mib': None}
+[T4 SCALE LADDER | 209.0M_12L_d1280  ] {'num_parameters': 217332720, 'Infer_BF16_mib': 4567.33, 'SongRyeon_R26_UltraSlim_Online_mib': 4567.33, 'SongRyeon_R26_Slim_FP32_Online_mib': 4567.33, 'Checkpointing_BPTT_L8192_mib': 4571.49}
+[T4 SCALE LADDER | 371.5M_16L_d1536  ] {'num_parameters': 416774016, 'Infer_BF16_mib': 8535.38, 'SongRyeon_R26_UltraSlim_Online_mib': 8535.38, 'SongRyeon_R26_Slim_FP32_Online_mib': 8535.38, 'Checkpointing_BPTT_L8192_mib': 8560.04}
+[T4 SCALE LADDER | 580.1M_18L_d1792  ] {'num_parameters': 637862904, 'Infer_BF16_mib': 12588.32, 'SongRyeon_R26_UltraSlim_Online_mib': 12588.32, 'SongRyeon_R26_Slim_FP32_Online_mib': 12588.32, 'Checkpointing_BPTT_L8192_mib': 12597.94}
+[T4 SCALE LADDER | 856.0M_20L_d2048  ] {'num_parameters': 925375104, 'Infer_BF16_mib': 18072.19, 'SongRyeon_R26_UltraSlim_Online_mib': 18072.19, 'SongRyeon_R26_Slim_FP32_Online_mib': 18072.19, 'Checkpointing_BPTT_L8192_mib': None}
+[T4 SCALE LADDER | 1198M_22L_d2304   ] {}
+[T4 SCALE LADDER | 1604M_24L_d2560   ] {}
+=== [R26-A B=1 ORGANISM COST GAP AUDIT COMPLETE] Saved to results/r26a_b1_organism_cost_gap.json ===

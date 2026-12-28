@@ -1,12 +1,13 @@
-# Global-Tape-Free Dual-`O(1)` Radius-1 Cortical Stencils & Window-Fused Forward RTRL: `93.0M` `90MB enwik8` Continual Compression (`1.4507 BPB`) & Unconfounded Causal Decomposition (v3.3)
+# Continuity Intelligence Existence Boundaries: Window-Fused Key/Gate Forward RTRL (`Theorems R26-1 & R26-2`), `B = 1` `2.70B` Online Memory Scaling, Delayed Credit vs `Online LRU`, and Functional Will (v3.4)
 
-*(Includes v3.3 `93.0M` Dual-`O(1)` Scale-Up [`1.4507 BPB` Online @ `8.24 GiB`] & `Control B: Stateful TBPTT-96` Causal Separation, v3.2 `1-Hop` Cortical Stencil, v3.1 Locked `L=836` TBPTT Reversal [`95.52%`], v3.0 `106.8M` Scaling Law, v2 & v1 Archive)*
+*(Includes v3.4 Existence-Boundary Audit [`663.8 MiB` @ `93.0M B=1`, `2.70B` Online in `16 GiB`, `Theorems R26-1 & R26-2`, `Online LRU` & `Checkpointing BPTT` Showdown], v3.3 `93.0M` `90MB enwik8` [`1.4507 BPB`] & `Control B`, v3.2 `1-Hop` Cortical Stencil, v3.1 `L=836` [`95.52%`], v3.0 `106.8M` Scaling Law, v2 & v1 Archive)*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549123.svg)](https://doi.org/10.5281/zenodo.25549123)
 [![v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
 [![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
 
 **Author:** Junghoo Huh (Independent Researcher)  
+**v3.4 Monograph (Dec 28, 2026):** [`paper/technical_report_r26_ko.pdf`](paper/technical_report_r26_ko.pdf) (Korean R26 Existence-Boundary Monograph: `Theorems R26-1 & R26-2`, `B = 1` `663.8 MiB` / `2.70B` Online Scale Ladder, Delayed Credit vs `Online LRU`, & `5B` Functional Will)  
 **v3.3 Monograph (Dec 28, 2026):** [`paper/technical_report_r25_ko.pdf`](paper/technical_report_r25_ko.pdf) (Korean R25 & Control-B Monograph: `93.0M` Dual-`O(1)` `1.4507 BPB` & `Stateful TBPTT-96` Causal Decomposition)  
 **v3.2 Monograph (Dec 28, 2026):** [`paper/technical_report_r24_ko.pdf`](paper/technical_report_r24_ko.pdf) (Korean R24 Monograph: `O(1)` 1-Hop Cortical Stencil & 90MB `enwik8` Stateless `BP-96` Overtake)  
 **v3.1 Monograph (Dec 28, 2026):** [`paper/technical_report_r23_ko.pdf`](paper/technical_report_r23_ko.pdf) (Korean R23 Monograph: `O(1)` Forward RTRL TBPTT Reversal & 90MB `enwik8` Marathon)  
@@ -16,6 +17,71 @@
 **Permanent DOI (Zenodo / CERN):** Concept DOI [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123) (v1 DOI: [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124))
 
 ![Continuity Intelligence Architecture & Mixed-Signal Physical Boundary](assets/hero_continuity_intelligence.png)
+
+---
+
+## What's New in v3.4 (2026-12-28) — Existence-Boundary Reset: `Theorems R26-1 & R26-2` (`Wk` + Per-Feature Gate RTRL), `B = 1` Single-Organism Scale Ladder (`663.8 MiB` @ `93.0M`, `2.70B` Online in `16 GiB`), Unsegmented Delayed Credit vs `Online LRU` / `Checkpointing BPTT`, and `Mimicry vs Functional Will`
+
+Following **v3.3 (`Control B: Stateful TBPTT-96`)**, we halted raw `B = 48` GPU language-modeling leaderboard chasing and returned to the repository's original foundational question:
+
+> **Under bounded physical memory and zero raw-history replay, where does Dual-`O(1)` SongRyeon possess a structural reason to exist over modern Backpropagation (`Stateful TBPTT`, `Activation Checkpointing BPTT`, `Mixed-Precision BP`, `Reversible RNN` [MacKay et al., NeurIPS 2018]), exact linear-SSM RTRL (`Online LRU` [Zucchet et al., NeurIPS 2023]), and in-situ photonic/analog training (`Pai et al., Science 2023`; `Xue et al., Nature 2024`)—and where does it structurally lose?**
+
+**v3.4 (`Round 26 / Camp 5`)** establishes both the exact wins and the honest physical boundaries:
+
+1. **`FP64` Mathematical Foundations (`round26/verify_r26_key_rtrl_and_lru_fp64.py`)**:
+   - **Theorem R26-1 (`Window-Fused Complex WY Key & Phase-Diode Matrix Forward RTRL`)**: Propagates cross-window sensitivities for non-commutative 2D Householder/Delta key (`Wk`) and phase-diode (`Wphs`) matrices by reusing cached $(I_C + L_{\text{strict}})^{-1}$ with **`0` extra triangular solves** (`FP64` max error `gWk: 1.11e-15`, `gWphs: 9.99e-16`; `m = 4` Hadamard left-sketch `256`-draw mean cosine `0.998487`).
+   - **Theorem R26-2 (`Exact Per-Feature Multiplicative Gate Forward RTRL`)**: Uncovers that v3.1–v3.3's rank-1 decoupled-mean gate approximation (`Eb * Xb`) drops to cosine **`-0.0189`** (nearly orthogonal) against exact cross-window $\partial\mathcal{L}/\partial W_\beta$ when sparse triggers arrive inside continuous distractor streams, and proves a closed-form rank-1 outer-product gate trace $q_{\beta,c} = \lambda^{\text{end}}\odot\overline{K_c} - (L_{\text{strict}}\odot K_c K_c^H)^\top W_{\text{eff}}$ matching `FP64` Autograd BPTT to **`4.996e-16`** (`gWbeta`) and **`8.327e-17`** (`gbbeta`).
+   - **Chunk-Parallel `Online LRU` (`Zucchet et al., NeurIPS 2023`)**: Implemented with `0%` Autograd and verified against `FP64` Autograd BPTT across all 8 parameter tensors to **`4.83e-13`**.
+
+2. **Question `3B` — `B = 1` Single Living Organism Cost, `40Hz` NVML Energy & Scale Ladder (`round26/r26a_b1_organism_cost_gap.py`, `round26/r26a_fix_t3_t4.py`)**:
+   Combining sign-magnitude IEEE-754 Stochastic-Rounding `BF16` master weights, 1-state `BF16 Lion`, layer-immediate parameter updates (`0.0 MiB` persistent gradient dictionary), and `Zv + Eb + Mk` forward traces (`49.78 MiB`) on `RTX 5080` (`idle = 33.35 W`, `92,984,448` params, `B = 1, W = 64`):
+
+| `92.98M` (`8L, d=1024, B=1, W=64`) Regime | Peak VRAM | vs `BF16` / `FP32` Infer | Persistent Grad / Opt | Latency (`tok/s`) | NVML Gross (`Dynamic`) Energy | `L = 65,536` VRAM | Max Online Scale (`4 GiB` / `16 GiB`, `L=8,192`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `Infer_BF16_FastWeight` *(no learning)* | **`256.46 MiB`** | `1.00×` / `0.59×` | `0` / `0 MiB` | `0.713 ms/t` (`1,402/s`) | **`34.00`** (`10.22`) `mJ/t` | `256.5 MiB` | `1.734B` / `3.964B` *(infer)* |
+| `Infer_FP32_FastWeight` *(no learning)* | `434.08 MiB` | `1.69×` / `1.00×` | `0` / `0 MiB` | `0.729 ms/t` (`1,372/s`) | `37.51` (`13.20`) `mJ/t` | `434.1 MiB` | — |
+| **`SongRyeon R26 UltraSlim (BF16-SR+Lion)`** | **`663.83 MiB`** | **`2.59×` / `1.53×`** | **`0.0`** / **`177.4 MiB`** | `4.770 ms/t` (`209.7/s`) | `277.91` (`118.84`) `mJ/t` | **`663.9 MiB` (`0` replay)** | **`637.9M`** / **`2.705B`** |
+| **`SongRyeon R26 Slim (FP32+BF16-Lion)`** | **`836.98 MiB`** | **`3.26×` / `1.93×`** | **`0.0`** / **`177.4 MiB`** | `4.102 ms/t` (`243.8/s`) | `238.94` (`102.15`) `mJ/t` | `837.1 MiB` (`0` replay) | **`416.8M`** / **`1.734B`** |
+| `SongRyeon R25 Online (FP32+AdamW)` | `1,605.95 MiB` | `6.26×` / `3.70×` | `354.7` / `709.4 MiB` | `3.569 ms/t` (`280.2/s`) | `206.81` (`87.79`) `mJ/t` | `1,606.0 MiB` | `217.3M` / `925.4M` |
+| `Stateful TBPTT-64 (Mixed-Prec, blind >64)` | `1,839.45 MiB` | `7.17×` / `4.24×` | `354.7` / `709.4 MiB` | **`2.148 ms/t` (`465.6/s`)** | **`139.28`** (`67.66`) `mJ/t` | `1,839.5 MiB` *(blind >64)* | — |
+| `Chunk-64 Checkpointing BPTT (With Replay)` | `1,839.51 MiB` | `7.17×` / `4.24×` | `354.7` / `709.4 MiB` | `3.847 ms/t` (`260.0/s`) | `196.81` `mJ/t` | **`8,325.07 MiB` (`O(L)`)** | **`93.0M`** / **`637.9M`** |
+| `Mixed-Precision Full BPTT (With Replay)` | `1,839.51 MiB` | `7.17×` / `4.24×` | `354.7` / `709.4 MiB` | — | — | **`OOM` at `L >= 4,096`** | **`0` (`OOM`)** / **`23.4M`** |
+
+![Figure 12: B=1 Single Living Organism Cost Gap, L=64..65,536 Horizon Scaling & 4 GiB / 16 GiB Max Trainable Scale Ladder](assets/fig12_r26_b1_cost_and_scale_ladder.png)
+
+3. **Questions `3A & 4` — Unsegmented Continuous Delayed Credit Showdown (`Delta = 64..16,384`, `W = 64`, `0` State Resets, `0` Event-ID Pointers, 8-Way Chance `12.5%`, `round26/r26b_delayed_credit_arena.py`)**:
+
+| Algorithm (`W = 64` Continuous Stream, 5 Seeds) | Replay? | **Regime I** `Δ=64`<br>*(98% Noise Gate)* | **Regime I** `Δ=256`<br>*(`4×` Window)* | **Regime I** `Δ=1,024`<br>*(`340w` / `800w` Chrono)* | **Regime I** `Δ=4K / 16K` | **Regime II** `Δ=64`<br>*(6-Entity Overwrite)* | **Regime II** `Δ=256`<br>*(Overwrite + `4×` Win)* |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `Frozen Fast-Weight (TTT)` | No | `18.58 ± 4.20%` | `13.71 ± 1.31%` | `13.58%` / — | `9.2% / 15.3%` | `15.52 ± 1.29%` | `11.90 ± 1.55%` |
+| `Stateful TBPTT-64` | No | `20.56 ± 7.50%` | `13.50 ± 1.22%` | `12.04%` / `13.03%` | `9.7% / 11.8%` | `99.98 ± 0.04%` | `12.78 ± 1.64%` |
+| `Reversible RNN (MacKay 2018)` | States | `12.75 ± 0.42%` | `12.77 ± 2.04%` | `10.29%` / — | `11.5% / 11.8%` | `12.36 ± 0.18%` | `13.82 ± 1.41%` |
+| **`Online LRU (Zucchet 2023)`** | **No** | `20.64 ± 1.31%` | `12.96 ± 0.63%` | `11.15%` / `12.33%` | `8.6% / 10.6%` | **`39.93 ± 1.42%`** *(1D cap)* | `12.98 ± 1.47%` |
+| `SongRyeon R25 (old Xb gate)` | No | `34.56 ± 6.75%` | `13.97 ± 1.16%` | `12.17%` / `14.96%` | `9.7% / 11.2%` | `100.00 ± 0.00%` | `13.55 ± 2.59%` |
+| **`SongRyeon R26-Mk (Mk + R26-2)`** | **No** | **`100.00 ± 0.00%`** | **`83.06 ± 25.97%`** | `12.17%` / — | `11.2% / 11.8%` | **`99.97 ± 0.07%`** | **`56.65 ± 29.22%`** |
+| **`SongRyeon R26-Exact (R26-1+2)`** | **No** | **`100.00 ± 0.00%`** | **`99.93 ± 0.15%`** | `12.43%` / **`44.68%`** *(max `64.2%`)* | `10.2% / 12.4%` | **`99.98 ± 0.04%`** | **`82.25 ± 23.28%`** |
+| `Checkpointing BPTT Oracle` | **Yes** | **`100.00 ± 0.00%`** | `80.80 ± 34.23%` | `12.42%` / `12.33%`* | `11.7% / 9.8%`* | **`100.00 ± 0.00%`** | **`85.18 ± 8.61%`** |
+
+4. **Experiment `5B` (`Mimicry Cosine` vs `Delayed Functional Will`) & Question `3C` (`Dual-Track Hardware DRAM Ledger`, `round26/r26c_orchestra_will_and_hardware_ledger.py`)**:
+   - **Resolving the `16`-Turn Mimicry Paradox (`5` Seeds)**: Training on immediate reaction imitation reproduces `Mimicry_Reset16` cosine **`0.92430`** > `Mimicry_Carry16` **`0.92115`**, because stationary persona habits need zero long-term state—yet both suffer **`0.00%` myopic-trap override** (`45.48%` project success ceiling). During the initial `1,152`-turn cold-start exploration phase, `SongRyeon R26 Functional Will` scores lower (`29.24%` vs `40.09%`), but by `6,400` continual online turns (`update every 16 turns`, project horizon `24..48` turns, `0` transcript replay) it reaches **`95.09 ± 6.07%` project success (`92.09%` myopic-trap override)** while `Outcome_TBPTT16_Carry` stalls at **`40.22 ± 2.53%`** (`5.73%` override).
+   - **Quantitative Off-Chip DRAM Physics (`92.98M, B = 1, L = 4,096`)**: Discarding the false premise that spatial optical backprop is impossible (`Pai et al., Science 2023`; `Xue et al., Nature 2024`), `In-Situ Photonic FFM + Chunk-64 Checkpointing` achieves lower short-horizon energy (`0.0208 mJ/tok`) than mixed-signal `Track 2` (`0.0751 mJ/tok`), **but requires $O(L)$-growing external history DRAM (`384 MB` at `L = 4,096` → `6.1 GB` at `65,536`)**, whereas `Track 1` (`Digital R26 UltraSlim`) and `Track 2` (`Weight-Stationary Mixed-Signal Sylvester 2-Phase PC + Hybrid Capacitor Trace`) require **`0.0 MB` off-chip temporal history DRAM forever**.
+
+![Figure 13: Unsegmented Delayed Credit Showdown (Regimes I & II) and 16-Turn Orchestra Mimicry vs Functional Will](assets/fig13_r26_delayed_credit_and_orchestra.png)
+
+> **7 Adversarial Audit Disclosures (`Player ≠ Referee` Honesty):**
+> 1. **Exact vs Lightweight Key Trace Scope**: `92.98M` `R26 UltraSlim` (`663.83 MiB`) embeds lightweight `M_k` (`49.78 MiB` total `Zv + Eb + Mk`), NOT full unsketched `Theorem R26-1` (`m = dk = 64`), which would add `O(H d_k^2 d)` state (`~4.0 GiB` at `93M`) unless left-sketched (`m = 4..8`) or applied selectively to top layers.
+> 2. **`B = 1` Digital GPU Speed & Energy**: At `B = 1`, `R26` shrinks **VRAM** (`2.77×` below `TBPTT-64` and `12.5×` below `Checkpointing BPTT` at `L = 65,536`), NOT GPU latency or Joules (`1.91–2.22×` slower and `1.72–2.00×` more `mJ/tok` than `TBPTT-64`).
+> 3. **Unsolved `Δ >= 4,096` Passive-Decay Wall**: At `Δ = 4,096` and `16,384`, ALL 8 tested methods drop to chance (`~8.6–15.3%`) because passive eigenvalue decay ($0.999662^{16384} = 0.0039$) attenuates open-loop traces before sparse supervision arrives; `> 4,000`-step credit requires surprise-locked `β → 0` memory protection or hierarchical event clocks.
+> 4. **`Checkpointing BPTT` Stride Throttling at `Δ >= 1,024`**: To keep runtime tractable, `Checkpointing BPTT` updated every `stride = 5` (`Δ = 1,024`) and `stride = 20` (`Δ >= 4,096`) windows (`5×–20×` fewer updates than `O(1)` online methods); its low `Δ >= 1,024` score reflects replay compute cost under an update-time budget, not mathematical inaccuracy of BPTT gradients.
+> 5. **`Online LRU` Fairness Boundary**: `Online LRU` (`Zucchet 2023`) is `100%` exact (`4.83e-13` `FP64`) and linear-time, but its 1D diagonal recurrence lacks input-dependent gate filtering under 98% continuous distractors (Regime I) and lacks 2D key-selective matrix erasure $(I - \beta k k^H)$ under multi-entity overwrite (Regime II `39.93%` ceiling).
+> 6. **Dissipative vs Conservative `Reversible RNN`**: `MacKay 2018` (`γ = 1.0`) is conservative so it never forgets old noise (`~12–15%`), whereas dissipative `γ = 0.98` explodes to `7.01e7` `FP32` reverse-reconstruction error by `L = 1,024` via $0.98^{-L}$ amplification.
+> 7. **Procedural `5B` Orchestra & Cold-Start Cost**: `5B` is a zero-personal-data procedural multi-project MDP (`W = 16`, horizon `24..48`), where `R26 Functional Will` underperforms imitation during initial `1,152`-turn cold-start exploration (`29.24%` vs `40.09%`) before converging to `95.09%` (`6,400` turns).
+
+### Verify All v3.4 `Theorems R26-1 & R26-2`, `Online LRU`, `B = 1` Organism Ledger & Adversarial Existence Boundaries in 10 Seconds (No GPU Needed!)
+
+```bash
+python round26/verify_v3_4_cpu_30s.py
+```
 
 ---
 

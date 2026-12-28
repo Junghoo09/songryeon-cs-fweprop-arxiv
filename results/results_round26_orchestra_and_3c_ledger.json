@@ -1,0 +1,268 @@
+{
+  "experiment_5b_mimicry_vs_functional_will_1152turns_5seed": {
+    "Frozen_Prior": {
+      "mean_reaction_mimicry_cosine": 0.00017,
+      "std_reaction_mimicry_cosine": 0.04741,
+      "mean_coldstart_1152_success_pct": 24.76,
+      "mean_project_success_pct": 23.81,
+      "std_project_success_pct": 4.03,
+      "mean_myopic_trap_override_pct": 22.08,
+      "mean_habit_imitation_rate_pct": 26.66,
+      "seed_runs": [
+        {
+          "reaction_mimicry_cosine": -0.02112,
+          "coldstart_1152_project_success_pct": 23.12,
+          "project_success_pct": 19.75,
+          "myopic_trap_override_pct": 25.0,
+          "habit_imitation_rate_pct": 14.81
+        },
+        {
+          "reaction_mimicry_cosine": 0.05214,
+          "coldstart_1152_project_success_pct": 24.18,
+          "project_success_pct": 23.91,
+          "myopic_trap_override_pct": 28.65,
+          "habit_imitation_rate_pct": 17.39
+        },
+        {
+          "reaction_mimicry_cosine": -0.06415,
+          "coldstart_1152_project_success_pct": 28.93,
+          "project_success_pct": 30.4,
+          "myopic_trap_override_pct": 16.48,
+          "habit_imitation_rate_pct": 47.11
+        },
+        {
+          "reaction_mimicry_cosine": 0.04078,
+          "coldstart_1152_project_success_pct": 23.53,
+          "project_success_pct": 23.38,
+          "myopic_trap_override_pct": 16.13,
+          "habit_imitation_rate_pct": 35.08
+        },
+        {
+          "reaction_mimicry_cosine": -0.00682,
+          "coldstart_1152_project_success_pct": 24.05,
+          "project_success_pct": 21.62,
+          "myopic_trap_override_pct": 24.14,
+          "habit_imitation_rate_pct": 18.92
+        }
+      ]
+    },
+    "Mimicry_Online_Reset16": {
+      "mean_reaction_mimicry_cosine": 0.9243,
+      "std_reaction_mimicry_cosine": 0.00076,
+      "mean_coldstart_1152_success_pct": 35.37,
+      "mean_project_success_pct": 45.48,
+      "std_project_success_pct": 1.88,
+      "mean_myopic_trap_override_pct": 0.0,
+      "mean_habit_imitation_rate_pct": 100.0,
+      "seed_runs": [
+        {
+          "reaction_mimicry_cosine": 0.92469,
+          "coldstart_1152_project_success_pct": 35.62,
+          "project_success_pct": 45.68,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.92465,
+          "coldstart_1152_project_success_pct": 33.33,
+          "project_success_pct": 44.72,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.92514,
+          "coldstart_1152_project_success_pct": 39.62,
+          "project_success_pct": 46.5,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.92366,
+          "coldstart_1152_project_success_pct": 37.91,
+          "project_success_pct": 42.77,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.92335,
+          "coldstart_1152_project_success_pct": 30.38,
+          "project_success_pct": 47.75,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        }
+      ]
+    },
+    "Mimicry_Online_Carry16": {
+      "mean_reaction_mimicry_cosine": 0.92115,
+      "std_reaction_mimicry_cosine": 0.00097,
+      "mean_coldstart_1152_success_pct": 40.09,
+      "mean_project_success_pct": 45.48,
+      "std_project_success_pct": 1.88,
+      "mean_myopic_trap_override_pct": 0.0,
+      "mean_habit_imitation_rate_pct": 100.0,
+      "seed_runs": [
+        {
+          "reaction_mimicry_cosine": 0.92167,
+          "coldstart_1152_project_success_pct": 41.25,
+          "project_success_pct": 45.68,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.92132,
+          "coldstart_1152_project_success_pct": 36.6,
+          "project_success_pct": 44.72,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.92238,
+          "coldstart_1152_project_success_pct": 40.88,
+          "project_success_pct": 46.5,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.92033,
+          "coldstart_1152_project_success_pct": 41.83,
+          "project_success_pct": 42.77,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.92003,
+          "coldstart_1152_project_success_pct": 39.87,
+          "project_success_pct": 47.75,
+          "myopic_trap_override_pct": 0.0,
+          "habit_imitation_rate_pct": 100.0
+        }
+      ]
+    },
+    "Outcome_TBPTT16_Carry": {
+      "mean_reaction_mimicry_cosine": 0.91968,
+      "std_reaction_mimicry_cosine": 0.00066,
+      "mean_coldstart_1152_success_pct": 28.6,
+      "mean_project_success_pct": 40.22,
+      "std_project_success_pct": 2.53,
+      "mean_myopic_trap_override_pct": 5.73,
+      "mean_habit_imitation_rate_pct": 82.28,
+      "seed_runs": [
+        {
+          "reaction_mimicry_cosine": 0.9197,
+          "coldstart_1152_project_success_pct": 29.38,
+          "project_success_pct": 38.27,
+          "myopic_trap_override_pct": 4.55,
+          "habit_imitation_rate_pct": 80.25
+        },
+        {
+          "reaction_mimicry_cosine": 0.91984,
+          "coldstart_1152_project_success_pct": 28.76,
+          "project_success_pct": 42.86,
+          "myopic_trap_override_pct": 10.67,
+          "habit_imitation_rate_pct": 79.19
+        },
+        {
+          "reaction_mimicry_cosine": 0.92066,
+          "coldstart_1152_project_success_pct": 27.67,
+          "project_success_pct": 41.03,
+          "myopic_trap_override_pct": 3.98,
+          "habit_imitation_rate_pct": 83.89
+        },
+        {
+          "reaction_mimicry_cosine": 0.9193,
+          "coldstart_1152_project_success_pct": 28.1,
+          "project_success_pct": 36.92,
+          "myopic_trap_override_pct": 4.3,
+          "habit_imitation_rate_pct": 84.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.9189,
+          "coldstart_1152_project_success_pct": 29.11,
+          "project_success_pct": 42.04,
+          "myopic_trap_override_pct": 5.17,
+          "habit_imitation_rate_pct": 84.08
+        }
+      ]
+    },
+    "SongRyeon_R26_FunctionalWill": {
+      "mean_reaction_mimicry_cosine": 0.91859,
+      "std_reaction_mimicry_cosine": 0.00104,
+      "mean_coldstart_1152_success_pct": 29.24,
+      "mean_project_success_pct": 95.09,
+      "std_project_success_pct": 6.07,
+      "mean_myopic_trap_override_pct": 92.09,
+      "mean_habit_imitation_rate_pct": 47.51,
+      "seed_runs": [
+        {
+          "reaction_mimicry_cosine": 0.91883,
+          "coldstart_1152_project_success_pct": 26.88,
+          "project_success_pct": 84.88,
+          "myopic_trap_override_pct": 74.43,
+          "habit_imitation_rate_pct": 52.47
+        },
+        {
+          "reaction_mimicry_cosine": 0.91878,
+          "coldstart_1152_project_success_pct": 28.1,
+          "project_success_pct": 99.69,
+          "myopic_trap_override_pct": 99.44,
+          "habit_imitation_rate_pct": 45.03
+        },
+        {
+          "reaction_mimicry_cosine": 0.9201,
+          "coldstart_1152_project_success_pct": 27.67,
+          "project_success_pct": 99.7,
+          "myopic_trap_override_pct": 99.43,
+          "habit_imitation_rate_pct": 46.5
+        },
+        {
+          "reaction_mimicry_cosine": 0.91774,
+          "coldstart_1152_project_success_pct": 28.76,
+          "project_success_pct": 96.0,
+          "myopic_trap_override_pct": 94.62,
+          "habit_imitation_rate_pct": 44.0
+        },
+        {
+          "reaction_mimicry_cosine": 0.91748,
+          "coldstart_1152_project_success_pct": 34.81,
+          "project_success_pct": 95.2,
+          "myopic_trap_override_pct": 92.53,
+          "habit_imitation_rate_pct": 49.55
+        }
+      ]
+    }
+  },
+  "question_3c_dual_track_hardware_physics_ledger": {
+    "model_scale": "92.98M (8L, d=1024, H=16, dk=64), B=1, Horizon L=4,096..infinity",
+    "architectures": {
+      "InSitu_Spatial_Photonic_BP_plus_Temporal_BPTT": {
+        "requires_W_transpose_or_reciprocal_calibration": true,
+        "temporal_history_dram_mb_at_L4096": 25856.0,
+        "dram_bytes_per_tok": 6619136.0,
+        "estimated_system_mj_per_tok": 0.1136,
+        "bottleneck": "Past optical/analog states dissipate in picoseconds; temporal BPTT forces ADC->external DRAM->DAC every step."
+      },
+      "InSitu_Photonic_FFM_plus_Chunk64_Checkpointing": {
+        "requires_W_transpose_or_reciprocal_calibration": false,
+        "temporal_history_dram_mb_at_L4096": 384.0,
+        "dram_bytes_per_tok": 425984.0,
+        "estimated_system_mj_per_tok": 0.0208,
+        "bottleneck": "Eliminates W^T spatially (Xue 2024), but temporal checkpointing still grows O(L) in DRAM & doubles optical+ADC passes."
+      },
+      "Track1_Digital_NPU_SongRyeon_R26_UltraSlim_B1": {
+        "requires_W_transpose_or_reciprocal_calibration": true,
+        "temporal_history_dram_mb_at_L4096": 0.0,
+        "dram_bytes_per_tok": 10342292.0,
+        "estimated_system_mj_per_tok": 0.2295,
+        "bottleneck": "Optimal TODAY on standard GPUs/Edge NPUs: 0 MB temporal history forever, 15-25x faster than 2-phase settling."
+      },
+      "Track2_WeightStationary_MixedSignal_SongRyeon_SylvesterPC": {
+        "requires_W_transpose_or_reciprocal_calibration": false,
+        "temporal_history_dram_mb_at_L4096": 0.0,
+        "dram_bytes_per_tok": 0.0,
+        "onchip_sram_state_mib": 53.6,
+        "estimated_system_mj_per_tok": 0.0751,
+        "bottleneck": "15-25x slower if emulated on digital GPUs, but eliminates BOTH off-chip temporal DRAM AND W^T transport on analog/memristor chips."
+      }
+    }
+  }
+}

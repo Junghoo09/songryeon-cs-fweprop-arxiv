@@ -1,0 +1,8 @@
+<local_host>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\triton\windows_utils.py:465: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+[5B ORCHESTRA | Frozen_Prior                  ] MimicCos=0.00017 | Cold1152=24.76% -> Continual6400= 23.81% +- 4.03% | TrapOverride= 22.08%
+[5B ORCHESTRA | Mimicry_Online_Reset16        ] MimicCos=0.92430 | Cold1152=35.37% -> Continual6400= 45.48% +- 1.88% | TrapOverride=  0.00%
+[5B ORCHESTRA | Mimicry_Online_Carry16        ] MimicCos=0.92115 | Cold1152=40.09% -> Continual6400= 45.48% +- 1.88% | TrapOverride=  0.00%
+[5B ORCHESTRA | Outcome_TBPTT16_Carry         ] MimicCos=0.91968 | Cold1152=28.60% -> Continual6400= 40.22% +- 2.53% | TrapOverride=  5.73%
+[5B ORCHESTRA | SongRyeon_R26_FunctionalWill  ] MimicCos=0.91859 | Cold1152=29.24% -> Continual6400= 95.09% +- 6.07% | TrapOverride= 92.09%
+=== [R26-C ORCHESTRA & 3C HARDWARE LEDGER COMPLETE] Saved to results/r26c_orchestra_and_3c_ledger.json ===

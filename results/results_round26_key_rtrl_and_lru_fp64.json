@@ -1,0 +1,30 @@
+{
+  "theorem_r26_1_complex_wy_key_rtrl": {
+    "cross_window_gWk_max_abs_err_fp64": 1.1102230246251565e-15,
+    "full_2window_gWk_max_abs_err_fp64": 3.552713678800501e-15,
+    "cross_window_gWphs_max_abs_err_fp64": 9.992007221626409e-16,
+    "full_2window_gWphs_max_abs_err_fp64": 3.9968028886505635e-15,
+    "cross_window_gWv_max_abs_err_fp64": 6.38378239159465e-16,
+    "theorem_r26_2_cross_window_gWbeta_max_abs_err_fp64": 4.996003610813204e-16,
+    "theorem_r26_2_cross_window_gbbeta_max_abs_err_fp64": 8.326672684688674e-17,
+    "r25_rank1_Xb_approx_gWbeta_cosine_to_exact": -0.0189,
+    "m4_hadamard_sketch_50pct_compression_single_draw_cos": 0.6979,
+    "m4_hadamard_sketch_256draw_mean_cos_to_exact": 0.998487,
+    "m4_hadamard_sketch_256draw_rel_err": 0.05528,
+    "mk_isotropic_trace_cosine_to_exact_gWk": 0.5433
+  },
+  "online_lru_zucchet2023_chunk_rtrl": {
+    "forward_y_max_abs_err_fp64": 3.552713678800501e-15,
+    "max_grad_err_across_all_8_param_tensors_fp64": 4.831690603168681e-13,
+    "per_param_max_abs_err_fp64": {
+      "nu_log": 5.10702591327572e-15,
+      "theta_log": 4.831690603168681e-13,
+      "gamma_log": 7.105427357601002e-15,
+      "B_re": 1.3988810110276972e-14,
+      "B_im": 1.4654943925052066e-14,
+      "C_re": 1.7985612998927536e-14,
+      "C_im": 1.8207657603852567e-14,
+      "D_skip": 4.440892098500626e-15
+    }
+  }
+}

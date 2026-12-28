@@ -1,0 +1,59 @@
+[RESUME-SKIP COMPLETED] regime1_selective_integration | Delta_64
+[RESUME-SKIP COMPLETED] regime1_selective_integration | Delta_256
+[RESUME-SKIP COMPLETED] regime1_selective_integration | Delta_1024
+[regime1_selective_integration | Delta= 4096 | Frozen_FastWeight_TTT      ] Acc=  9.17% +- 3.94% | VRAM=596.65 MiB | 3.95s
+<local_host>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\LocalCache\local-packages\Python310\site-packages\triton\windows_utils.py:465: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+[regime1_selective_integration | Delta= 4096 | Stateful_TBPTT_W64         ] Acc=  9.65% +- 3.32% | VRAM=619.06 MiB | 3.53s
+[regime1_selective_integration | Delta= 4096 | Reversible_Coupling_RNN    ] Acc= 11.54% +- 1.81% | VRAM=586.17 MiB | 14.79s
+[regime1_selective_integration | Delta= 4096 | Online_LRU_Zucchet2023     ] Acc=  8.62% +- 2.83% | VRAM=1023.63 MiB | 2.74s
+[regime1_selective_integration | Delta= 4096 | SongRyeon_R25_ValGateRTRL  ] Acc=  9.68% +- 4.27% | VRAM=633.16 MiB | 5.51s
+[regime1_selective_integration | Delta= 4096 | SongRyeon_R26_MkKeyTrace   ] Acc= 11.18% +- 2.97% | VRAM=635.26 MiB | 7.08s
+[regime1_selective_integration | Delta= 4096 | SongRyeon_R26_ExactKeyRTRL ] Acc= 10.17% +- 3.18% | VRAM=1934.53 MiB | 8.81s
+[regime1_selective_integration | Delta= 4096 | Checkpointing_BPTT_Oracle  ] Acc= 11.68% +- 4.66% | VRAM=910.50 MiB | 16.76s
+[regime1_selective_integration | Delta=16384 | Frozen_FastWeight_TTT      ] Acc= 15.30% +- 6.38% | VRAM=1035.43 MiB | 3.56s
+[regime1_selective_integration | Delta=16384 | Stateful_TBPTT_W64         ] Acc= 11.76% +- 6.24% | VRAM=1026.25 MiB | 2.28s
+[regime1_selective_integration | Delta=16384 | Reversible_Coupling_RNN    ] Acc= 11.76% +- 0.00% | VRAM=994.02 MiB | 9.22s
+[regime1_selective_integration | Delta=16384 | Online_LRU_Zucchet2023     ] Acc= 10.59% +- 4.46% | VRAM=1430.41 MiB | 2.16s
+[regime1_selective_integration | Delta=16384 | SongRyeon_R25_ValGateRTRL  ] Acc= 11.18% +- 8.16% | VRAM=1039.94 MiB | 4.80s
+[regime1_selective_integration | Delta=16384 | SongRyeon_R26_MkKeyTrace   ] Acc= 11.76% +- 7.21% | VRAM=1042.04 MiB | 6.37s
+[regime1_selective_integration | Delta=16384 | SongRyeon_R26_ExactKeyRTRL ] Acc= 12.35% +- 6.38% | VRAM=2341.31 MiB | 8.27s
+[regime1_selective_integration | Delta=16384 | Checkpointing_BPTT_Oracle  ] Acc=  9.80% +- 6.12% | VRAM=1648.23 MiB | 5.81s
+[regime2_associative_overwrite | Delta=   64 | Frozen_FastWeight_TTT      ] Acc= 15.52% +- 1.29% | VRAM=557.18 MiB | 4.31s
+[regime2_associative_overwrite | Delta=   64 | Stateful_TBPTT_W64         ] Acc= 99.98% +- 0.04% | VRAM=548.00 MiB | 4.89s
+[regime2_associative_overwrite | Delta=   64 | Reversible_Coupling_RNN    ] Acc= 12.36% +- 0.18% | VRAM=516.73 MiB | 21.23s
+[regime2_associative_overwrite | Delta=   64 | Online_LRU_Zucchet2023     ] Acc= 39.93% +- 1.42% | VRAM=952.66 MiB | 3.46s
+[regime2_associative_overwrite | Delta=   64 | SongRyeon_R25_ValGateRTRL  ] Acc=100.00% +- 0.00% | VRAM=561.69 MiB | 6.39s
+[regime2_associative_overwrite | Delta=   64 | SongRyeon_R26_MkKeyTrace   ] Acc= 99.97% +- 0.07% | VRAM=563.79 MiB | 8.01s
+[regime2_associative_overwrite | Delta=   64 | SongRyeon_R26_ExactKeyRTRL ] Acc= 99.98% +- 0.04% | VRAM=1863.56 MiB | 9.80s
+[regime2_associative_overwrite | Delta=   64 | Checkpointing_BPTT_Oracle  ] Acc=100.00% +- 0.00% | VRAM=549.92 MiB | 13.15s
+[regime2_associative_overwrite | Delta=  256 | Frozen_FastWeight_TTT      ] Acc= 11.90% +- 1.55% | VRAM=563.22 MiB | 4.31s
+[regime2_associative_overwrite | Delta=  256 | Stateful_TBPTT_W64         ] Acc= 12.78% +- 1.64% | VRAM=554.04 MiB | 4.89s
+[regime2_associative_overwrite | Delta=  256 | Reversible_Coupling_RNN    ] Acc= 13.82% +- 1.41% | VRAM=519.92 MiB | 21.38s
+[regime2_associative_overwrite | Delta=  256 | Online_LRU_Zucchet2023     ] Acc= 12.98% +- 1.47% | VRAM=958.21 MiB | 3.51s
+[regime2_associative_overwrite | Delta=  256 | SongRyeon_R25_ValGateRTRL  ] Acc= 13.55% +- 2.59% | VRAM=567.74 MiB | 6.45s
+[regime2_associative_overwrite | Delta=  256 | SongRyeon_R26_MkKeyTrace   ] Acc= 56.65% +- 29.22% | VRAM=569.84 MiB | 8.09s
+[regime2_associative_overwrite | Delta=  256 | SongRyeon_R26_ExactKeyRTRL ] Acc= 82.25% +- 23.28% | VRAM=1869.47 MiB | 9.77s
+[regime2_associative_overwrite | Delta=  256 | Checkpointing_BPTT_Oracle  ] Acc= 85.18% +- 8.61% | VRAM=584.12 MiB | 16.28s
+[regime2_associative_overwrite | Delta= 1024 | Frozen_FastWeight_TTT      ] Acc= 10.86% +- 2.56% | VRAM=573.43 MiB | 4.20s
+[regime2_associative_overwrite | Delta= 1024 | Stateful_TBPTT_W64         ] Acc= 11.62% +- 3.04% | VRAM=564.25 MiB | 4.89s
+[regime2_associative_overwrite | Delta= 1024 | Reversible_Coupling_RNN    ] Acc= 12.82% +- 0.91% | VRAM=532.67 MiB | 21.24s
+[regime2_associative_overwrite | Delta= 1024 | Online_LRU_Zucchet2023     ] Acc= 12.64% +- 1.58% | VRAM=969.41 MiB | 3.47s
+[regime2_associative_overwrite | Delta= 1024 | SongRyeon_R25_ValGateRTRL  ] Acc= 10.73% +- 1.48% | VRAM=577.94 MiB | 6.37s
+[regime2_associative_overwrite | Delta= 1024 | SongRyeon_R26_MkKeyTrace   ] Acc= 11.37% +- 1.90% | VRAM=580.04 MiB | 7.96s
+[regime2_associative_overwrite | Delta= 1024 | SongRyeon_R26_ExactKeyRTRL ] Acc= 10.73% +- 2.63% | VRAM=1879.81 MiB | 9.80s
+[regime2_associative_overwrite | Delta= 1024 | Checkpointing_BPTT_Oracle  ] Acc= 11.49% +- 1.87% | VRAM=682.30 MiB | 21.90s
+[regime2_associative_overwrite | Delta= 4096 | Frozen_FastWeight_TTT      ] Acc= 11.15% +- 2.82% | VRAM=627.08 MiB | 4.02s
+[regime2_associative_overwrite | Delta= 4096 | Stateful_TBPTT_W64         ] Acc= 11.14% +- 5.73% | VRAM=617.40 MiB | 3.38s
+[regime2_associative_overwrite | Delta= 4096 | Reversible_Coupling_RNN    ] Acc=  6.28% +- 5.26% | VRAM=584.67 MiB | 14.59s
+[regime2_associative_overwrite | Delta= 4096 | Online_LRU_Zucchet2023     ] Acc= 13.19% +- 6.07% | VRAM=1022.07 MiB | 2.73s
+[regime2_associative_overwrite | Delta= 4096 | SongRyeon_R25_ValGateRTRL  ] Acc= 12.15% +- 4.75% | VRAM=631.09 MiB | 5.57s
+[regime2_associative_overwrite | Delta= 4096 | SongRyeon_R26_MkKeyTrace   ] Acc= 11.12% +- 5.68% | VRAM=633.20 MiB | 7.16s
+[regime2_associative_overwrite | Delta= 4096 | SongRyeon_R26_ExactKeyRTRL ] Acc= 10.13% +- 6.10% | VRAM=1932.47 MiB | 8.93s
+[regime2_associative_overwrite | Delta= 4096 | Checkpointing_BPTT_Oracle  ] Acc=  9.64% +- 2.79% | VRAM=909.84 MiB | 16.82s
+[DEEP-CHRONO DELTA=1024 PROBE (800 wins) | Stateful_TBPTT_W64         ] {'mean_acc_pct': 13.03, 'std_acc_pct': 2.94, 'seed_accs': [13.23, 10.0, 15.87]}
+[DEEP-CHRONO DELTA=1024 PROBE (800 wins) | Online_LRU_Zucchet2023     ] {'mean_acc_pct': 12.33, 'std_acc_pct': 2.94, 'seed_accs': [15.34, 9.47, 12.17]}
+[DEEP-CHRONO DELTA=1024 PROBE (800 wins) | SongRyeon_R25_ValGateRTRL  ] {'mean_acc_pct': 14.96, 'std_acc_pct': 0.58, 'seed_accs': [14.29, 15.26, 15.34]}
+[DEEP-CHRONO DELTA=1024 PROBE (800 wins) | SongRyeon_R26_ExactKeyRTRL ] {'mean_acc_pct': 44.68, 'std_acc_pct': 23.93, 'seed_accs': [17.99, 64.21, 51.85]}
+[DEEP-CHRONO DELTA=1024 PROBE (800 wins) | Checkpointing_BPTT_Oracle  ] {'mean_acc_pct': 12.33, 'std_acc_pct': 1.89, 'seed_accs': [14.29, 10.53, 12.17]}
+=== [R26-B DELAYED CREDIT ARENA COMPLETE] RevDissipativeErr={'L_64': 0.005708038806915283, 'L_256': 7.764565467834473, 'L_512': 2707.6083984375, 'L_1024': 70133824.0} ===
