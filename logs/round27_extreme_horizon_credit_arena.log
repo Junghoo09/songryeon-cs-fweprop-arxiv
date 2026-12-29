@@ -1,0 +1,65 @@
+[regime1_bottleneck_integration | Delta= 1024 | Frozen_Write_EventClocked_TTT ] Acc= 41.76% +-  8.26% | VRAM= 307.77 MiB | 12.31s
+[regime1_bottleneck_integration | Delta= 1024 | Stateful_TBPTT64_EventClocked ] Acc= 21.67% +-  1.87% | VRAM= 144.29 MiB |  9.89s
+[regime1_bottleneck_integration | Delta= 1024 | Online_LRU_LongHorizon        ] Acc= 13.11% +-  1.30% | VRAM= 507.98 MiB |  5.81s
+[regime1_bottleneck_integration | Delta= 1024 | Selective_1D_SSM_OnlineRTRL   ] Acc= 13.53% +-  3.52% | VRAM=2182.96 MiB | 10.33s
+[regime1_bottleneck_integration | Delta= 1024 | SongRyeon_R26_Passive_Decay   ] Acc=100.00% +-  0.00% | VRAM= 506.55 MiB | 14.92s
+[regime1_bottleneck_integration | Delta= 1024 | SongRyeon_R27_EventClocked_Sk4] Acc=100.00% +-  0.00% | VRAM= 339.89 MiB | 14.29s
+[regime1_bottleneck_integration | Delta= 1024 | SongRyeon_R27_EventClocked_Ex ] Acc=100.00% +-  0.00% | VRAM= 502.36 MiB | 14.19s
+[regime1_bottleneck_integration | Delta= 1024 | Checkpointing_BPTT_EventClock ] Acc=100.00% +-  0.00% | VRAM= 362.22 MiB | 44.52s
+[regime1_bottleneck_integration | Delta= 4096 | Frozen_Write_EventClocked_TTT ] Acc= 28.95% +-  7.64% | VRAM= 339.77 MiB | 18.55s
+[regime1_bottleneck_integration | Delta= 4096 | Stateful_TBPTT64_EventClocked ] Acc= 18.89% +-  3.66% | VRAM= 144.29 MiB | 12.21s
+[regime1_bottleneck_integration | Delta= 4096 | Online_LRU_LongHorizon        ] Acc= 13.01% +-  3.08% | VRAM= 507.98 MiB |  8.77s
+[regime1_bottleneck_integration | Delta= 4096 | Selective_1D_SSM_OnlineRTRL   ] Acc= 16.38% +-  3.31% | VRAM=2182.96 MiB | 16.16s
+[regime1_bottleneck_integration | Delta= 4096 | SongRyeon_R26_Passive_Decay   ] Acc= 89.94% +-  7.63% | VRAM= 506.55 MiB | 23.41s
+[regime1_bottleneck_integration | Delta= 4096 | SongRyeon_R27_EventClocked_Sk4] Acc= 98.73% +-  1.27% | VRAM= 339.89 MiB | 22.60s
+[regime1_bottleneck_integration | Delta= 4096 | SongRyeon_R27_EventClocked_Ex ] Acc=100.00% +-  0.00% | VRAM= 502.36 MiB | 22.10s
+[regime1_bottleneck_integration | Delta= 4096 | Checkpointing_BPTT_EventClock ] Acc= 50.43% +-  5.66% | VRAM= 943.40 MiB | 80.70s
+[regime1_bottleneck_integration | Delta=16384 | Frozen_Write_EventClocked_TTT ] Acc= 30.30% +-  8.02% | VRAM= 339.77 MiB | 31.83s
+[regime1_bottleneck_integration | Delta=16384 | Stateful_TBPTT64_EventClocked ] Acc= 20.71% +-  3.15% | VRAM= 144.29 MiB | 12.85s
+[regime1_bottleneck_integration | Delta=16384 | Online_LRU_LongHorizon        ] Acc= 14.14% +-  1.75% | VRAM= 507.98 MiB | 11.61s
+[regime1_bottleneck_integration | Delta=16384 | Selective_1D_SSM_OnlineRTRL   ] Acc= 19.70% +-  6.60% | VRAM=2182.96 MiB | 25.38s
+[regime1_bottleneck_integration | Delta=16384 | SongRyeon_R26_Passive_Decay   ] Acc= 14.14% +-  4.87% | VRAM= 506.55 MiB | 37.67s
+[regime1_bottleneck_integration | Delta=16384 | SongRyeon_R27_EventClocked_Sk4] Acc= 63.13% +- 24.16% | VRAM= 339.89 MiB | 35.94s
+[regime1_bottleneck_integration | Delta=16384 | SongRyeon_R27_EventClocked_Ex ] Acc= 82.32% +-  8.87% | VRAM= 502.36 MiB | 35.72s
+[regime1_bottleneck_integration | Delta=16384 | Checkpointing_BPTT_EventClock ] Acc= 14.14% +-  1.75% | VRAM=1572.82 MiB | 70.01s
+[regime1_bottleneck_integration | Delta=65536 | Frozen_Write_EventClocked_TTT ] Acc= 17.36% +-  9.39% | VRAM= 270.41 MiB | 55.31s
+[regime1_bottleneck_integration | Delta=65536 | Stateful_TBPTT64_EventClocked ] Acc= 16.67% +-  7.22% | VRAM= 124.01 MiB | 18.92s
+[regime1_bottleneck_integration | Delta=65536 | Online_LRU_LongHorizon        ] Acc=  8.33% +-  2.09% | VRAM= 402.87 MiB | 17.62s
+[regime1_bottleneck_integration | Delta=65536 | Selective_1D_SSM_OnlineRTRL   ] Acc= 27.08% +-  9.55% | VRAM=1652.76 MiB | 33.81s
+[regime1_bottleneck_integration | Delta=65536 | SongRyeon_R26_Passive_Decay   ] Acc= 15.28% +-  3.18% | VRAM= 395.45 MiB | 64.10s
+[regime1_bottleneck_integration | Delta=65536 | SongRyeon_R27_EventClocked_Sk4] Acc= 22.22% +-  4.81% | VRAM= 270.60 MiB | 60.11s
+[regime1_bottleneck_integration | Delta=65536 | SongRyeon_R27_EventClocked_Ex ] Acc= 22.22% +-  4.81% | VRAM= 393.35 MiB | 60.28s
+[regime1_bottleneck_integration | Delta=65536 | Checkpointing_BPTT_EventClock ] Acc= 13.54% +-  1.47% | VRAM=2593.82 MiB | 53.89s
+[regime2_associative_overwrite | Delta= 1024 | Frozen_Write_EventClocked_TTT ] Acc= 27.36% +-  1.40% | VRAM= 339.77 MiB | 11.72s
+[regime2_associative_overwrite | Delta= 1024 | Stateful_TBPTT64_EventClocked ] Acc= 15.50% +-  2.30% | VRAM= 144.29 MiB |  7.96s
+[regime2_associative_overwrite | Delta= 1024 | Online_LRU_LongHorizon        ] Acc= 14.34% +-  0.23% | VRAM= 507.98 MiB |  5.66s
+[regime2_associative_overwrite | Delta= 1024 | Selective_1D_SSM_OnlineRTRL   ] Acc= 11.86% +-  1.47% | VRAM=2182.96 MiB | 10.27s
+[regime2_associative_overwrite | Delta= 1024 | SongRyeon_R26_Passive_Decay   ] Acc= 98.59% +-  0.12% | VRAM= 506.55 MiB | 14.87s
+[regime2_associative_overwrite | Delta= 1024 | SongRyeon_R27_EventClocked_Sk4] Acc= 98.66% +-  0.38% | VRAM= 339.89 MiB | 13.98s
+[regime2_associative_overwrite | Delta= 1024 | SongRyeon_R27_EventClocked_Ex ] Acc= 98.69% +-  0.16% | VRAM= 502.36 MiB | 14.06s
+[regime2_associative_overwrite | Delta= 1024 | Checkpointing_BPTT_EventClock ] Acc= 98.62% +-  0.21% | VRAM= 362.22 MiB | 44.00s
+[regime2_associative_overwrite | Delta= 4096 | Frozen_Write_EventClocked_TTT ] Acc= 21.85% +-  4.62% | VRAM= 339.77 MiB | 18.31s
+[regime2_associative_overwrite | Delta= 4096 | Stateful_TBPTT64_EventClocked ] Acc= 13.03% +-  1.93% | VRAM= 144.29 MiB | 12.55s
+[regime2_associative_overwrite | Delta= 4096 | Online_LRU_LongHorizon        ] Acc= 12.19% +-  1.46% | VRAM= 507.98 MiB |  8.94s
+[regime2_associative_overwrite | Delta= 4096 | Selective_1D_SSM_OnlineRTRL   ] Acc= 13.87% +-  0.00% | VRAM=2182.96 MiB | 16.24s
+[regime2_associative_overwrite | Delta= 4096 | SongRyeon_R26_Passive_Decay   ] Acc= 47.20% +- 41.39% | VRAM= 506.55 MiB | 23.25s
+[regime2_associative_overwrite | Delta= 4096 | SongRyeon_R27_EventClocked_Sk4] Acc= 46.22% +- 12.11% | VRAM= 339.89 MiB | 22.14s
+[regime2_associative_overwrite | Delta= 4096 | SongRyeon_R27_EventClocked_Ex ] Acc= 65.69% +- 21.23% | VRAM= 502.36 MiB | 22.22s
+[regime2_associative_overwrite | Delta= 4096 | Checkpointing_BPTT_EventClock ] Acc= 50.14% +- 14.03% | VRAM= 943.40 MiB | 86.48s
+[regime2_associative_overwrite | Delta=16384 | Frozen_Write_EventClocked_TTT ] Acc= 15.15% +-  0.51% | VRAM= 339.77 MiB | 34.06s
+[regime2_associative_overwrite | Delta=16384 | Stateful_TBPTT64_EventClocked ] Acc= 11.45% +-  2.49% | VRAM= 144.29 MiB | 20.25s
+[regime2_associative_overwrite | Delta=16384 | Online_LRU_LongHorizon        ] Acc= 12.29% +-  1.05% | VRAM= 507.98 MiB | 15.26s
+[regime2_associative_overwrite | Delta=16384 | Selective_1D_SSM_OnlineRTRL   ] Acc= 12.63% +-  2.81% | VRAM=2182.96 MiB | 29.06s
+[regime2_associative_overwrite | Delta=16384 | SongRyeon_R26_Passive_Decay   ] Acc=  9.93% +-  3.36% | VRAM= 506.55 MiB | 41.84s
+[regime2_associative_overwrite | Delta=16384 | SongRyeon_R27_EventClocked_Sk4] Acc= 14.48% +-  3.79% | VRAM= 339.89 MiB | 40.10s
+[regime2_associative_overwrite | Delta=16384 | SongRyeon_R27_EventClocked_Ex ] Acc= 14.82% +-  3.58% | VRAM= 502.36 MiB | 39.85s
+[regime2_associative_overwrite | Delta=16384 | Checkpointing_BPTT_EventClock ] Acc= 14.14% +-  1.82% | VRAM=1995.49 MiB | 194.55s
+[regime2_associative_overwrite | Delta=65536 | Frozen_Write_EventClocked_TTT ] Acc=  9.88% +-  4.15% | VRAM= 270.41 MiB | 55.95s
+[regime2_associative_overwrite | Delta=65536 | Stateful_TBPTT64_EventClocked ] Acc=  9.20% +-  6.02% | VRAM= 124.01 MiB | 21.23s
+[regime2_associative_overwrite | Delta=65536 | Online_LRU_LongHorizon        ] Acc= 10.80% +-  2.21% | VRAM= 402.87 MiB | 18.71s
+[regime2_associative_overwrite | Delta=65536 | Selective_1D_SSM_OnlineRTRL   ] Acc= 10.34% +-  3.45% | VRAM=1652.76 MiB | 34.77s
+[regime2_associative_overwrite | Delta=65536 | SongRyeon_R26_Passive_Decay   ] Acc=  8.51% +-  3.47% | VRAM= 395.45 MiB | 64.83s
+[regime2_associative_overwrite | Delta=65536 | SongRyeon_R27_EventClocked_Sk4] Acc=  9.43% +-  1.73% | VRAM= 270.60 MiB | 61.53s
+[regime2_associative_overwrite | Delta=65536 | SongRyeon_R27_EventClocked_Ex ] Acc= 11.72% +-  4.82% | VRAM= 393.35 MiB | 61.69s
+[regime2_associative_overwrite | Delta=65536 | Checkpointing_BPTT_EventClock ] Acc= 14.82% +-  5.37% | VRAM=2727.48 MiB | 115.89s
+=== [R27-A EXTREME HORIZON DELAYED CREDIT ARENA COMPLETE] ===

@@ -1,0 +1,171 @@
+{
+  "gpu_name": "NVIDIA GeForce RTX 5080",
+  "idle_watts": 36.55,
+  "modes_93m_b1_w64": {
+    "0a_Infer_BF16_FastWeight_Eager": {
+      "peak_vram_mib": 224.52,
+      "steps_measured": 57,
+      "tokens_measured": 3648,
+      "elapsed_sec": 2.624,
+      "ms_per_tok": 0.7194,
+      "tok_per_sec": 1390.1,
+      "mean_watts": 50.77,
+      "dynamic_watts": 14.22,
+      "peak_watts": 53.45,
+      "gross_mj_per_tok": 36.522,
+      "dynamic_mj_per_tok": 10.2307,
+      "power_samples": 88
+    },
+    "0b_Infer_BF16_FastWeight_CUDAGraph": {
+      "peak_vram_mib": 256.52,
+      "steps_measured": 1943,
+      "tokens_measured": 124352,
+      "elapsed_sec": 5.465,
+      "ms_per_tok": 0.044,
+      "tok_per_sec": 22752.3,
+      "mean_watts": 89.11,
+      "dynamic_watts": 52.56,
+      "peak_watts": 97.53,
+      "gross_mj_per_tok": 3.9164,
+      "dynamic_mj_per_tok": 2.3101,
+      "power_samples": 180
+    },
+    "1_R26_UltraSlim_Eager_Baseline": {
+      "peak_vram_mib": 631.9,
+      "steps_measured": 12,
+      "tokens_measured": 768,
+      "elapsed_sec": 3.711,
+      "ms_per_tok": 4.8326,
+      "tok_per_sec": 206.9,
+      "mean_watts": 57.1,
+      "dynamic_watts": 20.56,
+      "peak_watts": 57.49,
+      "gross_mj_per_tok": 275.962,
+      "dynamic_mj_per_tok": 99.3449,
+      "power_samples": 123
+    },
+    "2_R27_Fused1Pass_Mk_Eager": {
+      "peak_vram_mib": 643.03,
+      "steps_measured": 12,
+      "tokens_measured": 768,
+      "elapsed_sec": 3.178,
+      "ms_per_tok": 4.1376,
+      "tok_per_sec": 241.7,
+      "mean_watts": 58.28,
+      "dynamic_watts": 21.73,
+      "peak_watts": 59.03,
+      "gross_mj_per_tok": 241.1215,
+      "dynamic_mj_per_tok": 89.9051,
+      "power_samples": 106
+    },
+    "3_R27_Fused1Pass_Mk_CUDAGraph": {
+      "peak_vram_mib": 674.03,
+      "steps_measured": 128,
+      "tokens_measured": 8192,
+      "elapsed_sec": 2.853,
+      "ms_per_tok": 0.3483,
+      "tok_per_sec": 2871.0,
+      "mean_watts": 146.19,
+      "dynamic_watts": 109.64,
+      "peak_watts": 163.36,
+      "gross_mj_per_tok": 50.9203,
+      "dynamic_mj_per_tok": 38.1905,
+      "power_samples": 95,
+      "cudagraph_reserved_pool_mib": 734.0
+    },
+    "4_R27_93M_EventClocked_GateSk4_Mk_CUDAGraph": {
+      "peak_vram_mib": 889.84,
+      "steps_measured": 113,
+      "tokens_measured": 7232,
+      "elapsed_sec": 2.917,
+      "ms_per_tok": 0.4033,
+      "tok_per_sec": 2479.6,
+      "mean_watts": 159.34,
+      "dynamic_watts": 122.79,
+      "peak_watts": 177.07,
+      "gross_mj_per_tok": 64.2593,
+      "dynamic_mj_per_tok": 49.5202,
+      "power_samples": 96,
+      "cudagraph_reserved_pool_mib": 964.0
+    },
+    "5_R27_93M_EventClocked_GateSk4_Top2KeyEk_CUDAGraph": {
+      "peak_vram_mib": 4011.54,
+      "steps_measured": 61,
+      "tokens_measured": 3904,
+      "elapsed_sec": 3.25,
+      "ms_per_tok": 0.8326,
+      "tok_per_sec": 1201.0,
+      "mean_watts": 203.5,
+      "dynamic_watts": 166.95,
+      "peak_watts": 211.76,
+      "gross_mj_per_tok": 169.4332,
+      "dynamic_mj_per_tok": 139.0042,
+      "power_samples": 108,
+      "cudagraph_reserved_pool_mib": 4802.0
+    },
+    "6_Unconfounded_TBPTT64_BF16SRLion_Eager": {
+      "peak_vram_mib": 764.28,
+      "steps_measured": 14,
+      "tokens_measured": 896,
+      "elapsed_sec": 2.652,
+      "ms_per_tok": 2.96,
+      "tok_per_sec": 337.8,
+      "mean_watts": 64.49,
+      "dynamic_watts": 27.94,
+      "peak_watts": 65.78,
+      "gross_mj_per_tok": 190.8881,
+      "dynamic_mj_per_tok": 82.7081,
+      "power_samples": 89
+    },
+    "7_Unconfounded_TBPTT64_BF16SRLion_CUDAGraph": {
+      "peak_vram_mib": 829.29,
+      "steps_measured": 155,
+      "tokens_measured": 9920,
+      "elapsed_sec": 2.805,
+      "ms_per_tok": 0.2827,
+      "tok_per_sec": 3537.1,
+      "mean_watts": 152.61,
+      "dynamic_watts": 116.06,
+      "peak_watts": 172.88,
+      "gross_mj_per_tok": 43.1459,
+      "dynamic_mj_per_tok": 32.8135,
+      "power_samples": 93,
+      "cudagraph_reserved_pool_mib": 916.0
+    }
+  },
+  "unconfounded_bf16sr_lion_checkpointing_bptt_horizon_scaling": {
+    "L_64": {
+      "peak_vram_mib": 764.29,
+      "ms_per_tok": 4.4274
+    },
+    "L_1024": {
+      "peak_vram_mib": 775.07,
+      "ms_per_tok": 3.4748
+    },
+    "L_8192": {
+      "peak_vram_mib": 1230.29,
+      "ms_per_tok": 3.5236
+    },
+    "L_65536": {
+      "peak_vram_mib": 4872.05,
+      "ms_per_tok": 3.6913
+    }
+  },
+  "enwik8_b1_cudagraph_learning_verification": {
+    "mk_fast": {
+      "first_100_bpb": 4.3449,
+      "last_100_bpb": 3.4406,
+      "bpb_improvement": 0.9043
+    },
+    "r27_event_gate_mk": {
+      "first_100_bpb": 4.3596,
+      "last_100_bpb": 3.4509,
+      "bpb_improvement": 0.9087
+    },
+    "r27_event_sketched": {
+      "first_100_bpb": 4.3598,
+      "last_100_bpb": 3.4404,
+      "bpb_improvement": 0.9194
+    }
+  }
+}

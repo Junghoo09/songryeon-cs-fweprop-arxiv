@@ -1,0 +1,176 @@
+{
+  "theorem_r27_1_event_clocked_complex_wy_rtrl": {
+    "coupled_complex_0_extra_params": {
+      "forward_y_max_abs_err_fp64": 9.992007221626409e-16,
+      "max_grad_abs_err_fp64": 4.884981308350689e-15,
+      "per_param_max_abs_err_fp64": {
+        "Wq": 4.884981308350689e-15,
+        "Wk": 3.9968028886505635e-15,
+        "Wv": 4.440892098500626e-15,
+        "Wb": 2.6645352591003757e-15,
+        "bb": 1.6653345369377348e-15,
+        "Wphs": 3.552713678800501e-15,
+        "Wphi": 1.9984014443252818e-15,
+        "bphi": 1.7763568394002505e-15
+      }
+    },
+    "coupled_real_0_extra_params": {
+      "forward_y_max_abs_err_fp64": 9.992007221626409e-16,
+      "max_grad_abs_err_fp64": 7.105427357601002e-15,
+      "per_param_max_abs_err_fp64": {
+        "Wq": 5.329070518200751e-15,
+        "Wk": 7.105427357601002e-15,
+        "Wv": 6.661338147750939e-15,
+        "Wb": 2.220446049250313e-15,
+        "bb": 8.881784197001252e-16
+      }
+    },
+    "decoupled_selective_complex": {
+      "forward_y_max_abs_err_fp64": 1.4432899320127035e-15,
+      "max_grad_abs_err_fp64": 4.884981308350689e-15,
+      "per_param_max_abs_err_fp64": {
+        "Wq": 2.886579864025407e-15,
+        "Wk": 4.884981308350689e-15,
+        "Wv": 2.9976021664879227e-15,
+        "Wb": 1.8318679906315083e-15,
+        "bb": 4.440892098500626e-16,
+        "Wphs": 2.6645352591003757e-15,
+        "Wphi": 1.9984014443252818e-15,
+        "bphi": 1.8318679906315083e-15,
+        "We": 5.551115123125783e-16,
+        "be": 2.220446049250313e-15
+      }
+    }
+  },
+  "theorem_r27_2_selective_1d_complex_ssm_rtrl": {
+    "forward_y_max_abs_err_fp64": 1.1796119636642288e-15,
+    "max_grad_abs_err_fp64": 1.4210854715202004e-14,
+    "per_param_max_abs_err_fp64": {
+      "kappa_log": 2.220446049250313e-16,
+      "omega": 1.4210854715202004e-14,
+      "Wbeta": 7.105427357601002e-15,
+      "bbeta": 5.329070518200751e-15,
+      "B_re": 4.884981308350689e-15,
+      "B_im": 1.0658141036401503e-14,
+      "C_re": 7.105427357601002e-15,
+      "C_im": 3.552713678800501e-15,
+      "D_skip": 2.220446049250313e-15
+    }
+  },
+  "gradient_survival_16384_steps_fp64": {
+    "R26_PassiveDecay_bb_neg2": {
+      "step_64": {
+        "S_fro_norm": 1.5254095720614944,
+        "Z_total_norm": 3.122553558615739,
+        "Z_t0_causal_signal_norm": 3.122553558615739,
+        "Z_accumulated_noise_norm": 0.0,
+        "Z_causal_snr_ratio": 3.1225535586157385e+30
+      },
+      "step_256": {
+        "S_fro_norm": 2.071810629314495,
+        "Z_total_norm": 3.3415892186104883,
+        "Z_t0_causal_signal_norm": 1.1615578903833954,
+        "Z_accumulated_noise_norm": 2.9218383293828114,
+        "Z_causal_snr_ratio": 0.397544
+      },
+      "step_1024": {
+        "S_fro_norm": 2.0780212345837583,
+        "Z_total_norm": 3.1427373828364673,
+        "Z_t0_causal_signal_norm": 0.15402604825498067,
+        "Z_accumulated_noise_norm": 3.167464200881479,
+        "Z_causal_snr_ratio": 0.048628
+      },
+      "step_4096": {
+        "S_fro_norm": 2.1284351044915715,
+        "Z_total_norm": 3.2303981208214756,
+        "Z_t0_causal_signal_norm": 0.00011935515972778025,
+        "Z_accumulated_noise_norm": 3.230376060138621,
+        "Z_causal_snr_ratio": 3.7e-05
+      },
+      "step_16384": {
+        "S_fro_norm": 2.187771245054403,
+        "Z_total_norm": 3.1874096515466244,
+        "Z_t0_causal_signal_norm": 1.8168217669813948e-16,
+        "Z_accumulated_noise_norm": 3.1874096515466244,
+        "Z_causal_snr_ratio": 0.0
+      },
+      "t0_causal_signal_survival_16384_vs_64": 0.0
+    },
+    "R26_PassiveDecay_Chrono_bb_neg8": {
+      "step_64": {
+        "S_fro_norm": 1.5904859011935084,
+        "Z_total_norm": 3.838307607555335,
+        "Z_t0_causal_signal_norm": 3.838307607555335,
+        "Z_accumulated_noise_norm": 0.0,
+        "Z_causal_snr_ratio": 3.8383076075553345e+30
+      },
+      "step_256": {
+        "S_fro_norm": 1.4819534113538522,
+        "Z_total_norm": 3.5773597031249347,
+        "Z_t0_causal_signal_norm": 3.5771224121126206,
+        "Z_accumulated_noise_norm": 0.023239882178114214,
+        "Z_causal_snr_ratio": 153.92171
+      },
+      "step_1024": {
+        "S_fro_norm": 1.1225836703296745,
+        "Z_total_norm": 2.706235287156462,
+        "Z_t0_causal_signal_norm": 2.706535188127342,
+        "Z_accumulated_noise_norm": 0.03125834645886639,
+        "Z_causal_snr_ratio": 86.586
+      },
+      "step_4096": {
+        "S_fro_norm": 0.36945929282617135,
+        "Z_total_norm": 0.8922323161936824,
+        "Z_t0_causal_signal_norm": 0.8917951510623836,
+        "Z_accumulated_noise_norm": 0.029438593386074477,
+        "Z_causal_snr_ratio": 30.293402
+      },
+      "step_16384": {
+        "S_fro_norm": 0.020625485350918526,
+        "Z_total_norm": 0.0318734911340603,
+        "Z_t0_causal_signal_norm": 0.010824624992464853,
+        "Z_accumulated_noise_norm": 0.030000331547512523,
+        "Z_causal_snr_ratio": 0.360817
+      },
+      "t0_causal_signal_survival_16384_vs_64": 0.00282016
+    },
+    "R27_EventClocked_Chrono_bb_neg8": {
+      "step_64": {
+        "S_fro_norm": 1.6233381214562261,
+        "Z_total_norm": 3.9175901114855036,
+        "Z_t0_causal_signal_norm": 3.9175901114855036,
+        "Z_accumulated_noise_norm": 0.0,
+        "Z_causal_snr_ratio": 3.917590111485503e+30
+      },
+      "step_256": {
+        "S_fro_norm": 1.6093495132986455,
+        "Z_total_norm": 3.8856858516938417,
+        "Z_t0_causal_signal_norm": 3.8853412423317075,
+        "Z_accumulated_noise_norm": 0.02482431868401137,
+        "Z_causal_snr_ratio": 156.51351
+      },
+      "step_1024": {
+        "S_fro_norm": 1.560455151567486,
+        "Z_total_norm": 3.7736722293864884,
+        "Z_t0_causal_signal_norm": 3.770511323073615,
+        "Z_accumulated_noise_norm": 0.11357568893623048,
+        "Z_causal_snr_ratio": 33.198225
+      },
+      "step_4096": {
+        "S_fro_norm": 1.4086726113873052,
+        "Z_total_norm": 3.394706463102063,
+        "Z_t0_causal_signal_norm": 3.3610410261766237,
+        "Z_accumulated_noise_norm": 0.4263106170942417,
+        "Z_causal_snr_ratio": 7.884019
+      },
+      "step_16384": {
+        "S_fro_norm": 1.1698938887878005,
+        "Z_total_norm": 2.503613831093743,
+        "Z_t0_causal_signal_norm": 2.186370431575727,
+        "Z_accumulated_noise_norm": 1.1890178177875037,
+        "Z_causal_snr_ratio": 1.838804
+      },
+      "t0_causal_signal_survival_16384_vs_64": 0.55809066
+    }
+  }
+}

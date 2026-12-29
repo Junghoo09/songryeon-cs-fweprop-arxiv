@@ -1,12 +1,13 @@
-# Continuity Intelligence Existence Boundaries: Window-Fused Key/Gate Forward RTRL (`Theorems R26-1 & R26-2`), `B = 1` `2.70B` Online Memory Scaling, Delayed Credit vs `Online LRU`, and Functional Will (v3.4)
+# Global-Tape-Free Dual-`O(1)` Complex Fast-Weight Forward RTRL and Radius-1 Cortical Stencils: Event-Clocked `16,384`-Step Delayed Credit (`Theorem R27-1`), `93.0M B = 1` `2,871 tok/s` CUDA-Graph Online Learning, `2.70B` Resident Scale Ladder, and Unified English v3.5 Preprint
 
-*(Includes v3.4 Existence-Boundary Audit [`663.8 MiB` @ `93.0M B=1`, `2.70B` Online in `16 GiB`, `Theorems R26-1 & R26-2`, `Online LRU` & `Checkpointing BPTT` Showdown], v3.3 `93.0M` `90MB enwik8` [`1.4507 BPB`] & `Control B`, v3.2 `1-Hop` Cortical Stencil, v3.1 `L=836` [`95.52%`], v3.0 `106.8M` Scaling Law, v2 & v1 Archive)*
+*(Includes **Unified English v3.5 Preprint [`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)**, v3.5 Event-Clocked `Δ = 16,384` [`82.32%`, `0` Replay] & `93.0M B=1` `13.9×` CUDA-Graph Acceleration [`2,871 tok/s`, `50.9 mJ/tok`, Unconfounded `BF16-Lion` Controls], v3.4 `B=1` `2.70B` Scale Ladder & `Theorems R26-1/2`, v3.3 `93.0M` `90MB enwik8` [`1.4507 BPB`] & `Control B`, v3.2 `1-Hop` Stencil, v3.1 `L=836` [`95.52%`], v3.0 `106.8M` Scaling Law, v2 & v1 Archive)*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549123.svg)](https://doi.org/10.5281/zenodo.25549123)
 [![v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
 [![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
 
 **Author:** Junghoo Huh (Independent Researcher)  
+**Unified English v3.5 Preprint (Dec 29, 2026):** **[`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)** (6 pp., Consolidating Rounds 21–27) · **v3.5 Monograph:** [`paper/technical_report_r27_ko.pdf`](paper/technical_report_r27_ko.pdf) (Korean R27 Camp 6 Monograph)  
 **v3.4 Monograph (Dec 28, 2026):** [`paper/technical_report_r26_ko.pdf`](paper/technical_report_r26_ko.pdf) (Korean R26 Existence-Boundary Monograph: `Theorems R26-1 & R26-2`, `B = 1` `663.8 MiB` / `2.70B` Online Scale Ladder, Delayed Credit vs `Online LRU`, & `5B` Functional Will)  
 **v3.3 Monograph (Dec 28, 2026):** [`paper/technical_report_r25_ko.pdf`](paper/technical_report_r25_ko.pdf) (Korean R25 & Control-B Monograph: `93.0M` Dual-`O(1)` `1.4507 BPB` & `Stateful TBPTT-96` Causal Decomposition)  
 **v3.2 Monograph (Dec 28, 2026):** [`paper/technical_report_r24_ko.pdf`](paper/technical_report_r24_ko.pdf) (Korean R24 Monograph: `O(1)` 1-Hop Cortical Stencil & 90MB `enwik8` Stateless `BP-96` Overtake)  
@@ -17,6 +18,56 @@
 **Permanent DOI (Zenodo / CERN):** Concept DOI [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123) (v1 DOI: [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124))
 
 ![Continuity Intelligence Architecture & Mixed-Signal Physical Boundary](assets/hero_continuity_intelligence.png)
+
+---
+
+## What's New in v3.5 (2026-12-29) — Event-Clocked Complex WY Forward RTRL (`Theorem R27-1`: `Δ = 16,384` `82.32%`, `0` Replay), `93.0M B = 1` `13.9×` CUDA-Graph Acceleration (`2,871 tok/s`, `50.9 mJ/tok`) & Optimizer-Matched Backprop Audit, and Unified English `paper_v3_en.pdf`
+
+**v3.5 (`Round 27 / Camp 6`)** directly resolves v3.4's two primary adversarial limitations—(1) the passive spectral decay wall that killed all algorithms at `Δ >= 4,096` (`0.999662^{16384} = 0.0039`), and (2) Python eager-mode `B = 1` GPU speed/energy overhead (`206.9 tok/s`, `276.0 mJ/tok`) plus the `AdamW` vs `Lion` optimizer confound—and consolidates Rounds 21–27 into the **6-page Unified English Preprint [`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)**:
+
+1. **`FP64` Mathematical Foundations (`round27/verify_r27_event_clocked_rtrl_fp64.py`)**:
+   - **Theorem R27-1 (`Event-Clocked Data-Dependent Complex WY Recurrence & Exact Window-Fused RTRL`, `+0` Extra Parameters)**: Replaces wall-clock passive decay ($\lambda_h = \text{const}$) with data-dependent event-clocked complex retention $S_t = \lambda_t S_{t-1}(I - \beta_t k_t \overline{k}_t^\top) + \beta_t v_t \overline{k}_t^\top$, $\lambda_t = \exp((-\kappa_h + i\omega_h)\beta_t)$. Using intra-tile prefix log-sums $g_t = \sum_{r \le t}\nu_h \beta_r$, $O(C)$ reverse-cumsum clock adjoints, and closed-form cross-window clock injection (`0` extra state bytes in coupled mode), it matches `100%` `FP64` Autograd BPTT to **`4.88e-15`** across all 8 tensors (`decoupled` selective clock mode: **`4.88e-15`**) and lifts `16,384`-step $t = 0$ causal RTRL impulse survival from `0.282%` (`R26` Chrono) to **`55.81%` (`197.9×` gain)**.
+   - **Theorem R27-2 (`Chunk-Parallel Selective 1D Complex SSM Exact Online RTRL`)**: Constructs an equally event-clocked `Mamba/GLA`-class 1D selective diagonal complex SSM with `0%`-Autograd exact forward RTRL (`FP64` max error **`1.42e-14`** across all 9 tensors) for unconfounded 1D vs 2D comparison.
+
+2. **Extreme-Horizon Unsegmented Delayed Credit Arena (`Δ = 1,024 .. 65,536`, `W = 64`, `0` Replay, `3` Locked Seeds, `round27/r27a_extreme_horizon_credit_arena.py`)**:
+   Every competitor receives the identical instantaneous unsupervised local RMS-novelty scalar $s_t = \operatorname{relu}(\|x_t\|_2 - 2.6)$ and matched quiescent gate bias (`[-10.5, -11.8]`) under loud simultaneous on-event orthogonal nuisance (`3.6–4.2` vs `1.85` signal) and a saturating nonlinear write bottleneck $v_t = \tanh(W_v x_t) \in \mathbb{R}^{4 \times 8}$ so mere retrieval (`Frozen-Write TTT`) fails:
+
+| Algorithm (`W = 64` Stream, 3 Seeds) | Replay? | **R-I** `Δ=1,024` | **R-I** `Δ=4,096` | **R-I** `Δ=16,384`<br>*(`256×` Window)* | **R-I** `Δ=65,536`<br>*(`~2.7` Cycles)* | **R-II** `Δ=1,024`<br>*(6-Entity Overwrite)* | **R-II** `Δ=4,096`<br>*(6-Entity Overwrite)* | **R-II** `Δ=16K / 65K` | Pure Online VRAM (`16K / 65K`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `1. Frozen-Write TTT` *(retrieval only)* | No | `41.76 ± 8.26%` | `28.95 ± 7.64%` | `30.30 ± 8.02%` | `17.36 ± 9.39%` | `27.36 ± 1.40%` | `21.85 ± 4.62%` | `15.15% / 9.88%` | `339.8 / 270.4 MiB` |
+| `2. Stateful TBPTT-64` *(Event-Clocked)* | No | `21.67 ± 1.87%` | `18.89 ± 3.66%` | `20.71 ± 3.15%` | `16.67 ± 7.22%` | `15.50 ± 2.30%` | `13.03 ± 1.93%` | `11.45% / 9.20%` | `144.3 / 124.0 MiB` |
+| `3. Online LRU` *(`r_max=0.999989`)* | No | `13.11 ± 1.30%` | `13.01 ± 3.08%` | `14.14 ± 1.75%` | `8.33 ± 2.09%` | `14.34 ± 0.23%` | `12.19 ± 1.46%` | `12.29% / 10.80%` | `508.0 / 402.9 MiB` |
+| `4. Selective 1D SSM RTRL` *(`Thm R27-2`)* | No | `13.53 ± 3.52%` | `16.38 ± 3.31%` | `19.70 ± 6.60%` | **`27.08 ± 9.55%`** | `11.86 ± 1.47%` | `13.87 ± 0.00%` | `12.63% / 10.34%` | `2,183.0 / 1,652.8 MiB` |
+| `5. SongRyeon R26` *(Passive Decay)* | No | `100.00 ± 0.00%` | `89.94 ± 7.63%` | `14.14 ± 4.87%` | `15.28 ± 3.18%` | `98.59 ± 0.12%` | `47.20 ± 41.39%` | `9.93% / 8.51%` | `506.6 / 395.5 MiB` |
+| **`6. SongRyeon R27-Sk4` *(Event `m=4`)* ** | **No** | **`100.00 ± 0.00%`** | **`98.73 ± 1.27%`** | **`63.13 ± 24.16%`** | `22.22 ± 4.81%` | **`98.66 ± 0.38%`** | `46.22 ± 12.11%` | `14.48% / 9.43%` | **`339.9 / 270.6 MiB`** |
+| **`7. SongRyeon R27-Exact` *(Event)* ** | **No** | **`100.00 ± 0.00%`** | **`100.00 ± 0.00%`** | **`82.32 ± 8.87%`** | `22.22 ± 4.81%` | **`98.69 ± 0.16%`** | **`65.69 ± 21.23%`** | `14.82% / 11.72%` | **`502.4 / 393.4 MiB`** |
+| `8. Checkpointing BPTT` *(`O(Δ)` Replay)* | **Yes** | `100.00 ± 0.00%` | `50.43 ± 5.66%` | `14.14 ± 1.75%` | `13.54 ± 1.47%` | `98.62 ± 0.21%` | `50.14 ± 14.03%` | `14.14% / 14.82%` | `1,995.5 / 2,727.5 MiB` |
+
+![Figure 14: FP64 16,384-Step Causal Impulse Survival & Extreme-Horizon Delayed Credit Arena (1,024..65,536 Steps)](assets/fig14_r27_extreme_horizon_1k_to_65k.png)
+
+3. **`93.0M` (`B = 1`) CUDA-Graph `13.9×` Kernel Acceleration & 100% Optimizer-Matched (`BF16-SR + 1-State Lion`) Backprop Audit (`round27/r27b_93m_b1_kernel_fusion_and_sketched_key.py`)**:
+
+| `92.98M` (`8L, d=1024, H=16, B=1, W=64`) Mode | Alloc VRAM (`Graph Pool`) | Latency | Throughput (`tok/s`) | `40 Hz` NVML Gross (`Dyn`) Energy | `L = 65,536` VRAM | Credit `> 64` & `enwik8` 400-Step Gain |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `0b. Infer BF16` *(frozen `CUDAGraph`)* | `256.52 MiB` | `0.0440 ms/t` | `22,752.3/s` | `3.92` (`2.31`) `mJ/t` | `256.52 MiB` | None *(frozen)* |
+| `1. SongRyeon R26 UltraSlim` *(Camp 5 Eager)* | `631.90 MiB` | `4.8326 ms/t` | `206.9/s` | `275.96` (`99.34`) `mJ/t` | `663.88 MiB` | `O(1) Mk` |
+| **`3. SongRyeon R27 Fused Mk` *(`CUDAGraph`)* ** | **`674.03 MiB`** (`734 MiB`) | **`0.3483 ms/t`** | **`2,871.0/s` (`13.9×`)** | **`50.92`** (`38.19`) `mJ/t` (**`5.4×↓`**) | **`674.03 MiB`** | **`O(1) Zv+Mk` (`+0.9043 BPB`)** |
+| **`4. SongRyeon R27 EventGate-Sk4` *(`CUDAGraph`)* ** | **`889.84 MiB`** (`964 MiB`) | **`0.4033 ms/t`** | **`2,479.6/s` (`12.0×`)** | **`64.26`** (`49.52`) `mJ/t` (**`4.3×↓`**) | **`889.84 MiB`** | **`O(1) R27-1` all 8L (`+0.9087 BPB`)** |
+| `5. SongRyeon R27 Event+Top2-Ek` *(`CUDAGraph`)* | `4,011.54 MiB` (`4,802 MiB`) | `0.8326 ms/t` | `1,201.0/s` | `169.43` (`139.00`) `mJ/t` | `4,011.54 MiB` | `O(1) R27-1 + m2-Ek L6..7` (`+0.9194 BPB`) |
+| `7. Unconfounded TBPTT-64` *(`BF16-Lion CUDAGraph`)* | `829.29 MiB` (`916 MiB`) | **`0.2827 ms/t`** | **`3,537.1/s`** | **`43.15`** (`32.81`) `mJ/t` | `829.29 MiB` | **`0%` (Blind `> 64` steps)** |
+| `8. Unconfounded Checkpointing BPTT` *(`BF16-Lion`)* | `764.29 MiB` (`L=64`) | `3.6913 ms/t` | `~271/s` | `~200 mJ/t` *(est.)* | **`4,872.05 MiB`** | `O(L)` Raw Token Replay |
+
+![Figure 15: 93.0M B=1 CUDA-Graph 13.9x Acceleration, NVML Energy, and Optimizer-Matched Checkpointing BPTT Scaling](assets/fig15_r27_93m_b1_cudagraph_and_unconfounded_tbptt.png)
+
+> **v3.5 Adversarial Boundary Disclosures (`Player ≠ Referee`):**
+> - **Optimizer-Matched Short-Window Cost**: Under identical `BF16-SR + 1-State Lion + CUDAGraph`, `TBPTT-64` remains `1.23×` faster than passive-decay `R27 Fused Mk` (`Zv + Mk`, `674 MiB`, `18.7%` less VRAM) and `1.43×` faster than `R27 EventGate-Sk4` (`890 MiB`), while losing all `> 64`-step credit; against `> 64`-step `Checkpointing BPTT`, `R27` is **`10.6×` faster and `7.23×` smaller** at `L = 65,536`. At `93M B=1`, cross-window `Ephs` is omitted (intra-window `Wphs` active), and full unsketched `Ek` scales as $O(H d_k^3 d)$ (`+3.1 GiB` even for `m_k = 2` on `L6..L7`), motivating rank-factored key traces.
+> - **`Δ = 65,536` Sample Budget, Multi-Entity `>= 16K` Collisions & Blind-Gate SNR**: At `Δ = 65,536` (`2,800` windows = `~2.7` delay cycles), `Regime I` achieves only a partial above-chance lift (`22.22%` `R27`, `27.08%` `Selective 1D SSM` vs `12.5%` chance); in `Regime II` (`9` concurrent writes in $d_k = 8$), cold-start key collisions leave `Δ >= 16,384` unsolved (`14.82% / 11.72%`); without local unsupervised RMS novelty $s_t$, blind-gate cold-start SNR scales as $1/\sqrt{\Delta}$ (`8.75%` online vs `16.25%` replay at `Δ = 4,096`).
+
+### Verify All v3.5 `Theorems R27-1 & R27-2`, `16,384`-Step Survival, Extreme-Horizon Arena & `93M B=1` CUDA-Graph Audits in 10 Seconds (No GPU Needed!)
+
+```bash
+python round27/verify_v3_5_cpu_30s.py
+```
 
 ---
 
@@ -547,6 +598,17 @@ Junghoo Huh directed problem formulation, hardware constraints, benchmark auditi
 ## Citation
 
 ```bibtex
+@misc{huh2026dual_o1_v35,
+  author       = {Junghoo Huh},
+  title        = {Global-Tape-Free Dual-O(1) Complex Fast-Weight Forward RTRL and Radius-1 Cortical Stencils: 93.0M Continual Language Compression, Unconfounded Causal Decomposition, B=1 Resident Organism Scaling up to 2.70B, and Event-Clocked Delayed Credit across 16,384 Steps},
+  year         = {2026},
+  version      = {3.5.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25549123},
+  url          = {https://doi.org/10.5281/zenodo.25549123},
+  howpublished = {\url{https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv}}
+}
+
 @misc{huh2026complex_scaling,
   author       = {Junghoo Huh},
   title        = {Exact O(1) Infinite-Horizon Forward RTRL, 90MB Zero-Autograd enwik8 Continual Compression, One-Way Complex Diodes, and 106.8M WY-CS-FWeProp Scaling Laws},
