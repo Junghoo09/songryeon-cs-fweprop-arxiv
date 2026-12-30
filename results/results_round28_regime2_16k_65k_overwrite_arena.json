@@ -1,0 +1,525 @@
+{
+  "regime": "regime2_associative_overwrite (6 entities, mid-flight overwrite, 16-D amp-3.6 on-event nuisance, 8-way class)",
+  "locked_seeds": [
+    101,
+    102,
+    103
+  ],
+  "chance_baseline_pct": 12.5,
+  "state_scalar_budget_iso": 384,
+  "config_B_and_train_windows_by_delta": {
+    "4096": {
+      "B": 64,
+      "train_windows": 880
+    },
+    "16384": {
+      "B": 64,
+      "train_windows": 1650
+    },
+    "65536": {
+      "B": 48,
+      "train_windows": 2800
+    }
+  },
+  "results_by_delta": {
+    "Delta_16384": {
+      "Frozen_Write_TTT_R28": {
+        "mean_acc_pct": 15.32,
+        "std_acc_pct": 0.77,
+        "seed_accs": [
+          15.15,
+          14.65,
+          16.16
+        ],
+        "mean_train_sec": 15.32,
+        "peak_vram_mib": 96.67,
+        "n_eval_queries_per_seed": 198
+      },
+      "Stateful_TBPTT64_R28": {
+        "mean_acc_pct": 11.62,
+        "std_acc_pct": 3.03,
+        "seed_accs": [
+          8.59,
+          11.62,
+          14.65
+        ],
+        "mean_train_sec": 21.74,
+        "peak_vram_mib": 144.74,
+        "n_eval_queries_per_seed": 198
+      },
+      "Selective_1D_SSM_RTRL_R28_Iso384": {
+        "mean_acc_pct": 20.37,
+        "std_acc_pct": 6.72,
+        "seed_accs": [
+          18.69,
+          14.65,
+          27.78
+        ],
+        "mean_train_sec": 31.26,
+        "peak_vram_mib": 2449.76,
+        "n_eval_queries_per_seed": 198
+      },
+      "SongRyeon_R27_Baseline_Ex": {
+        "mean_acc_pct": 14.48,
+        "std_acc_pct": 2.78,
+        "seed_accs": [
+          17.17,
+          11.62,
+          14.65
+        ],
+        "mean_train_sec": 40.9,
+        "peak_vram_mib": 464.15,
+        "n_eval_queries_per_seed": 198
+      },
+      "SongRyeon_R28_NoAdapt_WD004": {
+        "mean_acc_pct": 13.3,
+        "std_acc_pct": 0.77,
+        "seed_accs": [
+          13.13,
+          14.14,
+          12.63
+        ],
+        "mean_train_sec": 41.14,
+        "peak_vram_mib": 464.15,
+        "n_eval_queries_per_seed": 198
+      },
+      "SongRyeon_R28_OjaTrap_Control": {
+        "mean_acc_pct": 9.77,
+        "std_acc_pct": 1.05,
+        "seed_accs": [
+          8.59,
+          10.61,
+          10.1
+        ],
+        "mean_train_sec": 43.15,
+        "peak_vram_mib": 464.67,
+        "n_eval_queries_per_seed": 198
+      },
+      "SongRyeon_R28_Adapt_WD000": {
+        "mean_acc_pct": 16.5,
+        "std_acc_pct": 2.38,
+        "seed_accs": [
+          14.65,
+          15.66,
+          19.19
+        ],
+        "mean_train_sec": 42.06,
+        "peak_vram_mib": 464.67,
+        "n_eval_queries_per_seed": 198
+      },
+      "SongRyeon_R28_DualSketch_4x4": {
+        "mean_acc_pct": 14.31,
+        "std_acc_pct": 3.79,
+        "seed_accs": [
+          10.61,
+          14.14,
+          18.18
+        ],
+        "mean_train_sec": 42.23,
+        "peak_vram_mib": 273.85,
+        "n_eval_queries_per_seed": 198
+      },
+      "SongRyeon_R28_DualSketch_4x4_VarCalib": {
+        "mean_acc_pct": 14.82,
+        "std_acc_pct": 2.96,
+        "seed_accs": [
+          12.63,
+          18.18,
+          13.64
+        ],
+        "mean_train_sec": 41.86,
+        "peak_vram_mib": 273.85,
+        "n_eval_queries_per_seed": 198
+      },
+      "SongRyeon_R28_Exact": {
+        "mean_acc_pct": 19.19,
+        "std_acc_pct": 1.33,
+        "seed_accs": [
+          17.68,
+          20.2,
+          19.7
+        ],
+        "mean_train_sec": 41.83,
+        "peak_vram_mib": 464.67,
+        "n_eval_queries_per_seed": 198
+      },
+      "Checkpointing_BPTT_R28": {
+        "mean_acc_pct": 15.32,
+        "std_acc_pct": 2.04,
+        "seed_accs": [
+          14.14,
+          14.14,
+          17.68
+        ],
+        "mean_train_sec": 197.38,
+        "peak_vram_mib": 2128.46,
+        "n_eval_queries_per_seed": 198
+      }
+    },
+    "Delta_4096": {
+      "Frozen_Write_TTT_R28": {
+        "mean_acc_pct": 19.47,
+        "std_acc_pct": 5.08,
+        "seed_accs": [
+          17.65,
+          15.55,
+          25.21
+        ],
+        "mean_train_sec": 8.27,
+        "peak_vram_mib": 128.67,
+        "n_eval_queries_per_seed": 238
+      },
+      "Stateful_TBPTT64_R28": {
+        "mean_acc_pct": 14.57,
+        "std_acc_pct": 1.35,
+        "seed_accs": [
+          13.03,
+          15.55,
+          15.13
+        ],
+        "mean_train_sec": 13.3,
+        "peak_vram_mib": 144.74,
+        "n_eval_queries_per_seed": 238
+      },
+      "Selective_1D_SSM_RTRL_R28_Iso384": {
+        "mean_acc_pct": 23.95,
+        "std_acc_pct": 1.68,
+        "seed_accs": [
+          22.27,
+          25.63,
+          23.95
+        ],
+        "mean_train_sec": 17.15,
+        "peak_vram_mib": 2449.76,
+        "n_eval_queries_per_seed": 238
+      },
+      "SongRyeon_R27_Baseline_Ex": {
+        "mean_acc_pct": 65.13,
+        "std_acc_pct": 20.76,
+        "seed_accs": [
+          41.18,
+          76.05,
+          78.15
+        ],
+        "mean_train_sec": 22.63,
+        "peak_vram_mib": 464.15,
+        "n_eval_queries_per_seed": 238
+      },
+      "SongRyeon_R28_OjaTrap_Control": {
+        "mean_acc_pct": 13.87,
+        "std_acc_pct": 3.59,
+        "seed_accs": [
+          10.08,
+          14.29,
+          17.23
+        ],
+        "mean_train_sec": 23.77,
+        "peak_vram_mib": 464.67,
+        "n_eval_queries_per_seed": 238
+      },
+      "SongRyeon_R28_DualSketch_4x4": {
+        "mean_acc_pct": 33.19,
+        "std_acc_pct": 13.93,
+        "seed_accs": [
+          49.16,
+          23.53,
+          26.89
+        ],
+        "mean_train_sec": 23.21,
+        "peak_vram_mib": 273.85,
+        "n_eval_queries_per_seed": 238
+      },
+      "SongRyeon_R28_DualSketch_4x4_VarCalib": {
+        "mean_acc_pct": 32.91,
+        "std_acc_pct": 10.31,
+        "seed_accs": [
+          42.86,
+          33.61,
+          22.27
+        ],
+        "mean_train_sec": 23.28,
+        "peak_vram_mib": 273.85,
+        "n_eval_queries_per_seed": 238
+      },
+      "SongRyeon_R28_Exact": {
+        "mean_acc_pct": 64.14,
+        "std_acc_pct": 7.48,
+        "seed_accs": [
+          58.82,
+          72.69,
+          60.92
+        ],
+        "mean_train_sec": 23.18,
+        "peak_vram_mib": 464.67,
+        "n_eval_queries_per_seed": 238
+      },
+      "Checkpointing_BPTT_R28": {
+        "mean_acc_pct": 37.39,
+        "std_acc_pct": 10.09,
+        "seed_accs": [
+          37.39,
+          27.31,
+          47.48
+        ],
+        "mean_train_sec": 86.97,
+        "peak_vram_mib": 977.38,
+        "n_eval_queries_per_seed": 238
+      }
+    },
+    "Delta_65536": {
+      "Frozen_Write_TTT_R28": {
+        "mean_acc_pct": 9.89,
+        "std_acc_pct": 4.48,
+        "seed_accs": [
+          14.48,
+          9.66,
+          5.52
+        ],
+        "mean_train_sec": 21.33,
+        "peak_vram_mib": 113.03,
+        "n_eval_queries_per_seed": 145
+      },
+      "Stateful_TBPTT64_R28": {
+        "mean_acc_pct": 10.58,
+        "std_acc_pct": 5.35,
+        "seed_accs": [
+          16.55,
+          8.97,
+          6.21
+        ],
+        "mean_train_sec": 22.78,
+        "peak_vram_mib": 124.34,
+        "n_eval_queries_per_seed": 145
+      },
+      "Selective_1D_SSM_RTRL_R28_Iso384": {
+        "mean_acc_pct": 20.0,
+        "std_acc_pct": 1.83,
+        "seed_accs": [
+          21.38,
+          20.69,
+          17.93
+        ],
+        "mean_train_sec": 38.99,
+        "peak_vram_mib": 1852.92,
+        "n_eval_queries_per_seed": 145
+      },
+      "SongRyeon_R27_Baseline_Ex": {
+        "mean_acc_pct": 11.95,
+        "std_acc_pct": 5.57,
+        "seed_accs": [
+          15.17,
+          15.17,
+          5.52
+        ],
+        "mean_train_sec": 62.86,
+        "peak_vram_mib": 363.26,
+        "n_eval_queries_per_seed": 145
+      },
+      "SongRyeon_R28_OjaTrap_Control": {
+        "mean_acc_pct": 7.82,
+        "std_acc_pct": 1.05,
+        "seed_accs": [
+          8.97,
+          6.9,
+          7.59
+        ],
+        "mean_train_sec": 65.6,
+        "peak_vram_mib": 363.65,
+        "n_eval_queries_per_seed": 145
+      },
+      "SongRyeon_R28_DualSketch_4x4": {
+        "mean_acc_pct": 10.11,
+        "std_acc_pct": 5.57,
+        "seed_accs": [
+          15.17,
+          11.03,
+          4.14
+        ],
+        "mean_train_sec": 64.39,
+        "peak_vram_mib": 219.57,
+        "n_eval_queries_per_seed": 145
+      },
+      "SongRyeon_R28_DualSketch_4x4_VarCalib": {
+        "mean_acc_pct": 8.51,
+        "std_acc_pct": 1.05,
+        "seed_accs": [
+          9.66,
+          7.59,
+          8.28
+        ],
+        "mean_train_sec": 64.34,
+        "peak_vram_mib": 219.57,
+        "n_eval_queries_per_seed": 145
+      },
+      "SongRyeon_R28_Exact": {
+        "mean_acc_pct": 10.8,
+        "std_acc_pct": 4.15,
+        "seed_accs": [
+          15.17,
+          10.34,
+          6.9
+        ],
+        "mean_train_sec": 64.28,
+        "peak_vram_mib": 363.64,
+        "n_eval_queries_per_seed": 145
+      },
+      "Checkpointing_BPTT_R28": {
+        "mean_acc_pct": 12.18,
+        "std_acc_pct": 3.11,
+        "seed_accs": [
+          15.17,
+          8.97,
+          12.41
+        ],
+        "mean_train_sec": 118.92,
+        "peak_vram_mib": 3124.19,
+        "n_eval_queries_per_seed": 145
+      }
+    }
+  },
+  "iso_wide_capacity_1536scalars_control_delta16384": {
+    "Selective_1D_SSM_RTRL_Wide_N768_1536": {
+      "mean_acc_pct": 16.67,
+      "std_acc_pct": 5.28,
+      "seed_accs": [
+        22.73,
+        14.14,
+        13.13
+      ],
+      "mean_train_sec": 101.3,
+      "peak_vram_mib": 9588.7,
+      "n_eval_queries_per_seed": 198
+    },
+    "SongRyeon_R28_Wide_DualSketch4x4_1536": {
+      "mean_acc_pct": 11.11,
+      "std_acc_pct": 4.13,
+      "seed_accs": [
+        6.57,
+        14.65,
+        12.12
+      ],
+      "mean_train_sec": 41.72,
+      "peak_vram_mib": 443.93,
+      "n_eval_queries_per_seed": 198
+    },
+    "SongRyeon_R28_Wide_H4_dk16_1536": {
+      "mean_acc_pct": 21.38,
+      "std_acc_pct": 5.85,
+      "seed_accs": [
+        14.65,
+        24.24,
+        25.25
+      ],
+      "mean_train_sec": 50.94,
+      "peak_vram_mib": 2347.99,
+      "n_eval_queries_per_seed": 198
+    }
+  },
+  "supplementary_query_matched_13_75_cycles_tw3520_delta16384": {
+    "Frozen_Write_TTT_R28": {
+      "mean_acc_pct": 15.49,
+      "std_acc_pct": 4.05,
+      "seed_accs": [
+        15.15,
+        11.62,
+        19.7
+      ],
+      "mean_train_sec": 30.77,
+      "peak_vram_mib": 96.67,
+      "n_eval_queries_per_seed": 198
+    },
+    "Selective_1D_SSM_RTRL_R28_Iso384": {
+      "mean_acc_pct": 22.05,
+      "std_acc_pct": 4.58,
+      "seed_accs": [
+        18.69,
+        27.27,
+        20.2
+      ],
+      "mean_train_sec": 64.17,
+      "peak_vram_mib": 2417.76,
+      "n_eval_queries_per_seed": 198
+    },
+    "SongRyeon_R27_Baseline_Ex": {
+      "mean_acc_pct": 62.12,
+      "std_acc_pct": 33.57,
+      "seed_accs": [
+        25.25,
+        90.91,
+        70.2
+      ],
+      "mean_train_sec": 84.7,
+      "peak_vram_mib": 432.15,
+      "n_eval_queries_per_seed": 198
+    },
+    "SongRyeon_R28_OjaTrap_Control": {
+      "mean_acc_pct": 11.79,
+      "std_acc_pct": 2.59,
+      "seed_accs": [
+        9.6,
+        14.65,
+        11.11
+      ],
+      "mean_train_sec": 88.6,
+      "peak_vram_mib": 432.67,
+      "n_eval_queries_per_seed": 198
+    },
+    "SongRyeon_R28_DualSketch_4x4_VarCalib": {
+      "mean_acc_pct": 18.01,
+      "std_acc_pct": 3.21,
+      "seed_accs": [
+        16.16,
+        21.72,
+        16.16
+      ],
+      "mean_train_sec": 86.57,
+      "peak_vram_mib": 241.85,
+      "n_eval_queries_per_seed": 198
+    },
+    "SongRyeon_R28_Exact": {
+      "mean_acc_pct": 97.81,
+      "std_acc_pct": 3.79,
+      "seed_accs": [
+        93.43,
+        100.0,
+        100.0
+      ],
+      "mean_train_sec": 86.45,
+      "peak_vram_mib": 432.67,
+      "n_eval_queries_per_seed": 198
+    },
+    "SongRyeon_R28_NoAdapt_WD004": {
+      "mean_acc_pct": 50.67,
+      "std_acc_pct": 22.19,
+      "seed_accs": [
+        25.25,
+        66.16,
+        60.61
+      ],
+      "mean_train_sec": 86.88,
+      "peak_vram_mib": 432.15,
+      "n_eval_queries_per_seed": 198
+    },
+    "SongRyeon_R28_Adapt_WD000": {
+      "mean_acc_pct": 92.76,
+      "std_acc_pct": 1.77,
+      "seed_accs": [
+        92.93,
+        90.91,
+        94.44
+      ],
+      "mean_train_sec": 87.11,
+      "peak_vram_mib": 432.67,
+      "n_eval_queries_per_seed": 198
+    }
+  },
+  "two_by_two_factorial_anova_tw3520_delta16384": {
+    "cell_AdaptOFF_WD000_R27_pct": 62.12,
+    "cell_AdaptOFF_WD004_pct": 50.67,
+    "cell_AdaptON_WD000_pct": 92.76,
+    "cell_AdaptON_WD004_R28_pct": 97.81,
+    "main_effect_subtractive_adapter_pct_pt": 38.89,
+    "main_effect_content_wd004_pct_pt": -3.2,
+    "interaction_synergy_pct_pt": 8.25
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "round": "R29_Camp8_Step1_FP64_Proofs",
+  "device": "NVIDIA GeForce RTX 5080",
+  "overall_max_rtrl_vs_autograd_bptt_abs_err_fp64": 9.103828801926284e-15,
+  "all_fp64_gates_passed_lt_1e13": true,
+  "gate0_naive_pairwise_3d_gravity_falsification": {
+    "d": 64,
+    "num_weight_particles_N": 4096,
+    "pairwise_interactions_N2_eq_d4": 16777216,
+    "matvec_macs_d2": 4096,
+    "theoretical_pair_to_matvec_ratio_d64": 4096,
+    "theoretical_pair_to_matvec_ratio_d1024": 1048576,
+    "rtx5080_fp64_step_ms": {
+      "naive_pairwise_3d_gravity_ms": 8.6377,
+      "matvec_d64_ms": 0.02577,
+      "batch64_gemm_d64_ms": 0.02699,
+      "measured_time_ratio_vs_matvec": 335.22,
+      "measured_time_ratio_vs_batch64_gemm": 320.03
+    },
+    "gravitational_collapse_50steps": {
+      "initial_matrix_rank": 64,
+      "initial_erank": 50.834275,
+      "initial_sigma_max": 18.131675,
+      "initial_sigma_min": 0.011051,
+      "step50_matrix_rank": 57,
+      "step50_erank": 1.0,
+      "step50_sigma_max": 11.793074,
+      "step50_sigma_min": 0.0,
+      "trajectory": [
+        {
+          "step": 0,
+          "erank": 50.834275,
+          "matrix_rank": 64,
+          "cloud_rms_radius": 1.738777
+        },
+        {
+          "step": 10,
+          "erank": 49.294718,
+          "matrix_rank": 64,
+          "cloud_rms_radius": 0.49070874
+        },
+        {
+          "step": 20,
+          "erank": 25.459766,
+          "matrix_rank": 64,
+          "cloud_rms_radius": 0.03331227
+        },
+        {
+          "step": 30,
+          "erank": 1.968869,
+          "matrix_rank": 64,
+          "cloud_rms_radius": 0.00201401
+        },
+        {
+          "step": 40,
+          "erank": 1.000136,
+          "matrix_rank": 64,
+          "cloud_rms_radius": 2.5e-07
+        },
+        {
+          "step": 50,
+          "erank": 1.0,
+          "matrix_rank": 57,
+          "cloud_rms_radius": 0.0
+        }
+      ],
+      "verdict": "REJECTED_AS_PREDICTED (O(d^4) compute blowup + Rank-1 Gravitational Collapse erank -> 1.0000)"
+    }
+  },
+  "equal_budget_rank_and_erank_audit_fp64": {
+    "compression_8x_d64x64": {
+      "Full_Dense_64x64": {
+        "num_params": 4096,
+        "compression_ratio_x": 1.0,
+        "matrix_rank_fp64": 64,
+        "full_rank_pct": 100.0,
+        "erank_fp64": 51.7277,
+        "sigma_max": 1.981744,
+        "sigma_min": 0.00782291
+      },
+      "Flat_LoRA_r4": {
+        "num_params": 512,
+        "compression_ratio_x": 8.0,
+        "matrix_rank_fp64": 4,
+        "full_rank_pct": 6.25,
+        "erank_fp64": 3.9013,
+        "sigma_max": 5.956074,
+        "sigma_min": 0.0
+      },
+      "Pure_GreenMesh_NoRidge_22x23": {
+        "num_params": 506,
+        "compression_ratio_x": 8.095,
+        "matrix_rank_fp64": 22,
+        "full_rank_pct": 34.38,
+        "erank_fp64": 17.5473,
+        "sigma_max": 3.104672,
+        "sigma_min": 0.0
+      },
+      "R29_1A_3D_ScreenedGravity_M1": {
+        "num_params": 513,
+        "compression_ratio_x": 7.984,
+        "matrix_rank_fp64": 64,
+        "full_rank_pct": 100.0,
+        "erank_fp64": 23.6081,
+        "sigma_max": 7.14578,
+        "sigma_min": 0.01590828
+      },
+      "R29_1B_3D_ElasticGreenRidge_19x20_plus_2d": {
+        "num_params": 508,
+        "compression_ratio_x": 8.063,
+        "matrix_rank_fp64": 64,
+        "full_rank_pct": 100.0,
+        "erank_fp64": 48.0874,
+        "sigma_max": 2.74043,
+        "sigma_min": 0.01783693
+      },
+      "green_operator_conditioning": {
+        "k22": {
+          "d": 64,
+          "k": 22,
+          "tau": 8.4628,
+          "raw_green_cond": 6.7105,
+          "stabilized_green_cond": 1.0,
+          "orthonormality_max_err_fp64": 1.3299654830806336e-15
+        },
+        "k19": {
+          "d": 64,
+          "k": 19,
+          "tau": 11.3463,
+          "raw_green_cond": 7.0643,
+          "stabilized_green_cond": 1.0,
+          "orthonormality_max_err_fp64": 1.0015317568334847e-15
+        }
+      }
+    },
+    "compression_16x_d128x128": {
+      "Flat_LoRA_r4_128x128": {
+        "num_params": 1024,
+        "compression_ratio_x": 16.0,
+        "matrix_rank_fp64": 4,
+        "full_rank_pct": 3.12,
+        "erank_fp64": 3.9565,
+        "sigma_max": 6.772648,
+        "sigma_min": 0.0
+      },
+      "R29_1A_3D_ScreenedGravity_M1_128x128": {
+        "num_params": 1025,
+        "compression_ratio_x": 15.984,
+        "matrix_rank_fp64": 128,
+        "full_rank_pct": 100.0,
+        "erank_fp64": 28.9784,
+        "sigma_max": 10.129805,
+        "sigma_min": 0.00024791
+      },
+      "R29_1B_3D_ElasticGreenRidge_27x28_plus_2d_128x128": {
+        "num_params": 1012,
+        "compression_ratio_x": 16.19,
+        "matrix_rank_fp64": 128,
+        "full_rank_pct": 100.0,
+        "erank_fp64": 93.351,
+        "sigma_max": 3.658896,
+        "sigma_min": 0.00603654
+      },
+      "green_operator_conditioning_d128_k27": {
+        "d": 128,
+        "k": 27,
+        "tau": 22.4746,
+        "raw_green_cond": 7.2919,
+        "stabilized_green_cond": 1.0,
+        "orthonormality_max_err_fp64": 1.5543122344752192e-15
+      }
+    },
+    "compression_16x_d64x64": {
+      "Flat_LoRA_r2_64x64": {
+        "num_params": 256,
+        "compression_ratio_x": 16.0,
+        "matrix_rank_fp64": 2,
+        "full_rank_pct": 3.12,
+        "erank_fp64": 1.9851,
+        "sigma_max": 6.795092,
+        "sigma_min": 0.0
+      },
+      "R29_1A_Tied3DCoord_64x64": {
+        "num_params": 257,
+        "compression_ratio_x": 15.938,
+        "matrix_rank_fp64": 64,
+        "full_rank_pct": 100.0,
+        "erank_fp64": 25.6757,
+        "sigma_max": 7.170261,
+        "sigma_min": 0.02375575
+      },
+      "R29_1B_3D_ElasticGreenRidge_11x11_plus_2d_64x64": {
+        "num_params": 249,
+        "compression_ratio_x": 16.45,
+        "matrix_rank_fp64": 64,
+        "full_rank_pct": 100.0,
+        "erank_fp64": 47.2005,
+        "sigma_max": 3.453203,
+        "sigma_min": 0.00046289
+      }
+    }
+  },
+  "theorem_r29_1a_3d_screened_gravity_forward_rtrl_fp64": {
+    "coupled_complex_with_subtractive_adapter": {
+      "forward_y_max_abs_err_fp64": 8.881784197001252e-16,
+      "max_3d_param_grad_abs_err_fp64": 9.103828801926284e-15,
+      "max_all_param_grad_abs_err_fp64": 9.103828801926284e-15,
+      "per_3d_param_max_abs_err_fp64": {
+        "Wq.X": 1.7763568394002505e-15,
+        "Wq.Y": 1.3322676295501878e-15,
+        "Wq.q": 3.1086244689504383e-15,
+        "Wq.s": 4.6629367034256575e-15,
+        "Wq.raw_ell": 1.3322676295501878e-15,
+        "Wk.X": 1.7763568394002505e-15,
+        "Wk.Y": 2.1094237467877974e-15,
+        "Wk.q": 9.103828801926284e-15,
+        "Wk.s": 7.993605777301127e-15,
+        "Wk.raw_ell": 2.6645352591003757e-15,
+        "Wv.X": 1.7763568394002505e-15,
+        "Wv.Y": 1.9984014443252818e-15,
+        "Wv.q": 4.440892098500626e-15,
+        "Wv.s": 4.884981308350689e-15,
+        "Wv.raw_ell": 1.1102230246251565e-15,
+        "Wphs.X": 1.1102230246251565e-15,
+        "Wphs.Y": 1.1102230246251565e-15,
+        "Wphs.q": 5.329070518200751e-15,
+        "Wphs.s": 5.773159728050814e-15,
+        "Wphs.raw_ell": 2.3314683517128287e-15
+      },
+      "per_aux_param_max_abs_err_fp64": {
+        "Wphi": 2.4424906541753444e-15,
+        "bphi": 2.220446049250313e-15,
+        "Wb": 4.440892098500626e-15,
+        "bb": 4.6629367034256575e-15
+      }
+    },
+    "decoupled_complex_raw_input": {
+      "forward_y_max_abs_err_fp64": 8.881784197001252e-16,
+      "max_3d_param_grad_abs_err_fp64": 8.215650382226158e-15,
+      "max_all_param_grad_abs_err_fp64": 8.215650382226158e-15,
+      "per_3d_param_max_abs_err_fp64": {
+        "Wq.X": 9.43689570931383e-16,
+        "Wq.Y": 1.1102230246251565e-15,
+        "Wq.q": 4.107825191113079e-15,
+        "Wq.s": 6.661338147750939e-15,
+        "Wq.raw_ell": 2.220446049250313e-16,
+        "Wk.X": 1.5543122344752192e-15,
+        "Wk.Y": 1.7763568394002505e-15,
+        "Wk.q": 5.329070518200751e-15,
+        "Wk.s": 6.8833827526759706e-15,
+        "Wk.raw_ell": 3.1086244689504383e-15,
+        "Wv.X": 1.3322676295501878e-15,
+        "Wv.Y": 1.4432899320127035e-15,
+        "Wv.q": 3.9968028886505635e-15,
+        "Wv.s": 8.215650382226158e-15,
+        "Wv.raw_ell": 1.7763568394002505e-15,
+        "Wphs.X": 8.049116928532385e-16,
+        "Wphs.Y": 1.3322676295501878e-15,
+        "Wphs.q": 5.329070518200751e-15,
+        "Wphs.s": 5.773159728050814e-15,
+        "Wphs.raw_ell": 1.9984014443252818e-15
+      },
+      "per_aux_param_max_abs_err_fp64": {
+        "Wphi": 1.9984014443252818e-15,
+        "bphi": 3.552713678800501e-15,
+        "Wb": 3.552713678800501e-15,
+        "bb": 7.771561172376096e-16,
+        "We": 1.9984014443252818e-15,
+        "be": 1.9984014443252818e-15
+      }
+    }
+  },
+  "theorem_r29_1b_3d_elastic_green_ridge_anchor_rtrl_fp64": {
+    "square_24x24": {
+      "shape_tested": "d_out=24 x d_in=24 (anchor k_L=7 x k_R=6)",
+      "forward_y_max_abs_err_fp64": 1.7763568394002505e-15,
+      "max_anchor_ridge_param_grad_abs_err_fp64": 5.329070518200751e-15,
+      "max_all_param_grad_abs_err_fp64": 6.661338147750939e-15,
+      "per_anchor_ridge_param_max_abs_err_fp64": {
+        "Wq.P": 3.9968028886505635e-15,
+        "Wq.g1": 2.220446049250313e-15,
+        "Wq.g2": 1.7763568394002505e-15,
+        "Wk.P": 5.329070518200751e-15,
+        "Wk.g1": 3.552713678800501e-15,
+        "Wk.g2": 2.6645352591003757e-15,
+        "Wv.P": 2.4424906541753444e-15,
+        "Wv.g1": 1.4432899320127035e-15,
+        "Wv.g2": 1.3877787807814457e-15,
+        "Wphs.P": 3.9968028886505635e-15,
+        "Wphs.g1": 2.1094237467877974e-15,
+        "Wphs.g2": 2.6645352591003757e-15
+      },
+      "per_aux_param_max_abs_err_fp64": {
+        "Wphi": 3.552713678800501e-15,
+        "bphi": 1.7763568394002505e-15,
+        "Wb": 6.661338147750939e-15,
+        "bb": 2.886579864025407e-15
+      }
+    },
+    "rectangular_tall_24x17": {
+      "shape_tested": "d_out=24 x d_in=17 (anchor k_L=7 x k_R=6)",
+      "forward_y_max_abs_err_fp64": 1.1102230246251565e-15,
+      "max_anchor_ridge_param_grad_abs_err_fp64": 3.9968028886505635e-15,
+      "max_all_param_grad_abs_err_fp64": 3.9968028886505635e-15,
+      "per_anchor_ridge_param_max_abs_err_fp64": {
+        "Wq.P": 2.4424906541753444e-15,
+        "Wq.g1": 1.7763568394002505e-15,
+        "Wq.g2": 1.1102230246251565e-15,
+        "Wk.P": 3.552713678800501e-15,
+        "Wk.g1": 2.4424906541753444e-15,
+        "Wk.g2": 2.220446049250313e-15,
+        "Wv.P": 3.9968028886505635e-15,
+        "Wv.g1": 2.220446049250313e-15,
+        "Wv.g2": 1.9984014443252818e-15,
+        "Wphs.P": 3.552713678800501e-15,
+        "Wphs.g1": 1.4432899320127035e-15,
+        "Wphs.g2": 9.992007221626409e-16
+      },
+      "per_aux_param_max_abs_err_fp64": {
+        "Wphi": 3.1086244689504383e-15,
+        "bphi": 1.1102230246251565e-15,
+        "Wb": 3.1086244689504383e-15,
+        "bb": 2.220446049250313e-15
+      }
+    },
+    "rectangular_wide_16x23": {
+      "shape_tested": "d_out=16 x d_in=23 (anchor k_L=7 x k_R=6)",
+      "forward_y_max_abs_err_fp64": 1.9984014443252818e-15,
+      "max_anchor_ridge_param_grad_abs_err_fp64": 4.440892098500626e-15,
+      "max_all_param_grad_abs_err_fp64": 4.440892098500626e-15,
+      "per_anchor_ridge_param_max_abs_err_fp64": {
+        "Wq.P": 4.440892098500626e-15,
+        "Wq.g1": 1.7763568394002505e-15,
+        "Wq.g2": 1.3322676295501878e-15,
+        "Wk.P": 4.440892098500626e-15,
+        "Wk.g1": 1.7763568394002505e-15,
+        "Wk.g2": 1.3322676295501878e-15,
+        "Wv.P": 3.552713678800501e-15,
+        "Wv.g1": 1.3322676295501878e-15,
+        "Wv.g2": 2.220446049250313e-15,
+        "Wphs.P": 2.886579864025407e-15,
+        "Wphs.g1": 3.1086244689504383e-15,
+        "Wphs.g2": 3.1086244689504383e-15
+      },
+      "per_aux_param_max_abs_err_fp64": {
+        "Wphi": 3.552713678800501e-15,
+        "bphi": 1.1102230246251565e-15,
+        "Wb": 2.6645352591003757e-15,
+        "bb": 2.6645352591003757e-15
+      }
+    }
+  }
+}

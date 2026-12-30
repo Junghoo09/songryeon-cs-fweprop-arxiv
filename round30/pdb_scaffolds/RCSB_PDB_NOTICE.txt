@@ -1,0 +1,2 @@
+Experimental macromolecular coordinate files pdb_00001ubq.cif (1UBQ, Vijay-Kumar et al. 1987) and pdb_00004ake.cif (4AKE, Muller et al. 1996) retrieved from RCSB Protein Data Bank.
+Usage policy: https://www.rcsb.org/pages/usage-policy

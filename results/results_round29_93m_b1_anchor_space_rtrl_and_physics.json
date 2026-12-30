@@ -1,0 +1,201 @@
+{
+  "round": "R29B_Camp8_93M_B1_AnchorSpace_RTRL_CUDAGraph_and_Track2_Physics",
+  "gpu_name": "NVIDIA GeForce RTX 5080",
+  "spec": "8L, d=1024, H=16 (8 real + 8 complex), dk=64, B=1, W=64",
+  "zero_autograd_enforced": true,
+  "idle_watts": 40.38,
+  "modes_93m_b1_w64": {
+    "1_R28_Dense_All8Layer_DualSketch_2x4_CUDAGraph": {
+      "peak_vram_mib": 1058.0,
+      "steps_measured": 110,
+      "tokens_measured": 7040,
+      "elapsed_sec": 3.132,
+      "ms_per_tok": 0.4449,
+      "tok_per_sec": 2247.5,
+      "mean_watts": 177.95,
+      "dynamic_watts": 137.57,
+      "peak_watts": 193.16,
+      "gross_mj_per_tok": 79.1762,
+      "dynamic_mj_per_tok": 61.2085,
+      "power_samples": 104,
+      "total_parameters": 92984448,
+      "qkv_core_parameters": 25165824,
+      "cudagraph_reserved_pool_mib": 1162.0,
+      "persistent_live_mib": 802.28,
+      "rtrl_trace_mib": 432.19,
+      "key_rtrl_trace_mib": 192.0,
+      "active_key_rtrl_layers": 8
+    },
+    "2_R29_1A_3D_ScreenedGravity_All8Layer_CUDAGraph": {
+      "peak_vram_mib": 1025.04,
+      "steps_measured": 89,
+      "tokens_measured": 5696,
+      "elapsed_sec": 3.118,
+      "ms_per_tok": 0.5475,
+      "tok_per_sec": 1826.6,
+      "mean_watts": 188.11,
+      "dynamic_watts": 147.72,
+      "peak_watts": 199.78,
+      "gross_mj_per_tok": 102.9843,
+      "dynamic_mj_per_tok": 80.8757,
+      "power_samples": 103,
+      "total_parameters": 68211888,
+      "qkv_core_parameters": 393264,
+      "cudagraph_reserved_pool_mib": 1266.0,
+      "persistent_live_mib": 741.29,
+      "rtrl_trace_mib": 432.19,
+      "key_rtrl_trace_mib": 192.0,
+      "active_key_rtrl_layers": 8
+    },
+    "3a_R29_1B_3D_ElasticGreenRidge_k128_AnchorRTRL_CUDAGraph": {
+      "peak_vram_mib": 752.18,
+      "steps_measured": 120,
+      "tokens_measured": 7680,
+      "elapsed_sec": 3.207,
+      "ms_per_tok": 0.4175,
+      "tok_per_sec": 2395.0,
+      "mean_watts": 154.11,
+      "dynamic_watts": 113.72,
+      "peak_watts": 167.0,
+      "gross_mj_per_tok": 64.3464,
+      "dynamic_mj_per_tok": 47.4848,
+      "power_samples": 106,
+      "total_parameters": 68260992,
+      "qkv_core_parameters": 442368,
+      "cudagraph_reserved_pool_mib": 934.0,
+      "persistent_live_mib": 539.97,
+      "rtrl_trace_mib": 231.19,
+      "key_rtrl_trace_mib": 30.0,
+      "active_key_rtrl_layers": 8
+    },
+    "3b_R29_1B_3D_ElasticGreenRidge_k64_AnchorRTRL_CUDAGraph": {
+      "peak_vram_mib": 735.4,
+      "steps_measured": 119,
+      "tokens_measured": 7616,
+      "elapsed_sec": 3.179,
+      "ms_per_tok": 0.4175,
+      "tok_per_sec": 2395.5,
+      "mean_watts": 152.07,
+      "dynamic_watts": 111.69,
+      "peak_watts": 165.3,
+      "gross_mj_per_tok": 63.4814,
+      "dynamic_mj_per_tok": 46.6235,
+      "power_samples": 105,
+      "total_parameters": 67966080,
+      "qkv_core_parameters": 147456,
+      "cudagraph_reserved_pool_mib": 916.0,
+      "persistent_live_mib": 523.34,
+      "rtrl_trace_mib": 216.19,
+      "key_rtrl_trace_mib": 18.0,
+      "active_key_rtrl_layers": 8
+    }
+  },
+  "enwik8_b1_cudagraph_400step_learning": {
+    "1_R28_Dense_All8Layer_DualSketch_2x4_CUDAGraph": {
+      "step0_bpb": 8.6235,
+      "first_100_bpb": 4.318,
+      "mid_100_bpb": 3.6164,
+      "last_100_bpb": 3.4525,
+      "bpb_improvement_first_to_last100": 0.8655,
+      "step0_to_last100_bpb_gain": 5.171,
+      "wall_sec_400steps": 11.603
+    },
+    "2_R29_1A_3D_ScreenedGravity_All8Layer_CUDAGraph": {
+      "step0_bpb": 8.6056,
+      "first_100_bpb": 4.4178,
+      "mid_100_bpb": 3.7447,
+      "last_100_bpb": 3.5288,
+      "bpb_improvement_first_to_last100": 0.889,
+      "step0_to_last100_bpb_gain": 5.0768,
+      "wall_sec_400steps": 14.176
+    },
+    "3a_R29_1B_3D_ElasticGreenRidge_k128_AnchorRTRL_CUDAGraph": {
+      "step0_bpb": 8.6768,
+      "first_100_bpb": 4.4085,
+      "mid_100_bpb": 3.6392,
+      "last_100_bpb": 3.4328,
+      "bpb_improvement_first_to_last100": 0.9757,
+      "step0_to_last100_bpb_gain": 5.244,
+      "wall_sec_400steps": 10.984
+    },
+    "3b_R29_1B_3D_ElasticGreenRidge_k64_AnchorRTRL_CUDAGraph": {
+      "step0_bpb": 8.6924,
+      "first_100_bpb": 4.4106,
+      "mid_100_bpb": 3.6886,
+      "last_100_bpb": 3.4737,
+      "bpb_improvement_first_to_last100": 0.9369,
+      "step0_to_last100_bpb_gain": 5.2187,
+      "wall_sec_400steps": 10.879
+    }
+  },
+  "track2_analog_resistive_mesh_physics_ledger": {
+    "digital_gpu_rtx5080_measured_comparison": {
+      "1_R28_Dense_DualSketch_2x4": {
+        "qkv_plus_rtrl_flops_per_tok_est": 808452096,
+        "tok_per_sec": 2247.5,
+        "mean_watts": 177.95,
+        "gross_mj_per_tok": 79.1762,
+        "dynamic_mj_per_tok": 61.2085,
+        "peak_vram_mib": 1058.0
+      },
+      "2_R29_1A_3D_ScreenedGravity_M2": {
+        "qkv_plus_3dkernel_rtrl_flops_per_tok_est": 841482240,
+        "digital_bottleneck_diagnosis": "Materializes six 1024x1024 FP32 pairwise 3D distance/force kernels (24 MiB non-Tensor-Core rsqrt/K^3 traffic) per layer",
+        "tok_per_sec": 1826.6,
+        "mean_watts": 188.11,
+        "gross_mj_per_tok": 102.9843,
+        "dynamic_mj_per_tok": 80.8757,
+        "peak_vram_mib": 1025.04
+      },
+      "3a_R29_1B_3D_ElasticGreenRidge_k128": {
+        "qkv_plus_anchor_rtrl_flops_per_tok_est": 121372672,
+        "qkv_gemm_flop_reduction_vs_dense_x": 5.428,
+        "tok_per_sec": 2395.0,
+        "speedup_vs_r28_dense_x": 1.066,
+        "speedup_vs_r29_1a_3d_gravity_x": 1.311,
+        "mean_watts": 154.11,
+        "gross_mj_per_tok": 64.3464,
+        "dynamic_mj_per_tok": 47.4848,
+        "peak_vram_mib": 752.18,
+        "vram_saved_vs_r28_dense_mib": 305.82
+      },
+      "3b_R29_1B_3D_ElasticGreenRidge_k64": {
+        "tok_per_sec": 2395.5,
+        "speedup_vs_r28_dense_x": 1.066,
+        "gross_mj_per_tok": 63.4814,
+        "dynamic_mj_per_tok": 46.6235,
+        "peak_vram_mib": 735.4,
+        "vram_saved_vs_r28_dense_mib": 322.6
+      }
+    },
+    "analog_2d_rram_cmos_mesh_kcl_relaxation": {
+      "technology_node_assumption": "Conservative 28nm / 65nm RRAM-CMOS passive resistive tension grid",
+      "device_parameters": {
+        "R_link_kohm": 50.0,
+        "C_node_ff": 2.0,
+        "V_dd_volts": 0.8,
+        "V_sig_rms_volts": 0.22,
+        "N_nodes_per_sheet": 1024,
+        "k_anchor_pins": 128
+      },
+      "o1_rc_settling_latency": {
+        "single_hop_rc_ps": 100.0,
+        "pinned_1d_string_99p9_settling_ns": 4.067,
+        "pinned_2d_folded_32x32_99p9_settling_ns": 0.931,
+        "conservative_full_cycle_with_dac_driver_ns": 7.067,
+        "digital_solver_iterations_required": 0
+      },
+      "energy_breakdown_with_mandatory_adc_dac_boundary": {
+        "pure_kcl_mesh_capacitive_plus_ohmic_per_op_pj": 1.9103,
+        "dac_8bit_conversions_per_layer_tok": 1536,
+        "sar_adc_8bit_conversions_per_layer_tok": 3584,
+        "dac_drive_energy_per_layer_tok_pj": 1843.2,
+        "sar_adc_readout_energy_per_layer_tok_pj": 22937.6,
+        "total_mixed_signal_qkv_per_layer_tok_nj": 25.5257,
+        "adc_dac_boundary_share_of_total_pct": 97.08,
+        "full_8layer_online_fwd_bwd_qkv_mixed_signal_uj_per_tok": 0.6126,
+        "honest_engineering_note": "8-bit ADC/DAC conversion dominates pure KCL mesh relaxation by >33.3x (97.1% of mixed-signal QKV energy); even with full ADC/DAC conversion at every layer boundary, 8-layer online QKV tension projection consumes ~0.613 uJ/tok (< 0.001 mJ/tok)."
+      }
+    }
+  }
+}

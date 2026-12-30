@@ -1,13 +1,14 @@
-# Global-Tape-Free Dual-`O(1)` Complex Fast-Weight Forward RTRL and Radius-1 Cortical Stencils: Event-Clocked `16,384`-Step Delayed Credit (`Theorem R27-1`), `93.0M B = 1` `2,871 tok/s` CUDA-Graph Online Learning, `2.70B` Resident Scale Ladder, and Unified English v3.5 Preprint
+# Global-Tape-Free Dual-`O(1)` Complex Fast-Weight Forward RTRL and Radius-1 Cortical Stencils: All-Layer Dual-Sketched Key RTRL (`1,058 MiB`), `16,384`-Step Overwrite Phase Transition (`97.81%`), 3D Elastic Green-Anchor Tension (`735 MiB`), Real Protein-Folded (`1UBQ/4AKE`) Continual Learning (`3.4055 BPB`), and Unified English v3.6 Preprint
 
-*(Includes **Unified English v3.5 Preprint [`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)**, v3.5 Event-Clocked `Δ = 16,384` [`82.32%`, `0` Replay] & `93.0M B=1` `13.9×` CUDA-Graph Acceleration [`2,871 tok/s`, `50.9 mJ/tok`, Unconfounded `BF16-Lion` Controls], v3.4 `B=1` `2.70B` Scale Ladder & `Theorems R26-1/2`, v3.3 `93.0M` `90MB enwik8` [`1.4507 BPB`] & `Control B`, v3.2 `1-Hop` Stencil, v3.1 `L=836` [`95.52%`], v3.0 `106.8M` Scaling Law, v2 & v1 Archive)*
+*(Includes **Unified English v3.6 Preprint [`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)**, v3.6 All-8-Layer Dual-Sketched Key RTRL [`1,058 MiB / 2,260 tok/s`], `Regime II Δ = 16,384` `2×2` Phase Transition [`97.81%`, `+38.89%p` Adapter Main Effect], 3D Elastic Green-Anchor Tension [`735–752 MiB`, `-0.1425 BPB` vs `Flat LoRA`] & Real Experimental PDB `1UBQ/4AKE` 3D Folded Kirchhoff Allosteric RTRL [`93M B=1` Record `3.4055 BPB` @ `757 MiB, 2,382 tok/s`], v3.5 Event-Clocked `Δ = 16,384` [`82.32%`] & `13.9×` CUDA-Graph [`2,871 tok/s`], v3.4 `B=1` `2.70B` Scale Ladder, v3.3 `93.0M` `90MB enwik8` [`1.4507 BPB`] & `Control B`, v3.2 `1-Hop`, v3.1 `L=836` [`95.52%`], v3.0 `106.8M` Scaling Law, v2 & v1 Archive)*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549123.svg)](https://doi.org/10.5281/zenodo.25549123)
 [![v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
 [![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
 
 **Author:** Junghoo Huh (Independent Researcher)  
-**Unified English v3.5 Preprint (Dec 29, 2026):** **[`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)** (6 pp., Consolidating Rounds 21–27) · **v3.5 Monograph:** [`paper/technical_report_r27_ko.pdf`](paper/technical_report_r27_ko.pdf) (Korean R27 Camp 6 Monograph)  
+**Unified English v3.6 Preprint (Dec 31, 2026):** **[`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)** (Consolidating Rounds 21–30) · **v3.6 Monograph:** **[`paper/technical_report_r28_r30_ko.pdf`](paper/technical_report_r28_r30_ko.pdf)** (Korean R28–R30 Camps 7–9 Monograph: Dual-Sketched All-Layer Key RTRL, 3D Green-Anchor Tension, & Real `1UBQ/4AKE` Protein-Folded Allosteric RTRL)  
+**v3.5 Monograph (Dec 29, 2026):** [`paper/technical_report_r27_ko.pdf`](paper/technical_report_r27_ko.pdf) (Korean R27 Camp 6 Monograph: Event-Clocked `16K` Delayed Credit & `93M B=1` `13.9×` CUDA-Graph)  
 **v3.4 Monograph (Dec 28, 2026):** [`paper/technical_report_r26_ko.pdf`](paper/technical_report_r26_ko.pdf) (Korean R26 Existence-Boundary Monograph: `Theorems R26-1 & R26-2`, `B = 1` `663.8 MiB` / `2.70B` Online Scale Ladder, Delayed Credit vs `Online LRU`, & `5B` Functional Will)  
 **v3.3 Monograph (Dec 28, 2026):** [`paper/technical_report_r25_ko.pdf`](paper/technical_report_r25_ko.pdf) (Korean R25 & Control-B Monograph: `93.0M` Dual-`O(1)` `1.4507 BPB` & `Stateful TBPTT-96` Causal Decomposition)  
 **v3.2 Monograph (Dec 28, 2026):** [`paper/technical_report_r24_ko.pdf`](paper/technical_report_r24_ko.pdf) (Korean R24 Monograph: `O(1)` 1-Hop Cortical Stencil & 90MB `enwik8` Stateless `BP-96` Overtake)  
@@ -18,6 +19,51 @@
 **Permanent DOI (Zenodo / CERN):** Concept DOI [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123) (v1 DOI: [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124))
 
 ![Continuity Intelligence Architecture & Mixed-Signal Physical Boundary](assets/hero_continuity_intelligence.png)
+
+---
+
+## What's New in v3.6 (2026-12-31) — All-8-Layer Dual-Sketched Key RTRL (`1,058 MiB / 2,260 tok/s`), `Regime II Δ = 16,384` `2×2` Phase Transition (`97.81%`), 3D Elastic Green-Anchor Tension (`735–752 MiB`), and Real Protein-Folded (`1UBQ/4AKE`) Allosteric Forward RTRL (`3.4055 BPB`)
+
+**v3.6 (`Rounds 28–30 / Camps 7–9`)** executes three chained adversarial research camps under pre-registered numerical predictions (`Player ≠ Referee`, `<Gachi-Teullim>` discipline—recording pre-registered misses verbatim without retroactive edits):
+
+1. **Camp 7 (`Round 28`: `Theorem R28-1` All-8-Layer Dual-Sketched Key RTRL & `Theorem R28-2` `16,384`-Step Multi-Entity Overwrite Phase Transition)**:
+   - **Eliminating the `+3.1 GiB` Key-RTRL Bottleneck (`round28/verify_r28_dual_sketched_key_and_whitening_fp64.py`, `round28/r28b_93m_b1_all8layer_dualsketch_cudagraph.py`)**: Pre-contracting output sketch $U_A \in \mathbb{R}^{m_A \times d_k}$ through the Householder key normalization Jacobian eliminates the 7D intermediate tensor (`FP64` discrepancy `1.01e-16`), guarantees unbiased $\mathbb{E}[\widehat{g}_{W_k}] = g_{W_k}^{\text{exact}}$, and matches `100%` `FP64` Autograd BPTT at full rank to **`7.55e-15`**. Activating Key RTRL across **all 8 layers (`8/8`)** of `93.0M B = 1` cuts VRAM **`3.79×`** (`4,011.54 → 1,058.00 MiB`), accelerates `CUDAGraph` **`1.88×`** (`1,200.7 → 2,259.6 tok/s`, `78.07 mJ/tok`), and improves 400-step `enwik8` online adaptation to **`3.4372 BPB`** (vs. `3.4573` `R27 Top2-Ek`, `3.4778` `Mk`).
+   - **`Oja Trap` Proof, Pre-Registered `tw = 1,650` Honest Miss (`19.19%`), & Post-Hoc `tw = 3,520 (13.75×Δ)` `2×2` Factorial Resolution (`round28/r28a_regime2_16k_65k_overwrite_arena.py`)**: Because 16-D transient on-event nuisance variance exceeds 8-D class variance ($\lambda_{\text{nuis}} = 0.810 > \lambda_{\text{cls}} = 0.451$), rank-8 linear Oja whitening captures `63.44%` nuisance and destroys `97.30%` of class signal (`9.77%` at `16K`). Under our pre-registered `tw = 1,650` budget (`6.45×Δ` delay cycles), our `71.0%` point prediction **honestly failed at `19.19 ± 1.33%`** (replay `Checkpointing BPTT` stride-28 also failed at `15.32%`). Matching `Δ = 4,096`'s `13.75×Δ` cycle budget (`tw = 3,520`, `0%` replay, `432.67 MiB`) triggered a sharp phase transition: a complete 3-seed `2×2` factorial audit proves `Theorem R28-2` (`GateSeparatedSubtractiveAdapter`) delivers a **`+38.89%p` pure causal main effect** (`Adapt OFF/WD 0.00 = 62.12 ± 33.57%`, `Adapt OFF/WD 0.04 = 50.67 ± 22.19%`, `Adapt ON/WD 0.00 = 92.76 ± 1.77%`, **`R28-Exact Adapt ON/WD 0.04 = 97.81 ± 3.79%`**), crushing equal-state `Selective 1D SSM RTRL` (`384` scalars, `2,418 MiB`, **`22.05 ± 4.58%`**).
+
+![Figure 16: Theorem R28-1 FP64 Unbiased Dual-Sketch Convergence & 93.0M All-8-Layer CUDAGraph Telemetry](assets/fig16_r28_all8_dualsketch_93m_b1.png)
+
+![Figure 17: Theorem R28-2 Oja Trap Proof, Pre-Registered Honest Miss, and 2x2 Cycle-Matched 97.81% Phase Transition](assets/fig17_r28_regime2_16k_phase_transition_and_ojatrap.png)
+
+2. **Camp 8 (`Round 29`: 3D Pairwise Gravity Falsification vs. `Theorem R29-1B` Matrix-Free 3D Elastic Green-Anchor Tension Forward RTRL)**:
+   - **`Gate-0` & `FP64` Proofs (`round29/verify_r29_3d_tension_rtrl_fp64.py`)**: Naive pairwise 3D Newtonian gravity among $N = d^2$ weight particles explodes to $O(d^4)$ (`335.2×` slower than `GEMM` at `d = 64`) and collapses effective rank from `50.83 → 1.0000` in 50 unanchored steps. While 3D screened-gravity neuron coordinates (`Theorem R29-1A`, `FP64` error **`9.10e-15`**) preserve `100%` algebraic rank via Schoenberg radial positive-definiteness, monotonic $1/r$ curvature traps online optimization (`20.63%` at `Δ = 1,024`) and pays a non-Tensor-Core distance-kernel tax (`1,826.6 tok/s`).
+   - **Matrix-Free 3D Elastic Green's Tension + Geodesic Ridge (`Theorem R29-1B`: $W = G_L P G_R^\top + \operatorname{Ridge}(\mathbf{g}_1, \mathbf{g}_2)$, `FP64` error `5.33e-15`)**: Preserves `100%` full rank (`erank = 131.6` vs. `Flat LoRA` `4.6` at `8.0×` compression) without materializing $W$. On 3-seed 4-layer `enwik8` (`1,600` steps, `8.02×` QKVO compression), `R29-1B` reaches **`2.5973 ± 0.0459 BPB`**, defeating equal-budget `Flat LoRA` (`2.7398 BPB`) by **`-0.1425 BPB`** (`+0.0350 BPB` from `1.0×` `Full Dense` `2.5623`). At `93M`-class `B = 1` (`round29/r29b_93m_b1_anchor_space_rtrl_cudagraph_and_physics.py`), tracking `Z` and all-8-layer `Ek` in Anchor Space cuts VRAM to **`752.18 MiB`** (`k = 64`: **`735.40 MiB`**), raises speed to **`2,395.0 tok/s`**, lowers energy to **`64.35 mJ/tok`** (`k = 64`: **`63.48 mJ/tok`**), and reaches **`3.4328 BPB`** (`28nm` passive `RRAM-CMOS` `KCL` settling: `0.93 ns`, `0.613 µJ/tok` across 8 layers including `97.1%` 8-bit `ADC/DAC` boundary cost).
+
+![Figure 18: Gate-0 Gravitational Collapse, Equal-Budget Rank Arena, and 4-Layer Real enwik8](assets/fig18_r29_3d_tension_rank_and_enwik8.png)
+
+![Figure 19: 93M B=1 Anchor-Space RTRL CUDAGraph VRAM/Speed/Energy & Track-2 Analog KCL Mesh Ledger](assets/fig19_r29_93m_anchor_rtrl_and_physics.png)
+
+3. **Camp 9 (`Round 30`: Chemical Morse-Pauli Steric Orbitals `Theorem R30-1A` & Real Experimental PDB `1UBQ/4AKE` 3D Folded Kirchhoff Allosteric RTRL `Theorem R30-1B`)**:
+   - **Chemistry Rescues 3D Point Potentials (`round30/verify_r30_chembio_allosteric_rtrl_fp64.py`)**: Replacing monotonic gravity with covalent-shell Morse equilibrium + short-range Pauli steric repulsion + Turrigiano row-RMS synaptic homeostasis (`FP64` error **`1.33e-14`**) doubles `erank` (`23.95 → 45.71`) and improves over 3D gravity across `d = 64` (`21.20% → 30.99%`), `4L enwik8` (`2.9260 → 2.8523 BPB`), and `93M B = 1` (`3.5288 → 3.4083 BPB`).
+   - **Structural Biology Scale Crossover & All-Time Best `93M B = 1` Adaptation (`round30/r30a_physics_vs_chemistry_vs_biology_arena.py`, `round30/r30b_93m_b1_allosteric_fold_cudagraph.py`)**: Extracting real experimental $C_\alpha$ 3D Kirchhoff contact networks from Human Ubiquitin (`1UBQ`, `1.8 Å`, `132` long-range tertiary contacts, `194.8×` spectral gap) and *E. coli* Adenylate Kinase (`4AKE`, `2.2 Å`, `910–4,310` tertiary contacts, `990×` spectral gap) with $\alpha$-helix `0, +1, +4` H-bond ridges and Monod-Wyman-Changeux (`MWC`) substrate gating (`FP64` error **`5.33e-15`**) uncovers a crisp scale crossover: at tiny `d = 64` (`512`-param pin starvation), 1D `R29-1B` (`380` pins, `58.88%`) beats `1UBQ` `6a/6c` (`320/64` pins, `42.44% / 34.65%`); at `4L d = 256 enwik8` (`600` steps, 3 seeds), real `4AKE` folds overtake `1D Physics` (`2.7902 / 2.7906` vs. `2.7936 BPB`), `Shuffled-PDB` (`2.8082 BPB`), and `Flat LoRA` (`2.9532 BPB`); and at **`93M d = 1024 B = 1`**, real `4AKE` 3D folding (`4a`, `k = 128`) achieves an **all-time record `3.4055 BPB` at `757.41 MiB`, `2,382.0 tok/s`, `62.94 mJ/tok`**, beating both `1D Physics` (`3.4351 BPB`) and uncompressed `93M R28 Dense` (`3.4492 BPB`, `53.9×` fewer QKV parameters)! *(Experimental `1UBQ` and `4AKE` mmCIF files included in `round30/pdb_scaffolds/` under RCSB PDB usage policy `https://www.rcsb.org/pages/usage-policy`.)*
+
+| `93M`-Class (`8L, d=1024, H=16, B=1, W=64`) `CUDAGraph` Mode | QKV Core Params | Peak VRAM | RTRL Trace | Throughput | `40 Hz` NVML Gross | `enwik8` 400-Step `last_100` |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `1. R28 Dense All8-DualSketch 2×4` | `25.17M` (`1.0×`) | `1,058.00 MiB` | `432.19 MiB` | `2,259.0/s` | `76.19 mJ/t` | `3.4492 BPB` |
+| **`2. R29-1B 1D Physics Elastic Green+Ridge (k=128)`** | **`0.44M` (`56.9×↓`)** | **`752.18 MiB`** (`k=64`: `735.4`) | **`231.19 MiB`** | **`2,407.7/s`** | **`61.67 mJ/t`** | `3.4351 BPB` |
+| `3. R29-1A Physics 3D Screened Gravity (M=2)` | `0.39M` (`64.0×↓`) | `1,025.04 MiB` | `432.19 MiB` | `1,826.6/s` | `102.98 mJ/t` | `3.5288 BPB` |
+| **`4. R30-1A Chemistry Morse-Pauli + Homeostasis`** | `0.42M` (`60.2×↓`) | `1,337.21 MiB` | `432.19 MiB` | `1,501.0/s` | `127.41 mJ/t` | **`3.4083 BPB`** |
+| **`5. R30-6a Real PDB 4AKE 3D Fold + HBond (k=128)`** | **`0.47M` (`53.9×↓`)** | **`757.41 MiB`** | **`235.69 MiB`** | **`2,382.0/s`** | **`62.94 mJ/t`** | **`3.4055 BPB` (All-Time Best)** |
+| `6. R30-1B Real 4AKE Fold + Allosteric MWC (r_a=4)` | `0.86M` (`29.3×↓`) | `795.42 MiB` | `266.44 MiB` | `1,871.7/s` | `78.08 mJ/t` | `3.4160 BPB` |
+
+![Figure 20: 9-Arm Physics vs Chemistry vs Real-PDB Biology 3-Seed Equal-Budget Arena](assets/fig20_r30_physics_vs_chem_vs_bio_arena.png)
+
+![Figure 21: Real 1UBQ/4AKE 3D Fold Spectral Topology & 93M B=1 All-Time Record 3.4055 BPB](assets/fig21_r30_93m_4ake_allosteric_cudagraph.png)
+
+### Verify All v3.6 `Theorems R28-1..2, R29-1A..1B, R30-1A..1B`, Real `1UBQ/4AKE` Folds & `<Gachi-Teullim>` Audits in 10 Seconds (No GPU Needed!)
+
+```bash
+python round30/verify_v3_6_cpu_30s.py
+```
 
 ---
 
