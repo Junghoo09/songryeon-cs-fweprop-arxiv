@@ -1,13 +1,14 @@
-# Global-Tape-Free Dual-`O(1)` Complex Fast-Weight Forward RTRL and Radius-1 Cortical Stencils: All-Layer Dual-Sketched Key RTRL (`1,058 MiB`), `16,384`-Step Overwrite Phase Transition (`97.81%`), 3D Elastic Green-Anchor Tension (`735 MiB`), Real Protein-Folded (`1UBQ/4AKE`) Continual Learning (`3.4055 BPB`), and Unified English v3.6 Preprint
+# Global-Tape-Free Dual-`O(1)` Complex Fast-Weight Forward RTRL and Radius-1 Cortical Stencils: Zero-Threshold Iso-Norm Homeostatic Surprise (`99.44%`), Coherent & Quantum-Zeno Dual-Sketched Key RTRL (`68.52% @ 272 MiB`), 3D Elastic Green-Anchor Tension (`735 MiB`), Real Protein-Folded (`1UBQ/4AKE`) Continual Learning (`761 MiB, 2,255 tok/s`), and Unified English v3.7 Preprint
 
-*(Includes **Unified English v3.6 Preprint [`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)**, v3.6 All-8-Layer Dual-Sketched Key RTRL [`1,058 MiB / 2,260 tok/s`], `Regime II Δ = 16,384` `2×2` Phase Transition [`97.81%`, `+38.89%p` Adapter Main Effect], 3D Elastic Green-Anchor Tension [`735–752 MiB`, `-0.1425 BPB` vs `Flat LoRA`] & Real Experimental PDB `1UBQ/4AKE` 3D Folded Kirchhoff Allosteric RTRL [`93M B=1` Record `3.4055 BPB` @ `757 MiB, 2,382 tok/s`], v3.5 Event-Clocked `Δ = 16,384` [`82.32%`] & `13.9×` CUDA-Graph [`2,871 tok/s`], v3.4 `B=1` `2.70B` Scale Ladder, v3.3 `93.0M` `90MB enwik8` [`1.4507 BPB`] & `Control B`, v3.2 `1-Hop`, v3.1 `L=836` [`95.52%`], v3.0 `106.8M` Scaling Law, v2 & v1 Archive)*
+*(Includes **Unified English v3.7 Preprint [`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)**, **v3.7 Camp 10 Zero-Threshold Iso-Norm `||x_t||_2 === 3.0` Bio-Homeostatic Gate [`99.44%` vs `11.99%` R28 & `11.71%` 1D SSM], Coherent vs Quantum-Zeno `4×4` Dual-Sketch [`68.52%` @ `271.5 MiB`], & Pin-Dominant `324`-Pin `1UBQ/4AKE` `(0,+4)` + Michaelis-Menten Fold [`d=64 2K 63.37%` `3/3`-seed win; `93M B=1` `761.25 MiB, 2,254.5 tok/s` `+20.4%` vs MWC, paired-seed #1 `3.4232 BPB`]**, v3.6 All-8-Layer Dual-Sketched Key RTRL [`1,058 MiB / 2,260 tok/s`], `Regime II Δ = 16,384` `2×2` Phase Transition [`97.81%`], 3D Elastic Green-Anchor Tension [`735–752 MiB`] & Real PDB `1UBQ/4AKE` Fold [`3.4055 BPB`], v3.5 Event-Clocked `Δ = 16,384` [`82.32%`] & `13.9×` CUDA-Graph [`2,871 tok/s`], v3.4 `B=1` `2.70B` Scale Ladder, v3.3 `93.0M` `90MB enwik8` [`1.4507 BPB`] & `Control B`, v3.2 `1-Hop`, v3.1 `L=836` [`95.52%`], v3.0 `106.8M` Scaling Law, v2 & v1 Archive)*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549123.svg)](https://doi.org/10.5281/zenodo.25549123)
 [![v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549124.svg)](https://doi.org/10.5281/zenodo.25549124)
 [![SWH](https://archive.softwareheritage.org/badge/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a/)](https://archive.softwareheritage.org/swh:1:snp:c487ab609391b24f7f9c9cdcaa8e51b0f996a56a;origin=https://github.com/Junghoo09/songryeon-cs-fweprop-arxiv)
 
 **Author:** Junghoo Huh (Independent Researcher)  
-**Unified English v3.6 Preprint (Dec 31, 2026):** **[`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)** (Consolidating Rounds 21–30) · **v3.6 Monograph:** **[`paper/technical_report_r28_r30_ko.pdf`](paper/technical_report_r28_r30_ko.pdf)** (Korean R28–R30 Camps 7–9 Monograph: Dual-Sketched All-Layer Key RTRL, 3D Green-Anchor Tension, & Real `1UBQ/4AKE` Protein-Folded Allosteric RTRL)  
+**Unified English v3.7 Preprint (Dec 31, 2026):** **[`paper/paper_v3_en.pdf`](paper/paper_v3_en.pdf)** (Consolidating Rounds 21–31) · **v3.7 Monograph:** **[`paper/technical_report_r31_ko.pdf`](paper/technical_report_r31_ko.pdf)** (Korean R31 Camp 10 Monograph: Quantum-Zeno vs Coherent Stiefel Sketching, Zero-Threshold Iso-Norm Homeostasis [`99.44%`], & Pin-Dominant `1UBQ/4AKE` Michaelis-Menten Folded RTRL)  
+**v3.6 Monograph (Dec 31, 2026):** [`paper/technical_report_r28_r30_ko.pdf`](paper/technical_report_r28_r30_ko.pdf) (Korean R28–R30 Camps 7–9 Monograph: Dual-Sketched All-Layer Key RTRL, 3D Green-Anchor Tension, & Real `1UBQ/4AKE` Protein-Folded Allosteric RTRL)  
 **v3.5 Monograph (Dec 29, 2026):** [`paper/technical_report_r27_ko.pdf`](paper/technical_report_r27_ko.pdf) (Korean R27 Camp 6 Monograph: Event-Clocked `16K` Delayed Credit & `93M B=1` `13.9×` CUDA-Graph)  
 **v3.4 Monograph (Dec 28, 2026):** [`paper/technical_report_r26_ko.pdf`](paper/technical_report_r26_ko.pdf) (Korean R26 Existence-Boundary Monograph: `Theorems R26-1 & R26-2`, `B = 1` `663.8 MiB` / `2.70B` Online Scale Ladder, Delayed Credit vs `Online LRU`, & `5B` Functional Will)  
 **v3.3 Monograph (Dec 28, 2026):** [`paper/technical_report_r25_ko.pdf`](paper/technical_report_r25_ko.pdf) (Korean R25 & Control-B Monograph: `93.0M` Dual-`O(1)` `1.4507 BPB` & `Stateful TBPTT-96` Causal Decomposition)  
@@ -19,6 +20,34 @@
 **Permanent DOI (Zenodo / CERN):** Concept DOI [`10.5281/zenodo.25549123`](https://doi.org/10.5281/zenodo.25549123) (v1 DOI: [`10.5281/zenodo.25549124`](https://doi.org/10.5281/zenodo.25549124))
 
 ![Continuity Intelligence Architecture & Mixed-Signal Physical Boundary](assets/hero_continuity_intelligence.png)
+
+---
+
+## What's New in v3.7 (2026-12-31) — Closing v3.6's Three Disclosed Wounds: Zero-Threshold Iso-Norm Homeostatic Surprise (`99.44%`), Coherent vs. Quantum-Zeno `4×4` Dual-Sketch (`68.52% @ 271.5 MiB`), and Pin-Dominant `1UBQ/4AKE` `(0,+4)` Michaelis-Menten Fold (`761.25 MiB, 2,254.5 tok/s`)
+
+**v3.7 (`Round 31 / Camp 10`)** directly targets the three explicit failure boundaries disclosed in v3.6's Limitations section under four pre-registered numerical gates (`Player ≠ Referee`, `<Gachi-Teullim>` discipline: **`1 HIT / 2 PARTIAL HIT / 1 MISS`**):
+
+1. **`Theorem R31-1` (`round31/verify_r31_zeno_homeo_and_pindominant_fp64.py`, `round31/r31a_three_wounds_arena.py`): Quantum-Zeno Stiefel Parallel Transport vs. Stationary Coherent Stiefel Sketching (`16,384`-Step `4×4` Rescue)**:
+   - **Quadratic Quantum-Zeno Survival (`HIT` on Prediction #1)**: Advancing orthonormal row sketches along Stiefel geodesics $\tilde{U}_A^{(w+1)} = \tilde{U}_A^{(w)} \exp(\varepsilon \Omega)$ with covariant trace transport $E_k^{(w)} \leftarrow T_{w \to w+1} E_k^{(w)}$ preserves **`95.01%`** (`ε = 0.020`) / **`93.99%`** (`ε = 0.022`) sensitivity norm across `256` windows (`16,384` steps, vs. **`1.78e-46`** evaporation for naive I.I.D. per-window resampling) while opening 8D minimum eigenvalue coverage from `0.000 → 0.365`, matching `100%` `FP64` Autograd BPTT at full rank to **`5.55e-15`** (`+0.38 MiB` gauge-factored overhead at `93M`).
+   - **`Regime II Δ = 16,384 (tw = 3,520, 271.5 MiB)` Honest `MISS` & Zero-Confound `68.52%` Coherent Frame Discovery**: `Adiabatic Zeno 4×4` (`47.30 ± 18.95%`) rescues `Naive I.I.D.` (`17.17%`, `+30.13%p`) and `R28 Frozen 4×4` (`20.37%`), honestly missing our `81.0%` point prediction. Crucially, an unconfounded stationary control **`1b Coherent+StdAdamW 4×4` (`ε = 0`, batch-shared Stiefel frame + `VarCalib=False` standard AdamW second moment)** jumps to **`68.52 ± 14.60%` (`[55.56%, 84.34%, 65.66%]`)** in `41.6%` less VRAM than `Exact` (`464.7 MiB`), uncovering that per-sample batch frame incoherence + `VarCalib` LR over-amplification caused `R28`'s collapse and that stationary coherent frames avoid moving-subspace drift during closed-loop $W_k$ co-adaptation!
+
+2. **`Theorem R31-2` (`round31/r31a_three_wounds_arena.py`): Zero-Threshold Iso-Norm (`||x_t||_2 === 3.0`) Bio-Homeostatic Precision Surprise Gate (`99.44%` at `Δ = 4,096`)**:
+   - On a `32D` randomly $O(32)$-rotated **Iso-Norm spherical stream** (`||x_t||_2 === 3.0` for all tokens, `FP64` deviation `8.88e-16`, `0` privileged channels), `R28`'s hardcoded `relu(||x_t||_2 - 2.6)` outputs constant `0.4000` (`AUROC = 0.5000`), collapsing `SongRyeon R28` to **`13.59%` (`1K`) / `11.99%` (`4K`)**.
+   - Strict `t - 1` causal precision surprise + Turrigiano integral threshold homeostasis (`p* = 0.02 → 1.982%` steady firing rate, `0` hardcoded thresholds, `0.0`-bit future leakage, `FP64` error **`1.42e-14`**) reaches **`AUROC = 1.0000`** (`0.0%` false query writes) and drives **`SongRyeon + R31-2` (`0%` Autograd) to `99.44 ± 0.64%` (`[98.74%, 100.0%, 99.58%]`) at `Δ = 4,096` (`880` updates — `+33.44%p` above our `66.0%` prediction!)**, defeating `Stateful TBPTT-64` (`13.38%`), `Selective 1D SSM RTRL` (`384` scalars, `11.71%`), and `Frozen-Write TTT` (`21.21%`) fed the **bit-identical `R31-2` gated stream** (while honestly reporting `45.23 ± 13.42%` #1 at `Δ = 1,024` under `220`-step early stopping, `PARTIAL HIT`).
+
+![Figure 22: Theorem R31-1 FP64 Quantum-Zeno Tradeoff, 16K 4x4 Coherent Frame Discovery, and Theorem R31-2 Iso-Norm Zero-Threshold Surprise Arena](assets/fig22_r31_zeno_and_isonorm_homeostasis.png)
+
+3. **`Theorem R31-3` (`round31/r31a_three_wounds_arena.py`, `round31/r31b_93m_b1_michaelis_fold_and_zeno_cudagraph.py`): Pin-Dominant `324`-Pin `1UBQ/4AKE` `(0,+4)` α-Helix Fold + Smooth Diagonal Michaelis-Menten Allostery**:
+   - Removing the redundant `+1` peptide ridge and replacing rank-$r_a$ `MWC` pockets with input-side diagonal Michaelis-Menten saturation (`FP64` error **`4.22e-15 ~ 7.11e-15`**) expands `d = 64` 3D `1UBQ` pins **`5.06×`** (`64 → 324` pins, `324 + 128 + 60 = 512 <= 512`, `rank = 64/64`), lifting `Δ = 2,048` accuracy to **`63.37 ± 14.78%`** and **overtaking both `1D Physics R29-1B` (`50.45%`, `+12.92%p`) and `Shuffled-PDB` (`48.23%`, `+15.14%p`) on `3/3` seeds** (honestly trailing `1D Physics` on short `Δ = 1,024`, `51.65%` vs `58.79%`).
+   - At **`93.0M B = 1 CUDAGraph`** under strict paired `seed = 11` CPU/CUDA RNG resets before every mode, `R31-3` (`4AKE (0,+4) + Michaelis-Menten`, `8.62×` QKV compression) hits **`761.25 MiB`** (locked prediction: `761 MiB`!), restores **`+20.4%` throughput** over `R30-1B MWC` (`1,871.7 → 2,254.5 tok/s`, `49.31` dynamic / `67.35` gross `mJ/tok`), and ranks **#1 on paired-seed `enwik8` (`3.4232 BPB`)** ahead of `R30-6a Static` (`3.4247 BPB`; unfixed-RNG `R30-B` run: `3.4055 BPB`) and `R28 Dense` (`3.4529 BPB`).
+
+![Figure 23: Theorem R31-3 d=64 Pin-Dominant 1UBQ Reversal at Delta=2,048 and 93M B=1 Paired-Seed 4AKE+Michaelis-Menten Telemetry](assets/fig23_r31_pindominant_1ubq_and_93m_michaelis.png)
+
+### Verify All v3.7 `Theorems R31-1..3`, Iso-Norm `0.0`-Bit Leakage, `1UBQ/4AKE` Folds & `<Gachi-Teullim>` Audits in 10 Seconds (No GPU Needed!)
+
+```bash
+python round31/verify_v3_7_cpu_30s.py
+```
 
 ---
 
